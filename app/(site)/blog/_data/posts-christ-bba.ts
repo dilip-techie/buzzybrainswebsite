@@ -18,7 +18,7 @@ const GUIDE = {
   label: 'Christ University BBA Entrance Exam: A Complete Guide',
 };
 
-/** Christ (Deemed to be University) BBA entrance series: 5 posts. */
+/** Christ (Deemed to be University) BBA entrance series: 6 posts. */
 export const CHRIST_BBA_POSTS: BlogPost[] = [
   {
     slug: 'christ-university-bba-entrance-exam-complete-guide',
@@ -31,6 +31,7 @@ export const CHRIST_BBA_POSTS: BlogPost[] = [
     ...PROGRAM,
     relatedGuides: [
       { href: '/blog/mba-management-careers-after-commerce-ipmat-bba-cat-routes', label: 'MBA and Management Careers After Commerce: IPMAT, BBA and CAT Routes' },
+      { href: '/blog/christ-university-bba-entrance-recommended-books-and-reference-material', label: 'Christ University BBA Entrance: Recommended Books' },
     ],
     body: [
       {
@@ -62,6 +63,7 @@ export const CHRIST_BBA_POSTS: BlogPost[] = [
           'English: reading comprehension, grammar and vocabulary.',
           'Quantitative aptitude: arithmetic, percentages, ratios, data and basic algebra.',
           'Logical and analytical reasoning: puzzles, sequences and arrangements.',
+          'Fundamental accounting: basic principles, journal entries, the ledger and simple financial statements, where the notification includes it.',
           'General awareness and current affairs, where the notification includes them.',
         ],
       },
@@ -397,6 +399,121 @@ export const CHRIST_BBA_POSTS: BlogPost[] = [
       {
         question: 'How should I compare Christ with other BBA options?',
         answer: 'Compare total cost, internship access, alumni outcomes and your own goals, using official reports and conversations with students.',
+      },
+    ],
+  },
+  {
+    slug: 'christ-university-bba-entrance-recommended-books-and-reference-material',
+    title: 'Christ University BBA Entrance: Recommended Books and Reference Material',
+    description:
+      'A subject-wise reading list for the Christ University BBA entrance test: quantitative aptitude, English, reasoning, fundamental accounting, general knowledge and mock tests.',
+    category: 'commerce',
+    datePublished: DATE,
+    readingMinutes: 7,
+    ...PROGRAM,
+    relatedGuides: [
+      GUIDE,
+      { href: '/blog/christ-university-bba-90-day-preparation-plan', label: 'Christ University BBA: A 90-Day Study Plan' },
+      { href: '/blog/christ-university-bba-entrance-section-wise-strategy-english-aptitude-reasoning', label: 'Section-by-Section Strategy' },
+    ],
+    body: [
+      {
+        kind: 'answer',
+        text: 'A small, well-chosen set of books is enough. Use R.S. Aggarwal for quantitative aptitude and reasoning, Wren & Martin and Word Power Made Easy for English, NCERT Class 11 Accountancy for fundamental accounting, a business newspaper plus monthly current-affairs digests for general knowledge, and a recent mock-test book for practice. Finish a few resources properly instead of starting many.',
+      },
+      { kind: 'h2', text: 'The reading list at a glance' },
+      {
+        kind: 'table',
+        headers: ['Section', 'Main resource', 'Use it for'],
+        rows: [
+          ['Quantitative aptitude and data interpretation', 'Quantitative Aptitude for Competitive Examinations by R.S. Aggarwal', 'Core concepts and practice'],
+          ['English and verbal ability', 'Word Power Made Easy (Norman Lewis); High School English Grammar and Composition (Wren & Martin)', 'Vocabulary and grammar'],
+          ['Logical and analytical reasoning', 'A Modern Approach to Verbal & Non-Verbal Reasoning by R.S. Aggarwal', 'Puzzles and reasoning types'],
+          ['Fundamental accounting', 'NCERT Class 11 Accountancy, Financial Accounting Part 1', 'Basics of recording and statements'],
+          ['General knowledge and current affairs', 'A business newspaper, monthly digests and Lucent\'s General Knowledge', 'Business awareness and static GK'],
+          ['Mock tests and past papers', 'A recent Christ BBA entrance guide with full-length papers', 'Realistic timed practice'],
+        ],
+      },
+      { kind: 'h2', text: '1. Mathematics and quantitative aptitude' },
+      {
+        kind: 'ul',
+        items: [
+          'Core book: Quantitative Aptitude for Competitive Examinations by R.S. Aggarwal. Focus on percentages, profit and loss, simple and compound interest, ratio and proportion, averages, time and work, and time-speed-distance.',
+          'Foundation polish: NCERT Mathematics for Classes 9 and 10. It helps if linear equations, quadratic equations or basic geometry feel rusty.',
+          'Data interpretation: solve the data interpretation exercises at the back of R.S. Aggarwal, or use the Level 1 exercises only of a CAT data-interpretation book such as the one by Arun Sharma.',
+        ],
+      },
+      { kind: 'h2', text: '2. English language and verbal ability' },
+      {
+        kind: 'ul',
+        items: [
+          'Vocabulary: Word Power Made Easy by Norman Lewis. Complete two or three sessions a day; it helps with fill-in-the-blanks, synonyms and antonyms.',
+          'Grammar and error spotting: High School English Grammar and Composition by Wren & Martin. Focus on subject-verb agreement, modifiers, tenses and prepositions.',
+          'Reading comprehension: read The Hindu editorial page or The Indian Express Explained section every day.',
+        ],
+      },
+      { kind: 'h2', text: '3. Logical and analytical reasoning' },
+      {
+        kind: 'p',
+        text: 'Primary book: A Modern Approach to Verbal & Non-Verbal Reasoning by R.S. Aggarwal. Give priority to linear and circular seating arrangements, blood relations, syllogisms, coding-decoding, directions and number series.',
+      },
+      { kind: 'h2', text: '4. Fundamental accounting' },
+      {
+        kind: 'p',
+        text: 'Textbook: NCERT Class 11 Accountancy, Financial Accounting Part 1. Focus on these chapters:',
+      },
+      {
+        kind: 'ul',
+        items: [
+          'Chapter 1: Introduction to Accounting.',
+          'Chapter 2: Theory Base of Accounting (principles, concepts and conventions).',
+          'Chapter 3: Recording of Transactions I (the accounting equation, golden rules and journal entries).',
+          'Chapter 4: Recording of Transactions II (the ledger and the cash book).',
+          'Chapter 9: Financial Statements I (the layout of the balance sheet, trading account and profit and loss account).',
+        ],
+      },
+      {
+        kind: 'p',
+        text: "For a quick alternative, use T.S. Grewal's Double Entry Book Keeping, which has a theory summary at the start of each chapter.",
+      },
+      { kind: 'h2', text: '5. General knowledge and current affairs' },
+      {
+        kind: 'ul',
+        items: [
+          'Business awareness: scan The Economic Times or Mint daily, covering the front page, the corporate page and the economy page.',
+          'Monthly compendiums: read monthly current-affairs digests for the last six months from portals such as GKToday, AffairsCloud or Jagran Josh.',
+          "Static GK: Lucent's General Knowledge, using only the economy, Indian Constitution and international organisations chapters.",
+        ],
+      },
+      { kind: 'h2', text: '6. Mock tests and past papers' },
+      {
+        kind: 'p',
+        text: 'Use a recent Christ University BBA entrance guide from a known test-preparation publisher such as Arihant or Disha. It is useful for sectional tests and full-length practice papers. Check the edition year and compare its pattern with the current official notification before relying on it.',
+      },
+      { kind: 'h2', text: 'How to use these resources' },
+      {
+        kind: 'ul',
+        items: [
+          'Pick one book per section and finish it before adding another.',
+          'Practise from each book under time limits, and note mistakes in an error log.',
+          'Read the newspaper daily in short sessions rather than in long weekend bursts.',
+          'Use mock tests from week eight onwards, as in our 90-day plan.',
+        ],
+      },
+      { kind: 'p', text: `${OFFICIAL} ${INDEPENDENT}` },
+    ],
+    faq: [
+      {
+        question: 'Do I need to buy all these books?',
+        answer: 'No. Choose one main resource for each section. Free resources such as NCERT textbooks and daily newspapers cover a lot of the list.',
+      },
+      {
+        question: 'Is accounting compulsory to study?',
+        answer: 'Check the current official notification for the sections in your programme. If fundamental accounting is included, the NCERT chapters above cover the basics.',
+      },
+      {
+        question: 'Which edition of a book should I buy?',
+        answer: 'The most recent edition available, especially for mock-test and current-affairs books, because patterns and facts change.',
       },
     ],
   },

@@ -4839,6 +4839,14 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     readingMinutes: 8
   },
   {
+    slug: "christ-university-bba-entrance-recommended-books-and-reference-material",
+    title: "Christ University BBA Entrance: Recommended Books and Reference Material",
+    description: "A subject-wise reading list for the Christ University BBA entrance test: quantitative aptitude, English, reasoning, fundamental accounting, general knowledge and mock tests.",
+    category: "commerce",
+    datePublished: "2026-11-28",
+    readingMinutes: 7
+  },
+  {
     slug: "why-every-school-student-should-try-a-computing-olympiad",
     title: "Why Every School Student Should Try a Computing Olympiad",
     description: "A computing olympiad is not only for future programmers. Here are the skills it builds, from logical thinking to resilience, and why trying one is worthwhile for almost any school student.",
