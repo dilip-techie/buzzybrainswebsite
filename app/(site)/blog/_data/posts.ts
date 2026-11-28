@@ -10,6 +10,7 @@ import { ZIO_POSTS } from './posts-zio';
 import { UKMT_POSTS } from './posts-ukmt';
 import { INTERNATIONAL_POSTS } from './posts-international';
 import { INTERNATIONAL_POSTS_2 } from './posts-international-2';
+import { CHRIST_BBA_POSTS } from './posts-christ-bba';
 import { COMPUTING_ADVANTAGE_POSTS } from './posts-computing-advantages';
 
 export type BlogBlock =
@@ -51646,6 +51647,7 @@ export const BLOG_POSTS: BlogPost[] = [
   ...UKMT_POSTS,
   ...INTERNATIONAL_POSTS,
   ...INTERNATIONAL_POSTS_2,
+  ...CHRIST_BBA_POSTS,
   ...COMPUTING_ADVANTAGE_POSTS,
 ];
 
