@@ -4709,7 +4709,7 @@
     "category": "Ivy Colleges",
     "path": "/images/og/how-us-universities-treat-maths-contest-results-amc-aime-and-ukmt.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "What Canadian Universities Look For From Maths and Science Applicants",
@@ -4717,7 +4717,7 @@
     "category": "Ivy Colleges",
     "path": "/images/og/what-canadian-universities-look-for-from-maths-and-science-applicants.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "A Contest and Exam Calendar for Students in the USA: SAT, AP, AMC and UKMT",
@@ -4725,7 +4725,7 @@
     "category": "Olympiad",
     "path": "/images/og/contest-and-exam-calendar-for-students-in-the-usa-sat-ap-amc-and-ukmt.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "SAT Study Plan by Grade: When to Start and What to Do Each Year",
@@ -4733,7 +4733,7 @@
     "category": "SAT Exam",
     "path": "/images/og/sat-study-plan-by-grade-when-to-start-and-what-to-do-each-year.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "How to Prepare for AP Exams: A Study Plan and How Scores Work",
@@ -4741,7 +4741,7 @@
     "category": "AP Exam",
     "path": "/images/og/how-to-prepare-for-ap-exams-study-plan-and-how-scores-work.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "IB vs Cambridge A-Level in Singapore: Which Should Your Child Choose?",
@@ -4749,7 +4749,7 @@
     "category": "IB",
     "path": "/images/og/ib-vs-cambridge-a-level-in-singapore-which-should-your-child-choose.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "HSC, VCE or IB: How Australian Students Decide",
@@ -4757,7 +4757,7 @@
     "category": "IB",
     "path": "/images/og/hsc-vce-or-ib-how-australian-students-decide.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "How to Build a Maths Profile for US University Applications From Grade 8",
@@ -4765,7 +4765,7 @@
     "category": "Ivy Colleges",
     "path": "/images/og/how-to-build-a-maths-profile-for-us-university-applications-from-grade-8.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Balancing School, SAT, AP and Maths Contests Without Burning Out",
@@ -4773,13 +4773,53 @@
     "category": "SAT Exam",
     "path": "/images/og/balancing-school-sat-ap-and-maths-contests-without-burning-out.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Computer Science for School Students: AP CS, IB CS and Coding Olympiads Compared",
     "slug": "computer-science-for-school-students-ap-cs-ib-cs-and-coding-olympiads-compared",
     "category": "Coding Olympiads",
     "path": "/images/og/computer-science-for-school-students-ap-cs-ib-cs-and-coding-olympiads-compared.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Christ University BBA Entrance Exam: A Complete Guide for Applicants",
+    "slug": "christ-university-bba-entrance-exam-complete-guide",
+    "category": "Commerce",
+    "path": "/images/og/christ-university-bba-entrance-exam-complete-guide.png",
+    "dimensions": "1200x630",
+    "status": "created"
+  },
+  {
+    "title": "Christ University BBA Preparation: A 90-Day Study Plan",
+    "slug": "christ-university-bba-90-day-preparation-plan",
+    "category": "Commerce",
+    "path": "/images/og/christ-university-bba-90-day-preparation-plan.png",
+    "dimensions": "1200x630",
+    "status": "created"
+  },
+  {
+    "title": "Christ University BBA Entrance Test: Section-by-Section Strategy for English, Aptitude and Reasoning",
+    "slug": "christ-university-bba-entrance-section-wise-strategy-english-aptitude-reasoning",
+    "category": "Commerce",
+    "path": "/images/og/christ-university-bba-entrance-section-wise-strategy-english-aptitude-reasoning.png",
+    "dimensions": "1200x630",
+    "status": "created"
+  },
+  {
+    "title": "Christ University BBA Interview and Group Discussion: How to Prepare",
+    "slug": "christ-university-bba-interview-and-group-discussion-how-to-prepare",
+    "category": "Commerce",
+    "path": "/images/og/christ-university-bba-interview-and-group-discussion-how-to-prepare.png",
+    "dimensions": "1200x630",
+    "status": "created"
+  },
+  {
+    "title": "Christ University BBA Placements: How to Read the Numbers Before You Join",
+    "slug": "christ-university-bba-placements-how-to-read-the-numbers-before-you-join",
+    "category": "Commerce",
+    "path": "/images/og/christ-university-bba-placements-how-to-read-the-numbers-before-you-join.png",
     "dimensions": "1200x630",
     "status": "created"
   },

@@ -4799,6 +4799,46 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     readingMinutes: 6
   },
   {
+    slug: "christ-university-bba-entrance-exam-complete-guide",
+    title: "Christ University BBA Entrance Exam: A Complete Guide for Applicants",
+    description: "What the Christ University BBA admission process involves, who can apply, how to read the official notification, and how to plan your preparation. An independent guide for Class 12 students.",
+    category: "commerce",
+    datePublished: "2026-11-28",
+    readingMinutes: 8
+  },
+  {
+    slug: "christ-university-bba-90-day-preparation-plan",
+    title: "Christ University BBA Preparation: A 90-Day Study Plan",
+    description: "A practical 12-week plan for a BBA entrance test with aptitude, English and reasoning sections: what to study each month, how to practise, and how to review your mistakes.",
+    category: "commerce",
+    datePublished: "2026-11-28",
+    readingMinutes: 8
+  },
+  {
+    slug: "christ-university-bba-entrance-section-wise-strategy-english-aptitude-reasoning",
+    title: "Christ University BBA Entrance Test: Section-by-Section Strategy for English, Aptitude and Reasoning",
+    description: "How to approach the English, quantitative aptitude and reasoning sections of a BBA entrance test: what to practise, how to manage time, and the mistakes that cost marks.",
+    category: "commerce",
+    datePublished: "2026-11-28",
+    readingMinutes: 8
+  },
+  {
+    slug: "christ-university-bba-interview-and-group-discussion-how-to-prepare",
+    title: "Christ University BBA Interview and Group Discussion: How to Prepare",
+    description: "If your BBA admission includes a personal interview or group discussion, here is how to prepare: the questions to expect, how to structure answers, and common mistakes.",
+    category: "commerce",
+    datePublished: "2026-11-28",
+    readingMinutes: 7
+  },
+  {
+    slug: "christ-university-bba-placements-how-to-read-the-numbers-before-you-join",
+    title: "Christ University BBA Placements: How to Read the Numbers Before You Join",
+    description: "Placement figures can mislead if you read only the highest package. Here is how to judge BBA placements, what to ask for in the official report, and how to compare Christ with other BBA routes.",
+    category: "commerce",
+    datePublished: "2026-11-28",
+    readingMinutes: 8
+  },
+  {
     slug: "why-every-school-student-should-try-a-computing-olympiad",
     title: "Why Every School Student Should Try a Computing Olympiad",
     description: "A computing olympiad is not only for future programmers. Here are the skills it builds, from logical thinking to resilience, and why trying one is worthwhile for almost any school student.",
