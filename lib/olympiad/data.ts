@@ -115,7 +115,7 @@ export const faculty = [
   },
   {
     name: 'Pooja Madam',
-    role: 'One-to-One Online Mathematics Coaching, Grades 6–12',
+    role: 'Top Maths Olympiad Coach • AMC 8, Math Kangaroo, WMI, SOF & NMTC',
     creds: 'B.Tech, IIT Delhi',
     badge: '5+ yrs experience',
   },
