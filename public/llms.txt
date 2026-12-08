@@ -10,11 +10,13 @@ Key facts: batches capped at 12 students; faculty are IIT/IIM alumni; Head Offic
 - [Top Rankers Program (JEE & NEET)](https://buzzybrainsacademy.com/top-rankers-program): premium rank-focused program for JEE Main + Advanced and NEET UG, personally mentored by founder Dilip Sah (IIT Kanpur, JEE AIR 400); cohorts capped at 12; offered offline in Pune and live online.
 - [IIT-JEE Coaching](https://buzzybrainsacademy.com/12th-board-pcm): JEE Main and Advanced preparation for Grade 11-12 PCM students and droppers.
 - [NEET Coaching](https://buzzybrainsacademy.com/12th-board-pcb): NEET preparation for Grade 11-12 PCB students.
+- [BITSAT Coaching](https://buzzybrainsacademy.com/bitsat-exam): preparation for the BITS Pilani admission test (Physics, Chemistry, Maths, English Proficiency and Logical Reasoning).
 - [Board Exam Test Series](https://buzzybrainsacademy.com/test-series): CBSE/ICSE Grade 10 & 12 mock exam series with examiner-style evaluation.
 - [Olympiad Coaching](https://buzzybrainsacademy.com/olympiads): Maths, Physics, Chemistry, Biology and coding olympiads (IOQM, SOF, NMTC, AMC, Math Kangaroo).
 - [Commerce Tuitions](https://buzzybrainsacademy.com/commerce-tuitions): Class 11-12 Commerce, plus CUET and CA Foundation coaching.
 - [International Boards](https://buzzybrainsacademy.com/international-boards): IGCSE, IB and AP exam coaching.
 - [Code Ninja](https://buzzybrainsacademy.com/coding-lab) and [Programming Classes](https://buzzybrainsacademy.com/programming-classes): coding, AI foundations and computational logic for Grades 6-12.
+- [IELTS Coaching](https://buzzybrainsacademy.com/ielts-exam): IELTS Academic and General Training preparation (Listening, Reading, Writing, Speaking).
 - [One-on-One Coaching](https://buzzybrainsacademy.com/one-on-one): personalized 1-on-1 mentoring across all subjects.
 - [Ivy League Counselling](https://buzzybrainsacademy.com/ivy-league-counselling): US university application and profile-building guidance.
 
@@ -25,7 +27,7 @@ BuzzyBrains Academy also teaches students in the USA, Canada, Singapore and Aust
 - [SAT preparation](https://buzzybrainsacademy.com/sat-exam) and [AP exam preparation](https://buzzybrainsacademy.com/ap-exam): US college-admissions exams, including AP Calculus, Physics, Chemistry, Biology, Computer Science and Economics.
 - [AMC 8 / AMC 10 / AMC 12](https://buzzybrainsacademy.com/amc-8-10-coaching-pune): American Mathematics Competitions and the route to AIME.
 - [IB and IGCSE](https://buzzybrainsacademy.com/international-boards): IB Diploma and Cambridge IGCSE coaching, plus [IB](https://buzzybrainsacademy.com/ib-test-series) and [IGCSE](https://buzzybrainsacademy.com/igcse-cambridge-test-series) test series.
-- [Maths olympiads, including UKMT](https://buzzybrainsacademy.com/olympiad-math): UKMT Mathematical Challenges, SASMO, Math Kangaroo, WMI and more. See the [UKMT guide for international students](https://buzzybrainsacademy.com/blog/ukmt-mathematical-challenges-complete-guide-for-indian-students).
+- [Maths olympiads, including UKMT](https://buzzybrainsacademy.com/olympiad-math): UKMT Mathematical Challenges, SASMO, Math Kangaroo, WMI and more. See [UKMT coaching](https://buzzybrainsacademy.com/ukmt-coaching-pune) and the [UKMT guide for international students](https://buzzybrainsacademy.com/blog/ukmt-mathematical-challenges-complete-guide-for-indian-students).
 - [Science and computing olympiads](https://buzzybrainsacademy.com/olympiads) and [coding olympiads](https://buzzybrainsacademy.com/coding-olympiads).
 - [Online coaching for students abroad](https://buzzybrainsacademy.com/online-coaching-for-nri-students): time-zone table, how live online batches work, and a free diagnostic call.
 

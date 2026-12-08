@@ -65,6 +65,7 @@ const OLYMPIAD_PREP_MEGA_MENU: MegaMenuGroup[] = [
       { href: '/nmtc-coaching-pune', label: 'NMTC' },
       { href: '/amc-8-10-coaching-pune', label: 'AMC 8 / AMC 10' },
       { href: '/maths-kangaroo-coaching-pune', label: 'Maths Kangaroo' },
+      { href: '/ukmt-coaching-pune', label: 'UKMT Maths Challenges' },
     ],
   },
   {
@@ -121,6 +122,7 @@ const PROGRAMS_MEGA_MENU: MegaMenuGroup[] = [
       { href: '/olympiads', label: 'Olympiad Prep (Maths · Science · Coding)' },
       { href: '/12th-board-pcm', label: 'IIT-JEE (Grades 9–12)' },
       { href: '/12th-board-pcb', label: 'NEET (Grades 9–12)' },
+      { href: '/bitsat-exam', label: 'BITSAT (Grades 11–12)' },
     ],
     footerLink: { href: '/#contact', label: 'Book a free demo →' },
   },
@@ -135,6 +137,7 @@ const PROGRAMS_MEGA_MENU: MegaMenuGroup[] = [
       { href: '/ap-exam', label: 'AP Exams (Grades 9–12)' },
       { href: '/sat-exam', label: 'PSAT/SAT Exams (Grades 10–12)' },
       { href: '/act-exam', label: 'ACT Exam (Grades 10–12)' },
+      { href: '/ielts-exam', label: 'IELTS (Study Abroad)' },
       { href: '/ivy-league-counselling', label: 'Ivy League Counselling (Grades 9–12)' },
       { href: '/online-coaching-for-nri-students', label: 'Online Coaching for NRI Students' },
     ],

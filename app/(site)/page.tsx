@@ -14,7 +14,7 @@ const HOME_FAQS = [
   },
   {
     question: 'Which programs does BuzzyBrains Academy offer?',
-    answer: 'Foundation coaching for Grades 6–10, Maths Excellence and Olympiad training, IIT-JEE and NEET preparation for Grades 11–12 and droppers, Commerce Tuitions, IGCSE/IB/A-Level/AP coaching, SAT prep, and Code Ninja (coding & AI) for Grades 6–12.',
+    answer: 'Foundation coaching for Grades 6–10, Maths Excellence and Olympiad training, IIT-JEE and NEET preparation for Grades 11–12 and droppers, BITSAT preparation, Commerce Tuitions, IGCSE/IB/A-Level/AP coaching, SAT and IELTS prep, and Code Ninja (coding & AI) for Grades 6–12.',
   },
   {
     question: 'Who teaches at BuzzyBrains Academy?',
