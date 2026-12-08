@@ -19,7 +19,8 @@ export type BlogCategory =
   | 'ipmat'
   | 'cat'
   | 'coding-olympiad'
-  | 'board-exams';
+  | 'board-exams'
+  | 'university-admissions';
 
 export const CATEGORY_LABELS: Record<BlogCategory, string> = {
   'iit-jee': 'IIT-JEE',
@@ -39,6 +40,7 @@ export const CATEGORY_LABELS: Record<BlogCategory, string> = {
   cat: 'CAT',
   'coding-olympiad': 'Coding Olympiads',
   'board-exams': 'Board Exam Test Series',
+  'university-admissions': 'University Admissions',
 };
 
 /** Where each cluster's pillar guide lives. */
@@ -60,6 +62,7 @@ export const CATEGORY_PILLAR_HREF: Record<BlogCategory, string> = {
   cat: '/cat-exam',
   'coding-olympiad': '/coding-olympiads',
   'board-exams': '/test-series',
+  'university-admissions': '/ivy-league-counselling',
 };
 
 export const CATEGORY_STYLE: Record<BlogCategory, { gradient: string; glow: string; solid: string }> = {
@@ -80,4 +83,5 @@ export const CATEGORY_STYLE: Record<BlogCategory, { gradient: string; glow: stri
   cat: { gradient: 'linear-gradient(135deg,#86198F,#C026D3)', glow: '192,38,211', solid: '#C026D3' },
   'coding-olympiad': { gradient: 'linear-gradient(135deg,#3F6212,#65A30D)', glow: '101,163,13', solid: '#65A30D' },
   'board-exams': { gradient: 'linear-gradient(135deg,#0E2148,#C9A227)', glow: '201,162,39', solid: '#C9A227' },
+  'university-admissions': { gradient: 'linear-gradient(135deg,#1E40AF,#7C3AED)', glow: '99,80,220', solid: '#5B4BD6' },
 };

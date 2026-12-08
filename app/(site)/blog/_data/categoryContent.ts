@@ -327,4 +327,21 @@ export const CATEGORY_CONTENT: Record<BlogCategory, CategoryContent> = {
       { question: 'Can a test series help Grade 12 students preparing for JEE or NEET too?', answer: 'Yes — a board-pattern test series keeps board-specific exam technique (presentation, step-marking, board syllabus weightage) on track in parallel with JEE/NEET preparation, so board scores don\'t quietly slip while attention goes to the competitive exam.' },
     ],
   },
+  'university-admissions': {
+    metaTitle: 'University Admission Guides — Ashoka, FLAME, Christ',
+    metaDescription:
+      'Independent guides to Ashoka, FLAME and Christ University admissions: selection stages, aptitude tests, essays, interviews, campuses, fees and financial aid planning.',
+    h1: 'University Admission Guides',
+    quickAnswer:
+      'These are BuzzyBrains Academy guides to university admissions. They explain selection processes, admission tests, essays, interviews and timelines. Requirements change every year, so always confirm details on the official university website.',
+    intro: [
+      'Different universities select students in very different ways: by public exam, by their own aptitude test, or by essays and interviews. Knowing which applies early makes preparation far calmer.',
+      'BuzzyBrains Academy is an independent coaching institute and is not affiliated with the universities discussed in these guides.',
+    ],
+    faqs: [
+      { question: 'When should university application planning start?', answer: 'Class 11 or its equivalent is a good time to shortlist universities, check subject requirements and note test dates.' },
+      { question: 'Can I prepare for several universities at once?', answer: 'Yes. Reading, reasoning, maths and writing practice carries across many selection processes, with some format-specific practice for each.' },
+      { question: 'Where should I confirm dates and fees?', answer: 'On the official admissions page of each university. Third-party summaries are often out of date.' },
+    ],
+  },
 };
