@@ -4789,7 +4789,7 @@
     "category": "Commerce",
     "path": "/images/og/christ-university-bba-entrance-exam-complete-guide.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Christ University BBA Preparation: A 90-Day Study Plan",
@@ -4797,7 +4797,7 @@
     "category": "Commerce",
     "path": "/images/og/christ-university-bba-90-day-preparation-plan.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Christ University BBA Entrance Test: Section-by-Section Strategy for English, Aptitude and Reasoning",
@@ -4805,7 +4805,7 @@
     "category": "Commerce",
     "path": "/images/og/christ-university-bba-entrance-section-wise-strategy-english-aptitude-reasoning.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Christ University BBA Interview and Group Discussion: How to Prepare",
@@ -4813,7 +4813,7 @@
     "category": "Commerce",
     "path": "/images/og/christ-university-bba-interview-and-group-discussion-how-to-prepare.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Christ University BBA Placements: How to Read the Numbers Before You Join",
@@ -4821,7 +4821,7 @@
     "category": "Commerce",
     "path": "/images/og/christ-university-bba-placements-how-to-read-the-numbers-before-you-join.png",
     "dimensions": "1200x630",
-    "status": "created"
+    "status": "skipped"
   },
   {
     "title": "Why Every School Student Should Try a Computing Olympiad",
@@ -4860,6 +4860,246 @@
     "slug": "beyond-winning-confidence-discipline-and-community-from-computing-olympiads",
     "category": "Coding Olympiads",
     "path": "/images/og/beyond-winning-confidence-discipline-and-community-from-computing-olympiads.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "BITSAT Exam Pattern and Marking Scheme: How to Plan Your Attempt",
+    "slug": "bitsat-exam-pattern-and-marking-scheme-how-to-plan-your-attempt",
+    "category": "IIT-JEE",
+    "path": "/images/og/bitsat-exam-pattern-and-marking-scheme-how-to-plan-your-attempt.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "BITSAT Mock Tests: How to Analyse Them So Your Score Actually Moves",
+    "slug": "bitsat-mock-test-analysis-how-to-raise-your-score",
+    "category": "IIT-JEE",
+    "path": "/images/og/bitsat-mock-test-analysis-how-to-raise-your-score.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "BITSAT Campus and Branch Preferences: Pilani, Goa or Hyderabad?",
+    "slug": "bitsat-campus-and-branch-preferences-how-to-decide",
+    "category": "IIT-JEE",
+    "path": "/images/og/bitsat-campus-and-branch-preferences-how-to-decide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "BITSAT Bonus Questions: Should You Unlock Them?",
+    "slug": "bitsat-bonus-questions-when-to-attempt-them",
+    "category": "IIT-JEE",
+    "path": "/images/og/bitsat-bonus-questions-when-to-attempt-them.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "BITSAT Time Management: Section Order and Speed Drills That Help",
+    "slug": "bitsat-time-management-section-order-and-speed-drills",
+    "category": "IIT-JEE",
+    "path": "/images/og/bitsat-time-management-section-order-and-speed-drills.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "IPMAT for Arts and Commerce Students Who Find Maths Hard",
+    "slug": "ipmat-for-arts-and-commerce-students-weak-in-maths",
+    "category": "IPMAT",
+    "path": "/images/og/ipmat-for-arts-and-commerce-students-weak-in-maths.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "IPMAT Mock Test Strategy: When to Start and How to Review",
+    "slug": "ipmat-mock-test-strategy-and-review-method",
+    "category": "IPMAT",
+    "path": "/images/og/ipmat-mock-test-strategy-and-review-method.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "JIPMAT Explained: How It Differs From IPMAT and How to Prepare for Both",
+    "slug": "jipmat-guide-pattern-preparation-and-how-it-differs-from-ipmat",
+    "category": "IPMAT",
+    "path": "/images/og/jipmat-guide-pattern-preparation-and-how-it-differs-from-ipmat.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "IPMAT Logical Reasoning: Topics to Cover and How to Practise",
+    "slug": "ipmat-logical-reasoning-topics-and-practice-plan",
+    "category": "IPMAT",
+    "path": "/images/og/ipmat-logical-reasoning-topics-and-practice-plan.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "IPMAT in Four Months: A Revision Plan From January to Exam Day",
+    "slug": "ipmat-four-month-revision-plan-before-the-exam",
+    "category": "IPMAT",
+    "path": "/images/og/ipmat-four-month-revision-plan-before-the-exam.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "After CLAT: How Counselling and Seat Allotment Work",
+    "slug": "after-clat-results-counselling-and-seat-allotment-guide",
+    "category": "CLAT",
+    "path": "/images/og/after-clat-results-counselling-and-seat-allotment-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "CLAT English: How to Read Faster Without Missing the Point",
+    "slug": "clat-english-language-section-strategy",
+    "category": "CLAT",
+    "path": "/images/og/clat-english-language-section-strategy.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "CLAT Logical Reasoning: Arguments, Assumptions and Inferences",
+    "slug": "clat-logical-reasoning-arguments-and-inferences-guide",
+    "category": "CLAT",
+    "path": "/images/og/clat-logical-reasoning-arguments-and-inferences-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "CLAT Quantitative Techniques: Secure the Marks Most Students Give Away",
+    "slug": "clat-quantitative-techniques-scoring-guide",
+    "category": "CLAT",
+    "path": "/images/og/clat-quantitative-techniques-scoring-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Law Entrance Exams Beyond CLAT: AILET, SLAT, MH CET Law and More",
+    "slug": "law-entrance-exams-beyond-clat-ailet-slat-and-others",
+    "category": "CLAT",
+    "path": "/images/og/law-entrance-exams-beyond-clat-ailet-slat-and-others.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Christ University BA LLB and BBA LLB: How to Prepare for Admission",
+    "slug": "christ-university-ba-llb-bba-llb-admission-preparation",
+    "category": "University Admissions",
+    "path": "/images/og/christ-university-ba-llb-bba-llb-admission-preparation.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Christ University B.Com Admission: What to Prepare Beyond Board Marks",
+    "slug": "christ-university-bcom-admission-guide",
+    "category": "University Admissions",
+    "path": "/images/og/christ-university-bcom-admission-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Christ University BA and BSc Admissions: Psychology, Economics and More",
+    "slug": "christ-university-ba-and-bsc-psychology-economics-admission",
+    "category": "University Admissions",
+    "path": "/images/og/christ-university-ba-and-bsc-psychology-economics-admission.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Christ University Micro Presentation: How to Prepare a Clear Short Talk",
+    "slug": "christ-university-micro-presentation-preparation",
+    "category": "University Admissions",
+    "path": "/images/og/christ-university-micro-presentation-preparation.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Christ University Campuses: Bengaluru, Pune Lavasa and Delhi NCR Compared",
+    "slug": "christ-university-campuses-bengaluru-pune-lavasa-delhi-ncr",
+    "category": "University Admissions",
+    "path": "/images/og/christ-university-campuses-bengaluru-pune-lavasa-delhi-ncr.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Ashoka University Undergraduate Admissions: How the Process Works",
+    "slug": "ashoka-university-undergraduate-admission-process-guide",
+    "category": "University Admissions",
+    "path": "/images/og/ashoka-university-undergraduate-admission-process-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Ashoka Aptitude Assessment: How to Prepare Without Cramming",
+    "slug": "ashoka-aptitude-assessment-how-to-prepare",
+    "category": "University Admissions",
+    "path": "/images/og/ashoka-aptitude-assessment-how-to-prepare.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Writing Ashoka Application Essays: Be Specific, Be Yourself",
+    "slug": "ashoka-application-essays-and-statements-writing-guide",
+    "category": "University Admissions",
+    "path": "/images/og/ashoka-application-essays-and-statements-writing-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Ashoka University Interview: How to Prepare for a Real Conversation",
+    "slug": "ashoka-university-interview-preparation",
+    "category": "University Admissions",
+    "path": "/images/og/ashoka-university-interview-preparation.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Ashoka University Fees and Financial Aid: How to Plan as a Family",
+    "slug": "ashoka-university-fees-and-financial-aid-planning",
+    "category": "University Admissions",
+    "path": "/images/og/ashoka-university-fees-and-financial-aid-planning.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "FLAME University Undergraduate Admissions: A Guide for Applicants",
+    "slug": "flame-university-undergraduate-admission-guide",
+    "category": "University Admissions",
+    "path": "/images/og/flame-university-undergraduate-admission-guide.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "FEAT Preparation: Getting Ready for the FLAME Entrance Aptitude Test",
+    "slug": "flame-feat-entrance-test-preparation",
+    "category": "University Admissions",
+    "path": "/images/og/flame-feat-entrance-test-preparation.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "FLAME Essay and Personal Interview: How to Prepare",
+    "slug": "flame-university-essay-and-personal-interview-preparation",
+    "category": "University Admissions",
+    "path": "/images/og/flame-university-essay-and-personal-interview-preparation.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Applying to FLAME With SAT or ACT Scores: When It Makes Sense",
+    "slug": "flame-admission-with-sat-or-act-scores",
+    "category": "University Admissions",
+    "path": "/images/og/flame-admission-with-sat-or-act-scores.png",
+    "dimensions": "1200x630",
+    "status": "skipped"
+  },
+  {
+    "title": "Ashoka or FLAME? How to Compare Two Liberal Education Universities",
+    "slug": "ashoka-vs-flame-university-how-to-compare",
+    "category": "University Admissions",
+    "path": "/images/og/ashoka-vs-flame-university-how-to-compare.png",
     "dimensions": "1200x630",
     "status": "skipped"
   },
@@ -4998,6 +5238,14 @@
     "path": "/images/og/category-board-exams.png",
     "dimensions": "1200x630",
     "status": "skipped"
+  },
+  {
+    "title": "University Admission Guides",
+    "slug": "category-university-admissions",
+    "category": "University Admissions",
+    "path": "/images/og/category-university-admissions.png",
+    "dimensions": "1200x630",
+    "status": "created"
   },
   {
     "title": "Default site social card",

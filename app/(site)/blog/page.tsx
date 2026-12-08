@@ -7,7 +7,7 @@ import Fuse from 'fuse.js';
 import {
   ArrowUpRight, Clock, Atom, Stethoscope, BookOpen, Trophy, Calculator,
   Target, Award, Globe, Compass, Scale, Landmark, Code2, Briefcase, Building2, BarChart3, Swords,
-  ClipboardCheck,
+  ClipboardCheck, GraduationCap,
   Search, X,
   type LucideIcon,
 } from 'lucide-react';
@@ -53,6 +53,7 @@ const CATEGORY_ORDER: BlogCategory[] = [
   'clat',
   'ivy-colleges',
   'board-exams',
+  'university-admissions',
 ];
 
 const CATEGORY_ICON: Record<BlogCategory, LucideIcon> = {
@@ -73,6 +74,7 @@ const CATEGORY_ICON: Record<BlogCategory, LucideIcon> = {
   cat: BarChart3,
   'coding-olympiad': Swords,
   'board-exams': ClipboardCheck,
+  'university-admissions': GraduationCap,
 };
 
 const CATEGORY_BLURB: Record<BlogCategory, string> = {
@@ -93,6 +95,7 @@ const CATEGORY_BLURB: Record<BlogCategory, string> = {
   cat: 'MBA/PGP entrance, after graduation',
   'coding-olympiad': 'ZIO, INOI, IOI & competitive programming',
   'board-exams': 'CBSE/ICSE mock papers & examiner-style evaluation',
+  'university-admissions': 'Ashoka, FLAME & Christ: tests, essays, interviews',
 };
 
 const POSTS_BY_DATE = [...BLOG_POSTS].sort(

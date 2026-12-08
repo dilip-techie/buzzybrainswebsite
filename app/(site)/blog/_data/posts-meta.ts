@@ -4877,5 +4877,245 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     category: "coding-olympiad",
     datePublished: "2026-11-26",
     readingMinutes: 6
+  },
+  {
+    slug: "bitsat-exam-pattern-and-marking-scheme-how-to-plan-your-attempt",
+    title: "BITSAT Exam Pattern and Marking Scheme: How to Plan Your Attempt",
+    description: "How BITSAT's sections and marking have worked in recent editions, and how to turn that into a three-hour attempt plan you can rehearse in mocks.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "bitsat-mock-test-analysis-how-to-raise-your-score",
+    title: "BITSAT Mock Tests: How to Analyse Them So Your Score Actually Moves",
+    description: "Taking more mocks does not raise a BITSAT score by itself. Use this review method to find where marks leak and fix them between tests.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "bitsat-campus-and-branch-preferences-how-to-decide",
+    title: "BITSAT Campus and Branch Preferences: Pilani, Goa or Hyderabad?",
+    description: "A practical way to order your BITS campus and branch preferences using your interests and official cut-off data instead of hearsay.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "bitsat-bonus-questions-when-to-attempt-them",
+    title: "BITSAT Bonus Questions: Should You Unlock Them?",
+    description: "How BITSAT's optional bonus questions have worked, what you give up by choosing them, and a simple rule for deciding on exam day.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "bitsat-time-management-section-order-and-speed-drills",
+    title: "BITSAT Time Management: Section Order and Speed Drills That Help",
+    description: "Daily drills and in-exam habits to get faster at BITSAT without losing accuracy, with a sample time budget to test in your mocks.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ipmat-for-arts-and-commerce-students-weak-in-maths",
+    title: "IPMAT for Arts and Commerce Students Who Find Maths Hard",
+    description: "You can prepare for IPMAT from any stream. A step-by-step way to rebuild quantitative ability if Maths has not been your strong subject.",
+    category: "ipmat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ipmat-mock-test-strategy-and-review-method",
+    title: "IPMAT Mock Test Strategy: When to Start and How to Review",
+    description: "A mock test schedule for IPMAT aspirants, with a review method that turns each paper into a short, specific to-do list.",
+    category: "ipmat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "jipmat-guide-pattern-preparation-and-how-it-differs-from-ipmat",
+    title: "JIPMAT Explained: How It Differs From IPMAT and How to Prepare for Both",
+    description: "JIPMAT is a separate NTA test for integrated management programmes. How it differs from the IIM IPMAT papers and how to share your preparation.",
+    category: "ipmat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ipmat-logical-reasoning-topics-and-practice-plan",
+    title: "IPMAT Logical Reasoning: Topics to Cover and How to Practise",
+    description: "The common reasoning question types for IPMAT-pattern papers that include them, and a weekly practice plan that builds accuracy first.",
+    category: "ipmat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ipmat-four-month-revision-plan-before-the-exam",
+    title: "IPMAT in Four Months: A Revision Plan From January to Exam Day",
+    description: "A month-by-month IPMAT plan for the final stretch, designed to fit around Class 12 board examinations.",
+    category: "ipmat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "after-clat-results-counselling-and-seat-allotment-guide",
+    title: "After CLAT: How Counselling and Seat Allotment Work",
+    description: "What happens once CLAT results are out: preference filling, allotment rounds, freeze or float choices and the documents to keep ready.",
+    category: "clat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "clat-english-language-section-strategy",
+    title: "CLAT English: How to Read Faster Without Missing the Point",
+    description: "CLAT English is built around passages. Build the reading habit and question technique that make this section reliable.",
+    category: "clat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "clat-logical-reasoning-arguments-and-inferences-guide",
+    title: "CLAT Logical Reasoning: Arguments, Assumptions and Inferences",
+    description: "How to break down an argument in a CLAT passage and answer assumption, inference and strengthen-or-weaken questions.",
+    category: "clat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "clat-quantitative-techniques-scoring-guide",
+    title: "CLAT Quantitative Techniques: Secure the Marks Most Students Give Away",
+    description: "The smallest CLAT section is very scoreable with Class 10 level Maths. The topics to revise and how to handle data sets.",
+    category: "clat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "law-entrance-exams-beyond-clat-ailet-slat-and-others",
+    title: "Law Entrance Exams Beyond CLAT: AILET, SLAT, MH CET Law and More",
+    description: "CLAT is not the only route to a five-year law degree. The other tests worth knowing and how to plan applications together.",
+    category: "clat",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "christ-university-ba-llb-bba-llb-admission-preparation",
+    title: "Christ University BA LLB and BBA LLB: How to Prepare for Admission",
+    description: "How to prepare for the law admission process at Christ University, and what to confirm in the current notification before applying.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "christ-university-bcom-admission-guide",
+    title: "Christ University B.Com Admission: What to Prepare Beyond Board Marks",
+    description: "A guide for commerce students applying for B.Com programmes at Christ University: variants, selection stages and preparation.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "christ-university-ba-and-bsc-psychology-economics-admission",
+    title: "Christ University BA and BSc Admissions: Psychology, Economics and More",
+    description: "How to approach admission to humanities and science programmes at Christ University, with subject-specific preparation ideas.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "christ-university-micro-presentation-preparation",
+    title: "Christ University Micro Presentation: How to Prepare a Clear Short Talk",
+    description: "Many applicants face a short presentation in the selection process. Structure it, rehearse it and handle follow-up questions.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "christ-university-campuses-bengaluru-pune-lavasa-delhi-ncr",
+    title: "Christ University Campuses: Bengaluru, Pune Lavasa and Delhi NCR Compared",
+    description: "Questions to ask when choosing between Christ University campuses, from programme availability to hostel life and internships.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ashoka-university-undergraduate-admission-process-guide",
+    title: "Ashoka University Undergraduate Admissions: How the Process Works",
+    description: "An independent overview of Ashoka's multi-round undergraduate admissions: the application, assessment, interview and timing.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ashoka-aptitude-assessment-how-to-prepare",
+    title: "Ashoka Aptitude Assessment: How to Prepare Without Cramming",
+    description: "Build the reasoning, reading and quantitative habits that an aptitude assessment draws on, with a six-week plan.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ashoka-application-essays-and-statements-writing-guide",
+    title: "Writing Ashoka Application Essays: Be Specific, Be Yourself",
+    description: "How to choose a story, show your thinking and revise your application responses for Ashoka and similar liberal arts universities.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ashoka-university-interview-preparation",
+    title: "Ashoka University Interview: How to Prepare for a Real Conversation",
+    description: "What to revise before an Ashoka interview, sample question areas and how to handle a question you cannot answer.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ashoka-university-fees-and-financial-aid-planning",
+    title: "Ashoka University Fees and Financial Aid: How to Plan as a Family",
+    description: "How to read the official fee structure, apply for financial aid on time and compare the real cost with other options.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "flame-university-undergraduate-admission-guide",
+    title: "FLAME University Undergraduate Admissions: A Guide for Applicants",
+    description: "How admission to FLAME University in Pune generally works: application, aptitude test or accepted scores, essay and interview.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "flame-feat-entrance-test-preparation",
+    title: "FEAT Preparation: Getting Ready for the FLAME Entrance Aptitude Test",
+    description: "Prepare for the verbal, quantitative and abstract reasoning skills that FEAT assesses, with a four-week routine.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "flame-university-essay-and-personal-interview-preparation",
+    title: "FLAME Essay and Personal Interview: How to Prepare",
+    description: "Practise timed essay writing and prepare for the online interview, including common question areas and useful habits.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "flame-admission-with-sat-or-act-scores",
+    title: "Applying to FLAME With SAT or ACT Scores: When It Makes Sense",
+    description: "How to decide between submitting a standardised test score and writing FEAT, especially if you also plan to apply abroad.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ashoka-vs-flame-university-how-to-compare",
+    title: "Ashoka or FLAME? How to Compare Two Liberal Education Universities",
+    description: "A neutral checklist for comparing Ashoka University and FLAME University on curriculum, selection, location, cost and fit.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
   }
 ];
