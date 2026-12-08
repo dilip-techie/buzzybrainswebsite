@@ -61,6 +61,7 @@ const routes: { path: string; changeFrequency: ChangeFreq; priority: number }[] 
   { path: '/ioqm-amc-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
   { path: '/amc-8-10-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
   { path: '/maths-kangaroo-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
+  { path: '/ukmt-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
   { path: '/nmtc-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
   { path: '/nsep-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
   { path: '/nsec-coaching-pune', changeFrequency: 'monthly', priority: 0.65 },
