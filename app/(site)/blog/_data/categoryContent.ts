@@ -328,12 +328,12 @@ export const CATEGORY_CONTENT: Record<BlogCategory, CategoryContent> = {
     ],
   },
   'university-admissions': {
-    metaTitle: 'University Admission Guides — Ashoka, FLAME, Christ',
+    metaTitle: 'University Admission Guides — India and Abroad',
     metaDescription:
-      'Independent guides to Ashoka, FLAME and Christ University admissions: selection stages, aptitude tests, essays, interviews, campuses, fees and financial aid planning.',
+      'Independent guides to university admissions: Ashoka, FLAME and Christ in India, plus entry routes, tests and planning for universities in the UK, Europe, Canada and beyond.',
     h1: 'University Admission Guides',
     quickAnswer:
-      'These are BuzzyBrains Academy guides to university admissions. They explain selection processes, admission tests, essays, interviews and timelines. Requirements change every year, so always confirm details on the official university website.',
+      'These are BuzzyBrains Academy guides to university admissions in India and abroad. They explain selection processes, admission tests, essays, interviews and timelines. Requirements change every year, so always confirm details on the official university website.',
     intro: [
       'Different universities select students in very different ways: by public exam, by their own aptitude test, or by essays and interviews. Knowing which applies early makes preparation far calmer.',
       'BuzzyBrains Academy is an independent coaching institute and is not affiliated with the universities discussed in these guides.',

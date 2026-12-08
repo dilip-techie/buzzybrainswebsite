@@ -5117,5 +5117,365 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     category: "university-admissions",
     datePublished: "2026-12-08",
     readingMinutes: 3
+  },
+  {
+    slug: "singapore-sec-exam-from-2027-what-changes-for-maths",
+    title: "Singapore's SEC Exam From 2027: What Changes for Maths Students",
+    description: "The Singapore-Cambridge Secondary Education Certificate replaces separate O-Level and N-Level exams from 2027. What families should know.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "psle-maths-problem-solving-strategies-for-parents",
+    title: "PSLE Maths Problem Solving: Strategies Parents Can Support at Home",
+    description: "Model drawing, working backwards and checking habits that help children with multi-step PSLE-style maths problems.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "additional-mathematics-singapore-how-to-prepare",
+    title: "Additional Mathematics in Singapore: How to Move From Surviving to Scoring",
+    description: "The habits that help secondary students handle A-Maths algebra, trigonometry and calculus with confidence.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "amc-8-and-amc-10-for-students-in-singapore",
+    title: "AMC 8 and AMC 10 for Students in Singapore: How to Take Part and Prepare",
+    description: "How Singapore-based students can approach the American Mathematics Competitions alongside school maths and local contests.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "iit-nit-routes-for-indian-students-in-singapore",
+    title: "Indian Students in Singapore: JEE and the DASA Route to Indian Engineering",
+    description: "Families in Singapore planning an Indian engineering degree can consider JEE and the DASA scheme. How the two differ.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "hkdse-maths-extended-part-m1-or-m2-how-to-choose",
+    title: "HKDSE Maths Extended Part: Should You Choose M1 or M2?",
+    description: "M1 leans towards calculus and statistics, M2 towards calculus and algebra. How to choose based on your intended degree.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ib-diploma-or-hkdse-how-hong-kong-families-decide",
+    title: "IB Diploma or HKDSE: How Hong Kong Families Can Decide",
+    description: "Compare the IB Diploma and the HKDSE on breadth, assessment, language and university plans.",
+    category: "ib",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "maths-competitions-for-students-in-hong-kong",
+    title: "Maths Competitions for Students in Hong Kong: Where to Start",
+    description: "A beginner's map of local and international maths contests that Hong Kong students can consider, and how to prepare.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "studying-in-hong-kong-with-ib-a-level-or-cbse",
+    title: "Applying to Hong Kong Universities From IB, A-Level or CBSE",
+    description: "How international and non-JUPAS applicants can plan an application to Hong Kong's universities.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "sat-preparation-for-students-in-hong-kong",
+    title: "SAT Preparation for Hong Kong Students: A Practical Timeline",
+    description: "When to take the digital SAT, how to fit it around HKDSE or IB study and what to practise.",
+    category: "sat-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "dubai-university-admission-after-emsat-what-grade-12-needs",
+    title: "After EmSAT: What Grade 12 Students in Dubai Need for University Entry",
+    description: "EmSAT stopped being required for Grade 12 university admission in the UAE in late 2024. Here is what to check now.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "jee-preparation-for-students-in-dubai",
+    title: "JEE Preparation From Dubai: Planning Two Years Around School",
+    description: "How CBSE and other students in Dubai can plan JEE Main and Advanced preparation alongside school.",
+    category: "iit-jee",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "cbse-maths-in-dubai-how-to-build-strong-foundations",
+    title: "CBSE Maths in Dubai: Building Foundations From Grade 6 to 10",
+    description: "What to secure at each stage of middle and secondary maths so that board and entrance preparation is easier later.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "maths-olympiads-for-students-in-dubai",
+    title: "Maths Olympiads for Students in Dubai: Choosing the Right Contest",
+    description: "An overview of contests such as SOF, Math Kangaroo and AMC for Dubai students, with preparation advice.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "sat-for-dubai-students-igcse-ib-and-cbse",
+    title: "SAT for Dubai Students: IGCSE, IB and CBSE Starting Points",
+    description: "How students from different curricula in Dubai can approach the digital SAT and where each usually needs work.",
+    category: "sat-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "studying-in-germany-after-class-12-studienkolleg-explained",
+    title: "Studying in Germany After Class 12: Direct Entry or Studienkolleg?",
+    description: "Indian Class 12 certificates often lead to a preparatory Studienkolleg year. What that means and what to verify.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "bocconi-test-or-sat-for-business-and-economics-in-italy",
+    title: "Bocconi Admissions: The Bocconi Test, SAT or ACT?",
+    description: "Bocconi's undergraduate programmes accept its own online test, the SAT or the ACT. How to choose which to prepare.",
+    category: "sat-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "netherlands-numerus-fixus-programmes-selection-guide",
+    title: "Dutch Numerus Fixus Programmes: Deadlines and Selection Explained",
+    description: "Some Dutch bachelor's programmes limit places and select applicants early. How to plan for a numerus fixus application.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "math-kangaroo-preparation-guide-for-students-in-europe",
+    title: "Math Kangaroo: A Preparation Guide for Students in Europe",
+    description: "How the Math Kangaroo contest works by age group and how to build the reasoning it rewards.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "english-tests-for-european-universities-ielts-planning",
+    title: "IELTS for European Universities: When to Take It and What Score to Plan For",
+    description: "How to check language requirements for English-taught degrees in Europe and plan IELTS around school.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "tmua-preparation-guide-for-maths-and-computing-applicants",
+    title: "TMUA Preparation: A Guide for Maths, Computing and Economics Applicants",
+    description: "The Test of Mathematics for University Admission is used by a growing list of UK courses. How to prepare for its two papers.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "esat-guide-for-engineering-and-science-applicants",
+    title: "ESAT Explained: Preparing for Engineering and Science Admissions",
+    description: "The Engineering and Science Admissions Test is used by Cambridge, Imperial, Oxford and others for selected courses.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ucas-three-question-personal-statement-for-stem-applicants",
+    title: "The UCAS Three-Question Personal Statement: A Guide for STEM Applicants",
+    description: "UCAS now asks three structured questions in place of one essay. How maths and science applicants can answer each.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "eleven-plus-maths-preparation-without-burnout",
+    title: "11 Plus Maths Preparation Without the Burnout",
+    description: "How to prepare a child for 11 plus maths and reasoning with short routines and realistic expectations.",
+    category: "foundation",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "a-level-further-maths-is-it-worth-it",
+    title: "A-Level Further Maths: Is It Worth Taking?",
+    description: "Who benefits from Further Mathematics, what it involves and how to cope with the pace.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "psat-nmsqt-preparation-for-us-juniors",
+    title: "PSAT/NMSQT Preparation: What US Juniors Should Know",
+    description: "Why the junior-year PSAT matters for National Merit and how to prepare without a heavy course.",
+    category: "sat-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ap-calculus-ab-or-bc-how-to-choose",
+    title: "AP Calculus AB or BC: Which Should You Take?",
+    description: "BC covers everything in AB plus further topics. How to choose based on preparation, pace and intended major.",
+    category: "ap-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "sat-act-required-again-which-us-colleges-want-scores",
+    title: "Test Scores Are Back: Planning SAT or ACT for Fall 2027 and 2028",
+    description: "Several selective US colleges require SAT or ACT scores again, with different starting years. How to plan safely.",
+    category: "sat-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "amc-8-preparation-plan-for-us-middle-school-students",
+    title: "AMC 8 Preparation: A Plan for US Middle School Students",
+    description: "The topics, practice routine and test-day strategy for the January AMC 8.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "algebra-1-in-8th-grade-planning-the-path-to-calculus",
+    title: "Algebra 1 in 8th Grade: Planning the Path to Calculus",
+    description: "How course sequencing in middle school affects high school maths options, and how to tell if a student is ready.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "euclid-contest-preparation-guide-for-grade-12",
+    title: "Euclid Contest Preparation: A Guide for Grade 12 Students",
+    description: "The Euclid is Waterloo's senior maths contest, held in April, with written solutions. How to prepare for it.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "pascal-cayley-fermat-contests-which-one-to-write",
+    title: "Pascal, Cayley or Fermat? Choosing Your Waterloo Maths Contest",
+    description: "These February contests are set by grade level. Which to write and how to prepare.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "gauss-contest-grade-7-and-8-preparation",
+    title: "Gauss Contest: Helping Grade 7 and 8 Students Prepare",
+    description: "A friendly first contest from the University of Waterloo, with a simple eight-week practice routine.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ontario-grade-12-maths-courses-for-university-engineering",
+    title: "Ontario Grade 12 Maths for University: Advanced Functions and Calculus",
+    description: "Why Advanced Functions and Calculus and Vectors matter for many programmes, and how to keep grades strong.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "applying-to-canadian-universities-from-india",
+    title: "Applying to Canadian Universities From India: A Planning Guide",
+    description: "Requirements, supplementary applications, English tests and study permit planning for Class 12 students.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "australian-mathematics-competition-preparation-guide",
+    title: "Australian Mathematics Competition: How to Prepare by Year Level",
+    description: "A preparation guide for the Australian Mathematics Competition, from primary puzzles to the hardest senior questions.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "maths-methods-or-specialist-maths-how-to-choose",
+    title: "Maths Methods or Specialist Maths: Choosing Your Year 11 and 12 Subjects",
+    description: "How to decide on senior maths in Australia, covering prerequisites, workload and scaling.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ucat-anz-preparation-guide-for-year-12",
+    title: "UCAT ANZ: A Preparation Guide for Medicine and Dentistry Applicants",
+    description: "The subtests in the University Clinical Aptitude Test for Australia and New Zealand, and how to plan around Year 12.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "selective-high-school-test-maths-and-thinking-skills",
+    title: "Selective School Tests: Preparing for Maths and Thinking Skills",
+    description: "How to support a child preparing for selective high school entry tests in Australia without over-drilling.",
+    category: "foundation",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "australian-students-applying-to-indian-or-us-universities",
+    title: "From Australia to US or Indian Universities: Tests and Timing",
+    description: "Planning SAT, subject prerequisites and application dates when the Australian school year does not match overseas cycles.",
+    category: "sat-exam",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ncea-replacement-nzce-and-nzace-what-families-should-know",
+    title: "NCEA Is Being Replaced: What NZCE and NZACE Mean for Your Child",
+    description: "New Zealand has announced new senior qualifications phasing in from 2028 to 2030. Which students are affected.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "ncea-level-3-calculus-how-to-aim-for-excellence",
+    title: "NCEA Level 3 Calculus: How to Work Towards Excellence",
+    description: "Habits for differentiation, integration and complex number standards, from Achieved to Excellence.",
+    category: "maths-tuition",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "new-zealand-scholarship-calculus-preparation",
+    title: "New Zealand Scholarship Calculus: Preparing for the Next Level",
+    description: "Scholarship examinations stretch top Year 13 students beyond NCEA Level 3. How to prepare for the calculus paper.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "maths-competitions-for-new-zealand-students",
+    title: "Maths Competitions for New Zealand Students: Where to Begin",
+    description: "School, regional and international maths contests that students in New Zealand can consider.",
+    category: "olympiad",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
+  },
+  {
+    slug: "medicine-entry-from-new-zealand-what-to-plan",
+    title: "Planning for Medicine in New Zealand: Subjects, Routes and Tests",
+    description: "The general routes into medical school at Otago and Auckland, and what Year 12 and 13 students can prepare.",
+    category: "university-admissions",
+    datePublished: "2026-12-08",
+    readingMinutes: 3
   }
 ];
