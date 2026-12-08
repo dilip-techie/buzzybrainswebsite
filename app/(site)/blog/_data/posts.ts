@@ -13,6 +13,7 @@ import { INTERNATIONAL_POSTS_2 } from './posts-international-2';
 import { CHRIST_BBA_POSTS } from './posts-christ-bba';
 import { COMPUTING_ADVANTAGE_POSTS } from './posts-computing-advantages';
 import { ENTRANCE_UNIVERSITY_POSTS } from './posts-entrance-universities';
+import { COUNTRY_POSTS } from './posts-by-country';
 
 export type BlogBlock =
   | { kind: 'p'; text: string }
@@ -51651,6 +51652,7 @@ export const BLOG_POSTS: BlogPost[] = [
   ...CHRIST_BBA_POSTS,
   ...COMPUTING_ADVANTAGE_POSTS,
   ...ENTRANCE_UNIVERSITY_POSTS,
+  ...COUNTRY_POSTS,
 ];
 
 export function getPostBySlug(slug: string): BlogPost | undefined {

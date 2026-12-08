@@ -95,7 +95,7 @@ const CATEGORY_BLURB: Record<BlogCategory, string> = {
   cat: 'MBA/PGP entrance, after graduation',
   'coding-olympiad': 'ZIO, INOI, IOI & competitive programming',
   'board-exams': 'CBSE/ICSE mock papers & examiner-style evaluation',
-  'university-admissions': 'Ashoka, FLAME & Christ: tests, essays, interviews',
+  'university-admissions': 'Tests, essays & entry routes, India and abroad',
 };
 
 const POSTS_BY_DATE = [...BLOG_POSTS].sort(
