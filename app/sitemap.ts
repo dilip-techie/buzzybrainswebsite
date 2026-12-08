@@ -43,6 +43,7 @@ const routes: { path: string; changeFrequency: ChangeFreq; priority: number }[] 
   { path: '/top-rankers-program', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/12th-board-pcm', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/12th-board-pcb', changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/bitsat-exam', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/mht-cet-crash-course-pune', changeFrequency: 'weekly', priority: 0.85 },
   { path: '/10th-cbse-crash-course-pune', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/10th-icse-crash-course-pune', changeFrequency: 'weekly', priority: 0.8 },
@@ -71,6 +72,7 @@ const routes: { path: string; changeFrequency: ChangeFreq; priority: number }[] 
   { path: '/ap-exam', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/sat-exam', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/act-exam', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/ielts-exam', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/clat-exam', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/ivy-league-counselling', changeFrequency: 'monthly', priority: 0.7 },
 

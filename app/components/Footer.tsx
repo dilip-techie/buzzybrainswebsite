@@ -46,6 +46,7 @@ export default function Footer() {
               <li><Link prefetch={false} href="/top-rankers-program">Top Rankers JEE/NEET</Link></li>
               <li><Link prefetch={false} href="/12th-board-pcm">IIT-JEE</Link></li>
               <li><Link prefetch={false} href="/12th-board-pcb">NEET</Link></li>
+              <li><Link prefetch={false} href="/bitsat-exam">BITSAT Coaching</Link></li>
               <li><Link prefetch={false} href="/12th-board">Not Sure? Compare PCM vs PCB</Link></li>
               <li><Link prefetch={false} href="/test-series">Board Test Series</Link></li>
               <li><Link prefetch={false} href="/olympiad-math">Maths Excellence</Link></li>
@@ -87,6 +88,7 @@ export default function Footer() {
               <li><Link prefetch={false} href="/ap-exam">AP Exams</Link></li>
               <li><Link prefetch={false} href="/sat-exam">SAT Exam</Link></li>
               <li><Link prefetch={false} href="/act-exam">ACT Exam</Link></li>
+              <li><Link prefetch={false} href="/ielts-exam">IELTS Coaching</Link></li>
               <li><Link prefetch={false} href="/ivy-league-counselling">Ivy League Counselling</Link></li>
               <li><Link prefetch={false} href="/international-boards-coaching-pune">International Boards Coaching Pune — Guide</Link></li>
               <li><Link prefetch={false} href="/online-coaching-for-nri-students">Online Coaching for NRI Students</Link></li>

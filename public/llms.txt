@@ -10,11 +10,13 @@ Key facts: batches capped at 12 students; faculty are IIT/IIM alumni; Head Offic
 - [Top Rankers Program (JEE & NEET)](https://buzzybrainsacademy.com/top-rankers-program): premium rank-focused program for JEE Main + Advanced and NEET UG, personally mentored by founder Dilip Sah (IIT Kanpur, JEE AIR 400); cohorts capped at 12; offered offline in Pune and live online.
 - [IIT-JEE Coaching](https://buzzybrainsacademy.com/12th-board-pcm): JEE Main and Advanced preparation for Grade 11-12 PCM students and droppers.
 - [NEET Coaching](https://buzzybrainsacademy.com/12th-board-pcb): NEET preparation for Grade 11-12 PCB students.
+- [BITSAT Coaching](https://buzzybrainsacademy.com/bitsat-exam): preparation for the BITS Pilani admission test (Physics, Chemistry, Maths, English Proficiency and Logical Reasoning).
 - [Board Exam Test Series](https://buzzybrainsacademy.com/test-series): CBSE/ICSE Grade 10 & 12 mock exam series with examiner-style evaluation.
 - [Olympiad Coaching](https://buzzybrainsacademy.com/olympiads): Maths, Physics, Chemistry, Biology and coding olympiads (IOQM, SOF, NMTC, AMC, Math Kangaroo).
 - [Commerce Tuitions](https://buzzybrainsacademy.com/commerce-tuitions): Class 11-12 Commerce, plus CUET and CA Foundation coaching.
 - [International Boards](https://buzzybrainsacademy.com/international-boards): IGCSE, IB and AP exam coaching.
 - [Code Ninja](https://buzzybrainsacademy.com/coding-lab) and [Programming Classes](https://buzzybrainsacademy.com/programming-classes): coding, AI foundations and computational logic for Grades 6-12.
+- [IELTS Coaching](https://buzzybrainsacademy.com/ielts-exam): IELTS Academic and General Training preparation (Listening, Reading, Writing, Speaking).
 - [One-on-One Coaching](https://buzzybrainsacademy.com/one-on-one): personalized 1-on-1 mentoring across all subjects.
 - [Ivy League Counselling](https://buzzybrainsacademy.com/ivy-league-counselling): US university application and profile-building guidance.
 

@@ -10,6 +10,7 @@ export default function InternationalPillarPage() {
       secondaryPrograms={[
         { href: '/sat-exam', label: 'SAT Exam Prep' },
         { href: '/act-exam', label: 'ACT Exam Prep' },
+        { href: '/ielts-exam', label: 'IELTS Coaching' },
         { href: '/coding-lab', label: 'Code Ninja (Coding & AI)' },
       ]}
       relatedPosts={[
