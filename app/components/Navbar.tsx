@@ -63,6 +63,7 @@ const OLYMPIAD_PREP_MEGA_MENU: MegaMenuGroup[] = [
       { href: '/sof-imo-coaching-pune', label: 'SOF IMO' },
       { href: '/ioqm-coaching-pune', label: 'IOQM' },
       { href: '/nmtc-coaching-pune', label: 'NMTC' },
+      { href: '/amc-8-coaching-pune', label: 'AMC 8 (Grades 5–8)' },
       { href: '/amc-8-10-coaching-pune', label: 'AMC 8 / AMC 10' },
       { href: '/maths-kangaroo-coaching-pune', label: 'Maths Kangaroo' },
       { href: '/ukmt-coaching-pune', label: 'UKMT Maths Challenges' },
