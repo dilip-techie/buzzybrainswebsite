@@ -5477,5 +5477,565 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     category: "university-admissions",
     datePublished: "2026-12-08",
     readingMinutes: 3
+  },
+  {
+    slug: "best-courses-after-12th-commerce-complete-guide",
+    title: "Best Courses After 12th Commerce: A Complete Guide for Students and Parents",
+    description: "A clear overview of the main courses after 12th Commerce, from B.Com, BBA and CA to law, economics, design and analytics, with who each suits and what to check before choosing.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "commerce-with-maths-or-without-maths-how-it-changes-your-career-options",
+    title: "Commerce With Maths or Without Maths: How It Changes Your Career Options",
+    description: "Does taking Maths in Class 11 Commerce matter? A practical comparison of the careers that need Maths, the ones that do not and how to decide if you are still choosing.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "bcom-vs-bba-vs-bms-which-degree-after-12th-commerce",
+    title: "B.Com vs BBA vs BMS: Which Degree After 12th Commerce Is Right for You?",
+    description: "A fair comparison of B.Com, BBA and BMS after 12th Commerce: what each teaches, who it suits, how admissions work and how to choose between them.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "careers-in-finance-and-fintech-for-commerce-students",
+    title: "Careers in Finance and Fintech for Commerce Students",
+    description: "How commerce students can build careers in finance and fintech: roles, skills, qualifications and a simple plan to start while still in school or college.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "acca-cpa-and-cfa-international-careers-for-commerce-students",
+    title: "ACCA, CPA and CFA: International Career Options for Commerce Students",
+    description: "What ACCA, CPA and CFA are, how they differ from CA and one another, who they suit and how commerce students can plan an international finance career.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "entrepreneurship-and-business-careers-for-commerce-students",
+    title: "Entrepreneurship and Business Careers for Commerce Students",
+    description: "How commerce students can start a business or join a family firm: skills to build, how to test ideas, what education helps and the risks to plan for.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "marketing-sales-and-brand-management-careers-for-commerce-students",
+    title: "Marketing, Sales and Brand Management Careers for Commerce Students",
+    description: "What marketing, sales and brand management careers involve, the skills they need, how commerce students can enter them and what to do in college to prepare.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "commerce-careers-without-ca-or-mba-ten-good-options",
+    title: "Commerce Careers Without CA or MBA: Ten Good Options",
+    description: "Not every commerce student wants CA or an MBA. Ten solid career options for commerce students, with what each involves and how to get started.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "skills-every-commerce-student-should-build-before-graduation",
+    title: "Skills Every Commerce Student Should Build Before Graduation",
+    description: "The practical skills that make commerce graduates employable: Excel, communication, financial literacy, basic data and tools, and how to build them alongside your degree.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "how-to-choose-a-career-after-12th-commerce-a-five-step-framework",
+    title: "How to Choose a Career After 12th Commerce: A Five-Step Framework",
+    description: "A practical five-step framework to choose a career after 12th Commerce, from self-assessment and research to shortlisting, testing options and making a flexible plan.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "how-to-become-a-ca-after-12th-a-step-by-step-roadmap",
+    title: "How to Become a CA After 12th: A Step-by-Step Roadmap",
+    description: "The route to becoming a Chartered Accountant after 12th, step by step: registration, Foundation, Intermediate, articleship and Final, with tips on planning each stage.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "ca-foundation-exam-eligibility-pattern-and-preparation-guide",
+    title: "CA Foundation Exam: Eligibility, Pattern and Preparation Guide",
+    description: "Everything students need to know about the CA Foundation exam: who can register, the four papers, how marking works in broad terms and how to prepare in a structured way.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "ca-foundation-six-month-study-plan",
+    title: "CA Foundation Six-Month Study Plan: Month-by-Month Schedule",
+    description: "A realistic six-month study plan for CA Foundation: what to study each month, how to balance four subjects, when to start mock tests and how to revise in the final weeks.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "ca-intermediate-guide-groups-subjects-and-strategy",
+    title: "CA Intermediate Guide: Groups, Subjects and Strategy",
+    description: "A guide to the CA Intermediate stage: the two groups, the subjects each covers, how to plan your preparation and common mistakes to avoid.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "ca-articleship-how-to-choose-a-firm-and-what-to-expect",
+    title: "CA Articleship: How to Choose a Firm and What to Expect",
+    description: "What CA articleship is, how to choose a firm, what you will learn, how to balance work with study and what to ask before you join.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "ca-final-preparation-strategy-and-time-management",
+    title: "CA Final Preparation: Strategy and Time Management",
+    description: "How to prepare for CA Final: understanding the subjects, building a study calendar, practising answer writing, using mock tests and staying consistent over a long preparation.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "ca-vs-cma-vs-cs-vs-acca-which-professional-course-to-choose",
+    title: "CA vs CMA vs CS vs ACCA: Which Professional Course Should You Choose?",
+    description: "A side-by-side comparison of CA, CMA, CS and ACCA: what each focuses on, typical careers, who each suits and how to decide.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "careers-after-ca-practice-industry-and-finance-leadership",
+    title: "Careers After CA: Practice, Industry and Finance Leadership",
+    description: "What Chartered Accountants do after qualifying: running a practice, joining industry or consulting, moving into finance leadership or starting a business, with how to plan each path.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "balancing-b-com-and-ca-a-practical-guide",
+    title: "Balancing B.Com and CA: A Practical Guide",
+    description: "How to manage a B.Com degree alongside the CA course: choosing a college, planning your timetable, handling attendance and exams, and avoiding burnout.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "why-students-struggle-in-ca-exams-common-mistakes-and-fixes",
+    title: "Why Students Struggle in CA Exams: Common Mistakes and Fixes",
+    description: "The most common reasons students struggle in CA exams, from weak foundations and poor revision to bad answer writing, and practical fixes for each.",
+    category: "commerce",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "how-to-become-a-lawyer-in-india-after-12th-roadmap",
+    title: "How to Become a Lawyer in India After 12th: A Complete Roadmap",
+    description: "The route to becoming a lawyer in India after 12th: entrance exams, the five-year integrated LLB, enrolling with the Bar Council, the bar exam and the main career paths.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "clat-vs-ailet-vs-other-law-entrance-exams-which-to-take",
+    title: "CLAT vs AILET vs Other Law Entrance Exams: Which Should You Take?",
+    description: "A comparison of CLAT, AILET and other law entrance exams in India, who conducts them, which institutions use them and how to choose which to prepare for.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "five-year-integrated-llb-vs-three-year-llb-which-route",
+    title: "Five-Year Integrated LLB vs Three-Year LLB: Which Route Is Right?",
+    description: "How the five-year integrated law degree after 12th compares with the three-year LLB after graduation: eligibility, cost, time, college options and who each route suits.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "law-specialisations-corporate-criminal-ip-tax-and-more",
+    title: "Law Specialisations: Corporate, Criminal, IP, Tax and More",
+    description: "An overview of the main areas of law you can specialise in, what each involves, the skills needed and how to explore them during law school.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "a-day-in-the-life-of-a-lawyer-litigation-vs-corporate-vs-in-house",
+    title: "A Day in the Life of a Lawyer: Litigation vs Corporate vs In-House",
+    description: "What a typical working day looks like for litigators, corporate lawyers and in-house counsel, with the pros and challenges of each so students can picture the work.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "how-to-become-a-judge-the-judiciary-path-after-llb",
+    title: "How to Become a Judge: The Judiciary Path After LLB",
+    description: "How to become a judge in India through the judicial services exams: eligibility in broad terms, the stages of selection, preparation tips and alternative paths.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "skills-every-law-student-needs-reading-writing-and-argument",
+    title: "Skills Every Law Student Needs: Reading, Writing and Argument",
+    description: "The core skills that make law students successful, from fast, careful reading to clear legal writing and persuasive argument, with simple ways to practise each.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "how-to-choose-a-law-school-nlu-vs-private-universities",
+    title: "How to Choose a Law School: NLU vs Private Universities",
+    description: "How to compare National Law Universities and private law schools: admissions, faculty, internships, fees, placements and the questions to ask before you apply.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "legal-internships-how-to-build-experience-during-law-school",
+    title: "Legal Internships: How to Build Experience During Law School",
+    description: "How to find and make the most of legal internships: courts, law firms, NGOs and in-house teams, when to start, how to apply and what to do while you are there.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "careers-after-llb-beyond-the-courtroom",
+    title: "Careers After LLB Beyond the Courtroom",
+    description: "Law careers outside the courtroom: in-house counsel, compliance, legal tech, policy, academia, arbitration, civil services and more, with how to prepare for each.",
+    category: "clat",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "best-career-options-after-12th-arts-humanities-complete-guide",
+    title: "Best Career Options After 12th Arts (Humanities): A Complete Guide",
+    description: "A complete guide to career options after 12th Arts or Humanities: psychology, law, journalism, civil services, teaching, design, social work, languages and more, with how to choose.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "psychology-careers-after-12th-arts-degrees-and-scope",
+    title: "Psychology Careers After 12th: Degrees, Specialisations and Scope",
+    description: "How to build a career in psychology after 12th Arts: degrees, specialisations such as clinical, counselling and organisational psychology, licensing, skills and realistic scope.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "civil-services-after-12th-arts-how-to-start-early",
+    title: "Civil Services After 12th Arts: How to Start Early and Build the Right Foundation",
+    description: "How arts students can prepare for civil services: understanding the UPSC stages, choosing a graduation, building reading habits and a realistic timeline from Class 11 onwards.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "teaching-and-education-careers-for-arts-students",
+    title: "Teaching and Education Careers for Arts Students",
+    description: "How arts students can build careers in teaching and education: school teaching, college lecturing, training, curriculum design and ed-tech, with the qualifications and eligibility tests to know.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "history-political-science-and-sociology-careers-what-you-can-do",
+    title: "History, Political Science and Sociology: What Careers Can You Build?",
+    description: "What you can do with a degree in history, political science or sociology: research, policy, civil services, journalism, teaching, development work and more, with skills to build.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "liberal-arts-degrees-in-india-and-abroad-what-to-know",
+    title: "Liberal Arts Degrees in India and Abroad: What Students Should Know",
+    description: "What a liberal arts degree is, how it differs from a traditional BA, where you can study it in India and abroad, who it suits and what to check before applying.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "social-work-ngo-and-development-sector-careers",
+    title: "Social Work, NGO and Development Sector Careers: A Guide for Students",
+    description: "How to build a career in social work and the development sector: degrees, roles in NGOs and programmes, skills, the realities of the work and how to start with volunteering.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "languages-translation-and-linguistics-careers",
+    title: "Languages, Translation and Linguistics Careers: What Arts Students Can Do",
+    description: "Careers for students who love languages: translation, interpretation, teaching, content and localisation, linguistics and language technology, with courses and skills to build.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "fine-arts-music-and-performing-arts-careers-after-12th",
+    title: "Fine Arts, Music and Performing Arts Careers After 12th",
+    description: "How to build a career in fine arts, music, dance and theatre after 12th: courses, entrance routes, building a portfolio, making a living and keeping a backup plan.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "myths-about-the-arts-stream-and-what-is-actually-true",
+    title: "Myths About the Arts Stream and What Is Actually True",
+    description: "Common myths about choosing the arts stream, such as low scope or weak students, and a calm look at what is actually true, with examples of careers and how to decide.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 6
+  },
+  {
+    slug: "careers-in-design-complete-guide-for-students",
+    title: "Careers in Design: A Complete Guide for Students After 10th and 12th",
+    description: "A complete guide to design careers: UX and UI, graphic, fashion, interior, product and animation design, with the courses, entrance exams, skills and portfolio you need to get started.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "ux-ui-design-career-skills-courses-and-portfolio",
+    title: "UX and UI Design Career: Skills, Courses and How to Build a Portfolio",
+    description: "What UX and UI designers do, the skills and tools to learn, courses and degrees that help, how to build a portfolio of projects and how to start as a student.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "graphic-design-and-visual-communication-career-guide",
+    title: "Graphic Design and Visual Communication: Career Guide for Students",
+    description: "What graphic designers do, the skills and software involved, the courses and entrance routes, the work you can do and how to build a first portfolio as a student.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "fashion-design-career-nift-and-other-routes",
+    title: "Fashion Design Career: NIFT and Other Routes After 12th",
+    description: "How to build a career in fashion design: what designers do, education routes including NIFT and other institutes, skills, portfolio and the business side of fashion.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "interior-design-career-after-12th",
+    title: "Interior Design Career After 12th: Courses, Skills and Scope",
+    description: "What interior designers do, how interior design differs from architecture, courses after 12th, skills and software to learn, and how to begin building experience as a student.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "product-and-industrial-design-careers-uceed-and-nid",
+    title: "Product and Industrial Design Careers: UCEED, NID and Other Routes",
+    description: "What product and industrial designers do, the routes into the field through exams such as UCEED and NID, the skills and projects that help and where graduates work.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "animation-vfx-and-game-design-careers",
+    title: "Animation, VFX and Game Design Careers: Skills, Courses and Scope",
+    description: "Careers in animation, visual effects and game design: roles, the skills and software to learn, courses, building a showreel and what to expect from the industry.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "how-to-build-a-design-portfolio-for-college-admission",
+    title: "How to Build a Design Portfolio for College Admission",
+    description: "A practical guide to building a design portfolio for college admission: what to include, how many projects, how to explain your process, common mistakes and how to start in school.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "design-entrance-exams-uceed-nid-dat-nift-and-others-explained",
+    title: "Design Entrance Exams Explained: UCEED, NID DAT, NIFT and Others",
+    description: "An overview of the main design entrance exams in India, UCEED, NID DAT, NIFT and others, what they test, who they suit and how to plan your preparation. Check official notices for current details.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "is-design-a-good-career-realistic-scope-skills-and-expectations",
+    title: "Is Design a Good Career? Realistic Scope, Skills and Expectations",
+    description: "An honest look at whether design is a good career: demand, pay and growth in broad terms, the skills that matter, the challenges and how to decide if it fits you.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "careers-in-communication-complete-guide",
+    title: "Careers in Communication: A Complete Guide for Students",
+    description: "A complete guide to careers in communication and media: journalism, public relations, content, digital marketing, advertising and corporate communications, with courses, skills and how to start.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "journalism-career-after-12th-courses-skills-and-scope",
+    title: "Journalism Career After 12th: Courses, Skills and Scope",
+    description: "How to become a journalist after 12th: courses, entrance routes, the skills that matter, print, digital and broadcast roles, ethics and how to build experience while studying.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "public-relations-pr-career-guide-for-students",
+    title: "Public Relations (PR) Career Guide for Students",
+    description: "What public relations professionals do, the courses and skills involved, how PR differs from advertising and journalism, and how students can build experience and a first portfolio.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "content-writing-and-copywriting-careers",
+    title: "Content Writing and Copywriting Careers: Skills, Pay Paths and How to Start",
+    description: "What content writers and copywriters do, how the two roles differ, the skills and tools needed, how to build a portfolio as a student and where the work is found.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "digital-marketing-and-social-media-careers",
+    title: "Digital Marketing and Social Media Careers: Roles, Skills and How to Start",
+    description: "Careers in digital marketing and social media: SEO, content, paid ads, email, analytics and community management, with the skills to learn and a plan to build experience as a student.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "corporate-communications-and-brand-careers",
+    title: "Corporate Communications and Brand Careers: What They Involve and How to Enter",
+    description: "What corporate communications and brand teams do, the roles and skills involved, how students can prepare and how these careers connect to PR, marketing and management.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "tv-radio-and-video-journalism-careers",
+    title: "TV, Radio and Video Journalism Careers: Roles, Skills and Training",
+    description: "Careers in television, radio and online video journalism: anchors, reporters, producers, editors and video creators, with the training, skills and experience that help students get started.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "advertising-careers-creative-strategy-and-media-planning",
+    title: "Advertising Careers: Creative, Strategy and Media Planning",
+    description: "The main careers in advertising: copywriter, art director, strategist, account manager and media planner, with the skills and education needed and how to build a student portfolio.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "how-to-build-communication-skills-as-a-student",
+    title: "How to Build Communication Skills as a Student: A Practical Plan",
+    description: "A practical plan to improve speaking, writing, listening and presentation skills as a student, with weekly habits, simple exercises and ways to practise in school and online.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "mass-communication-courses-and-colleges-how-to-choose",
+    title: "Mass Communication Courses and Colleges: How to Choose the Right One",
+    description: "How to compare mass communication and journalism courses and colleges: curriculum, practical training, faculty, internships, placements, fees and the questions to ask before applying.",
+    category: "career-guidance",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "understanding-your-teenager-what-is-changing-and-why",
+    title: "Understanding Your Teenager: What Is Changing and Why",
+    description: "Why teenagers seem to change overnight: brain development, hormones, identity, peers and school pressure, and how understanding the changes helps parents respond with patience instead of conflict.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "how-to-talk-to-your-teenager-communication-that-works",
+    title: "How to Talk to Your Teenager: Communication That Actually Works",
+    description: "Practical ways to talk to teenagers so they listen and open up: choosing the right moment, listening first, asking better questions, staying calm and repairing conversations that go wrong.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "handling-teen-anger-and-mood-swings",
+    title: "Handling Teen Anger and Mood Swings: What Parents Can Do",
+    description: "How to respond when your teenager is angry or moody: staying calm, setting limits on behaviour without dismissing feelings, helping them cool down and spotting when mood swings need more help.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "screen-time-and-social-media-setting-limits-teens-accept",
+    title: "Screen Time and Social Media: Setting Limits That Teens Will Accept",
+    description: "How to set realistic screen and social media limits with teenagers: agreeing rules together, protecting sleep and study, talking about online safety and modelling healthy habits.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "academic-pressure-and-exam-stress-how-parents-can-help",
+    title: "Academic Pressure and Exam Stress: How Parents Can Help Teenagers",
+    description: "How parents can reduce exam stress and academic pressure: setting realistic expectations, protecting sleep and meals, talking about effort rather than marks and noticing when stress becomes too much.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 8
+  },
+  {
+    slug: "setting-rules-and-boundaries-with-teenagers",
+    title: "Setting Rules and Boundaries With Teenagers: Firm, Fair and Flexible",
+    description: "How to set rules that teenagers respect: explaining the reasons, involving them in decisions, being consistent, choosing consequences wisely and adjusting as they grow more responsible.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "peer-pressure-and-friendships-guiding-without-controlling",
+    title: "Peer Pressure and Friendships: Guiding Your Teen Without Controlling Them",
+    description: "How to help teenagers handle peer pressure and friendships: staying interested, building confidence, discussing values, handling unhealthy friendships and knowing when to step in.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "teen-sleep-food-and-routine-habits-that-help",
+    title: "Teen Sleep, Food and Routine: Habits That Help Mood, Focus and Health",
+    description: "Why sleep, food and routine matter for teenagers, how much sleep teens commonly need, how to manage late nights, healthy eating and activity, and how to build habits without constant arguments.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "warning-signs-when-to-seek-professional-help-for-a-teen",
+    title: "Warning Signs: When to Seek Professional Help for Your Teenager",
+    description: "Signs that a teenager may need professional support, such as lasting changes in mood, sleep, appetite, school and friendships, and what parents can do: talk, involve a school counsellor or doctor and act on safety concerns.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
+  },
+  {
+    slug: "helping-your-teen-choose-a-career-without-pressure",
+    title: "Helping Your Teen Choose a Career Without Pressure",
+    description: "How parents can support career decisions without pushing: listening to interests, sharing information, exploring options together, handling disagreements and keeping the focus on fit, not status.",
+    category: "parenting",
+    datePublished: "2026-12-09",
+    readingMinutes: 7
   }
 ];

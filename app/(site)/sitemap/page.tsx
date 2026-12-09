@@ -126,6 +126,8 @@ const BLOG_CATEGORY_ORDER: BlogCategory[] = [
   'ivy-colleges',
   'coding',
   'coding-olympiad',
+  'career-guidance',
+  'parenting',
 ];
 
 export default function SitemapPage() {
