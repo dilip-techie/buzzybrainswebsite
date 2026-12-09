@@ -1,4 +1,5 @@
 import '@/app/tailwind.css';
+import Link from 'next/link';
 import OfferBanner from '@/components/OfferBanner';
 import EliteBatchBanner from '@/components/EliteBatchBanner';
 import { ListChecks, GraduationCap, Users, Ban, Timer, BrainCircuit, ClipboardCheck } from 'lucide-react';
@@ -14,6 +15,9 @@ import FAQ from '@/components/olympiad/FAQ';
 import LeadForm from '@/components/olympiad/LeadForm';
 import FinalCTA from '@/components/olympiad/FinalCTA';
 import { amcTracks, amcFaqs } from '@/lib/olympiad/data';
+
+// Point the AMC 8 card at the dedicated AMC 8 page (amcTracks is shared with that page, so override here).
+const tracks = amcTracks.map((t) => (t.id === 'amc-8' ? { ...t, href: '/amc-8-coaching-pune' } : t));
 
 const stats: StatItem[] = [
   { icon: GraduationCap, value: '25+', label: 'Years of teaching excellence' },
@@ -46,6 +50,22 @@ export default function Amc810CoachingPunePage() {
         visual={<AmcHeroVisual />}
       />
       <TrustBar stats={stats} />
+      <section className="bg-oly-paper py-6">
+        <div className="oly-container">
+          <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-oly-line bg-white px-6 py-5">
+            <p className="max-w-3xl text-[15px] font-semibold leading-snug text-oly-ink">
+              Preparing for AMC 8 only? Visit our dedicated AMC 8 coaching page for the AMC 8 format, student results and batches.
+            </p>
+            <Link
+              prefetch={false}
+              href="/amc-8-coaching-pune"
+              className="oly-glow-btn inline-flex items-center justify-center rounded-xl px-5 py-3 text-[14px] font-bold"
+            >
+              View AMC 8 Coaching
+            </Link>
+          </div>
+        </div>
+      </section>
       <EliteBatchBanner program="AMC" href="#oly-lead-form" />
       <OfferBanner
         tag="100% FREE"
@@ -62,7 +82,7 @@ export default function Amc810CoachingPunePage() {
         eyebrow="Exam Tracks"
         title="AMC 8, AMC 10, and what comes next."
         subtitle="Each track runs on its own syllabus, timing and scoring rules — so your child trains in the exact format they'll sit on exam day."
-        tracks={amcTracks}
+        tracks={tracks}
       />
       <Roadmap
         title="A fixed sequence, because AMC pacing isn't intuitive."
