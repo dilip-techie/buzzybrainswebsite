@@ -7,7 +7,7 @@ import Fuse from 'fuse.js';
 import {
   ArrowUpRight, Clock, Atom, Stethoscope, BookOpen, Trophy, Calculator,
   Target, Award, Globe, Compass, Scale, Landmark, Code2, Briefcase, Building2, BarChart3, Swords,
-  ClipboardCheck, GraduationCap,
+  ClipboardCheck, GraduationCap, Users,
   Search, X,
   type LucideIcon,
 } from 'lucide-react';
@@ -54,6 +54,8 @@ const CATEGORY_ORDER: BlogCategory[] = [
   'ivy-colleges',
   'board-exams',
   'university-admissions',
+  'career-guidance',
+  'parenting',
 ];
 
 const CATEGORY_ICON: Record<BlogCategory, LucideIcon> = {
@@ -75,6 +77,8 @@ const CATEGORY_ICON: Record<BlogCategory, LucideIcon> = {
   'coding-olympiad': Swords,
   'board-exams': ClipboardCheck,
   'university-admissions': GraduationCap,
+  'career-guidance': Compass,
+  parenting: Users,
 };
 
 const CATEGORY_BLURB: Record<BlogCategory, string> = {
@@ -96,6 +100,8 @@ const CATEGORY_BLURB: Record<BlogCategory, string> = {
   'coding-olympiad': 'ZIO, INOI, IOI & competitive programming',
   'board-exams': 'CBSE/ICSE mock papers & examiner-style evaluation',
   'university-admissions': 'Tests, essays & entry routes, India and abroad',
+  'career-guidance': 'Arts, design & communication careers',
+  parenting: 'Practical guides for parents of teenagers',
 };
 
 const POSTS_BY_DATE = [...BLOG_POSTS].sort(

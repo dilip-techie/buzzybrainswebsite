@@ -344,4 +344,39 @@ export const CATEGORY_CONTENT: Record<BlogCategory, CategoryContent> = {
       { question: 'Where should I confirm dates and fees?', answer: 'On the official admissions page of each university. Third-party summaries are often out of date.' },
     ],
   },
+
+  'career-guidance': {
+    metaTitle: 'Career Guidance — Arts, Design & Communication Careers',
+    metaDescription:
+      'Practical career guides for students and parents: careers after 12th Arts, design careers, communication and media careers, with honest advice on courses, skills and what to check before you choose.',
+    h1: 'Career Guidance for Students',
+    quickAnswer:
+      'These are BuzzyBrains Academy\'s Career Guidance articles for students and parents: plain-English guides to careers in Arts and Humanities, Design, and Communication and Media, covering courses, entrance routes, skills and realistic expectations. They are general guidance, so always confirm eligibility and dates with each institution.',
+    intro: [
+      'Choosing a career after Class 10 or 12 is easier when you can compare options side by side. These guides explain what each career involves, how people typically enter it and what to check before you commit.',
+      'They are written for families, not as a promise of any outcome. Entrance exams, fees and eligibility change every year, so use the guides to ask better questions, and confirm details on official websites.',
+    ],
+    faqs: [
+      { question: 'How early should a student start thinking about a career?', answer: 'Exploring options from Class 9 or 10 is useful, because it helps with subject choices. Final decisions usually come later, so keep options open and revisit them as interests become clearer.' },
+      { question: 'Do Arts, Design and Communication careers have good scope?', answer: 'Yes, but scope depends on skills, portfolio, experience and the specific field more than on the stream. These guides explain what employers and colleges tend to look for.' },
+      { question: 'Does BuzzyBrains Academy offer coaching for these careers?', answer: 'These guides are general career information. For the exams and programmes BuzzyBrains Academy teaches, see our program pages, or contact us to talk through options.' },
+    ],
+  },
+  parenting: {
+    metaTitle: 'Parenting Teens — Practical Guides for Parents of Teenagers',
+    metaDescription:
+      'Practical guides for parents of teenagers: communication, rules and boundaries, screen time, exam stress, friendships, sleep and routine, and when to seek professional help.',
+    h1: 'Parenting Teens: Practical Guides',
+    quickAnswer:
+      'These are BuzzyBrains Academy\'s guides for parents of teenagers: practical, non-judgemental advice on communication, boundaries, screens, exam pressure, friendships and habits. They are general guidance from educators, not medical or psychological advice, and if you are worried about your child\'s safety or mental health, please speak to a qualified professional.',
+    intro: [
+      'The teenage years bring big changes in mood, independence and identity, and they often coincide with the most demanding years of school. Many parents find that what worked at ten no longer works at fifteen.',
+      'These guides focus on small, realistic steps parents can try. Every child is different, so adapt the ideas to your family, and seek professional help when something feels beyond everyday parenting.',
+    ],
+    faqs: [
+      { question: 'Is it normal for teenagers to withdraw from their parents?', answer: 'Some distance is a normal part of growing up. Staying available, listening without lecturing and keeping small daily routines of connection usually helps. If withdrawal is sudden, extreme or comes with signs of distress, speak to a professional.' },
+      { question: 'How can parents reduce exam stress in teenagers?', answer: 'Keep expectations realistic, protect sleep and meals, talk about effort rather than only marks, and make it easy for your child to say when they are overwhelmed.' },
+      { question: 'Are these guides a substitute for professional advice?', answer: 'No. They are general guidance for everyday parenting. If you are concerned about your child\'s mental health or safety, contact a doctor, counsellor or other qualified professional.' },
+    ],
+  },
 };
