@@ -11,12 +11,16 @@ Key facts: batches capped at 12 students; faculty are IIT/IIM alumni; Head Offic
 - [IIT-JEE Coaching](https://buzzybrainsacademy.com/12th-board-pcm): JEE Main and Advanced preparation for Grade 11-12 PCM students and droppers.
 - [NEET Coaching](https://buzzybrainsacademy.com/12th-board-pcb): NEET preparation for Grade 11-12 PCB students.
 - [BITSAT Coaching](https://buzzybrainsacademy.com/bitsat-exam): preparation for the BITS Pilani admission test (Physics, Chemistry, Maths, English Proficiency and Logical Reasoning).
+- [GATE Coaching](https://buzzybrainsacademy.com/gate-exam): GATE preparation: engineering mathematics, general aptitude and core-subject practice for M.Tech and PSU aspirants.
+- [Engineering Maths Coaching](https://buzzybrainsacademy.com/engineering-maths-coaching): engineering mathematics tuition for B.Tech and BE students: calculus, linear algebra, differential equations, transforms, probability and numerical methods.
 - [Board Exam Test Series](https://buzzybrainsacademy.com/test-series): CBSE/ICSE Grade 10 & 12 mock exam series with examiner-style evaluation.
 - [Olympiad Coaching](https://buzzybrainsacademy.com/olympiads): Maths, Physics, Chemistry, Biology and coding olympiads (IOQM, SOF, NMTC, AMC, Math Kangaroo).
 - [Commerce Tuitions](https://buzzybrainsacademy.com/commerce-tuitions): Class 11-12 Commerce, plus CUET and CA Foundation coaching.
 - [International Boards](https://buzzybrainsacademy.com/international-boards): IGCSE, IB and AP exam coaching.
 - [Code Ninja](https://buzzybrainsacademy.com/coding-lab) and [Programming Classes](https://buzzybrainsacademy.com/programming-classes): coding, AI foundations and computational logic for Grades 6-12.
 - [IELTS Coaching](https://buzzybrainsacademy.com/ielts-exam): IELTS Academic and General Training preparation (Listening, Reading, Writing, Speaking).
+- [GRE Coaching](https://buzzybrainsacademy.com/gre-exam): GRE General Test preparation: Quantitative Reasoning, Verbal Reasoning and Analytical Writing.
+- [GMAT Coaching](https://buzzybrainsacademy.com/gmat-exam): GMAT preparation: Quantitative Reasoning, Verbal Reasoning and Data Insights for MBA admissions.
 - [One-on-One Coaching](https://buzzybrainsacademy.com/one-on-one): personalized 1-on-1 mentoring across all subjects.
 - [Ivy League Counselling](https://buzzybrainsacademy.com/ivy-league-counselling): US university application and profile-building guidance.
 
