@@ -47,7 +47,7 @@ export default function BatchesLayout({ children }: { children: React.ReactNode 
       <PersonJsonLd
         name={INSTRUCTOR.name}
         jobTitle={INSTRUCTOR.role}
-        description="Founder of BuzzyBrains Academy. B.Tech from IIT Kanpur, JEE Rank 400. Teaches Mathematics and Physics across Foundation, A Level, SAT, Olympiad and JEE programs."
+        description="Founder of BuzzyBrains Academy. B.Tech from IIT Kanpur, JEE Rank 401. Teaches Mathematics and Physics across Foundation, A Level, SAT, Olympiad and JEE programs."
         alumniOf={['IIT Kanpur']}
         path="/faculty"
       />

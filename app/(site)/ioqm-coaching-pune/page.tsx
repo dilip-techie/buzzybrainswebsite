@@ -119,7 +119,7 @@ export default function IoqmCoachingPunePage() {
 
       <Faculty
         title="Mentors who've walked the full olympiad path."
-        subtitle="Led by a founder with JEE AIR 400 and a coach who has personally taken students through IOQM → RMO → INMO → IMO, plus AMC 8/10/12, AIME and USAMO — both IIT alumni."
+        subtitle="Led by a founder with JEE AIR 401 and a coach who has personally taken students through IOQM → RMO → INMO → IMO, plus AMC 8/10/12, AIME and USAMO — both IIT alumni."
       />
       <Testimonials />
       <FAQ faqs={ioqmFaqs} />

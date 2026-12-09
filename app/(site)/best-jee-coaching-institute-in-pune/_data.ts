@@ -3,7 +3,7 @@ import type { BestInstituteData } from '@/components/local-seo/BestInstituteTemp
 export const DATA: BestInstituteData = {
   h1: 'Best IIT-JEE Coaching Institute in Pune — BuzzyBrains Academy',
   heroLede:
-    "JEE Main & Advanced coaching in Amanora, Hadapsar, founded by an IIT Kanpur alumnus who cleared JEE with an All India Rank of 400 — with Physics, Chemistry and Maths each taught by a subject-specific IIT/IIM-alumni mentor. Batches capped at 12.",
+    "JEE Main & Advanced coaching in Amanora, Hadapsar, founded by an IIT Kanpur alumnus who cleared JEE with an All India Rank of 401 — with Physics, Chemistry and Maths each taught by a subject-specific IIT/IIM-alumni mentor. Batches capped at 12.",
   whatIsHeading: 'What Actually Makes an Institute Good at JEE Coaching?',
   whatIsAnswer:
     "A genuinely good JEE institute is judged less by how many batches it runs and more by whether each subject — Physics, Chemistry, Maths — is taught by a mentor with real depth in that specific subject, whether batch sizes allow individual doubt-resolution on multi-step problems, and whether progress is tracked through frequent testing rather than assumed from attendance.",
@@ -15,7 +15,7 @@ export const DATA: BestInstituteData = {
   whyUsIntro:
     "JEE coaching at BuzzyBrains Academy is led by a founder who has personally been through the exam, with each subject taught by a dedicated specialist mentor.",
   whyUsBullets: [
-    { title: 'Founded by an IIT Kanpur alumnus, JEE AIR 400', text: "Dilip Sir personally teaches Mathematics and shapes the academy's JEE preparation philosophy." },
+    { title: 'Founded by an IIT Kanpur alumnus, JEE AIR 401', text: "Dilip Sir personally teaches Mathematics and shapes the academy's JEE preparation philosophy." },
     { title: 'Subject-specific IIT/IIM-alumni faculty', text: "Agarwal Sir (PhD, IIT Bombay) for Chemistry & Physics, Dr. Mrinmayee (PhD, IIT Kharagpur) for Chemistry — not one generalist teaching all three subjects." },
     { title: 'Batch capped at 12 students', text: "individual doubt-resolution on multi-step problems, not a lecture delivered to a large hall." },
     { title: 'Weekly assessments, not term-end exams', text: "continuous tracking so a gap is caught within days, not discovered at the next major test." },
@@ -33,7 +33,7 @@ export const DATA: BestInstituteData = {
   facultyHeading: 'Meet the JEE Faculty',
   facultyIntro: "Each core JEE subject is led by its own specialist mentor:",
   faculty: [
-    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years of teaching experience, personally involved in JEE Mathematics.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years of teaching experience, personally involved in JEE Mathematics.' },
     { name: 'Agarwal Sir', role: 'JEE Chemistry & Physics Mentor', creds: 'PhD, IIT Bombay', note: 'A sharp, research-trained problem-solver known for exam-focused clarity.' },
     { name: 'Dr. Mrinmayee', role: 'JEE Chemistry Mentor', creds: 'PhD, IIT Kharagpur', note: 'Turns dense JEE Chemistry syllabi into clear, exam-ready concepts.' },
   ],

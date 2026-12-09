@@ -85,7 +85,7 @@ This is the realistic window for dedicated IOQM preparation. Six to nine months 
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-At BuzzyBrains Academy, Olympiad coaching is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** who cleared JEE with an **All India Rank of 400**, bringing over **25 years of mentoring experience** to how the programme is structured. A few principles that shape our approach:
+At BuzzyBrains Academy, Olympiad coaching is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** who cleared JEE with an **All India Rank of 401**, bringing over **25 years of mentoring experience** to how the programme is structured. A few principles that shape our approach:
 
 - **Concept-first, always.** Every technique is taught with the reasoning behind it, not as an isolated trick.
 - **Small batches change what's possible.** With a maximum of **12 students per batch**, a mentor can pause on a specific student's exact confusion and re-explain it a different way — something a 40–60 student batch simply cannot do.

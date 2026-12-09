@@ -62,7 +62,7 @@ export function CountryJsonLd({ config, data }: { config: CountryPageConfig; dat
       <PersonJsonLd
         name="Dilip Sah"
         jobTitle="Founder & Mathematics Mentor, BuzzyBrains Academy"
-        description="Founder of BuzzyBrains Academy. IIT Kanpur alumnus (JEE All India Rank 400), IIM Ahmedabad alumnus, with 25+ years of technology leadership experience before founding the academy in 2021."
+        description="Founder of BuzzyBrains Academy. IIT Kanpur alumnus (JEE All India Rank 401), IIM Ahmedabad alumnus, with 25+ years of technology leadership experience before founding the academy in 2021."
         alumniOf={['IIT Kanpur', 'IIM Ahmedabad']}
         path={config.path}
       />

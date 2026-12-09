@@ -29,12 +29,12 @@ const FAQS = [
   {
     question: 'What is the BuzzyBrains Top Rankers Program?',
     answer:
-      "It is a premium, small-cohort program for students aiming for top ranks in JEE (Main + Advanced) or NEET UG. Every cohort is capped at 12 students, taught by subject specialists, and personally mentored by Dilip Sah — an IIT Kanpur alumnus with a JEE All India Rank of 400 and 25+ years of mentoring experience. It is offered offline at our Amanora, Pune centre and as live online classes.",
+      "It is a premium, small-cohort program for students aiming for top ranks in JEE (Main + Advanced) or NEET UG. Every cohort is capped at 12 students, taught by subject specialists, and personally mentored by Dilip Sah — an IIT Kanpur alumnus with a JEE All India Rank of 401 and 25+ years of mentoring experience. It is offered offline at our Amanora, Pune centre and as live online classes.",
   },
   {
     question: 'Who mentors students in the Top Rankers Program?',
     answer:
-      "Dilip Sah (Dilip Sir) — B.Tech, IIT Kanpur, MBA IIM Ahmedabad, JEE AIR 400 — is every student's personal mentor: he owns the rank plan, runs the one-on-one mentor sessions and reviews progress with parents. Classes are taught by named subject specialists: Agarwal Sir (PhD, IIT Bombay) and Dr. Mrinmayee (PhD, IIT Kharagpur) for Physics and Chemistry, Dilip Sir for Mathematics and Physics, and Dr. Todkar and Priya Madam for NEET Biology.",
+      "Dilip Sah (Dilip Sir) — B.Tech, IIT Kanpur, MBA IIM Ahmedabad, JEE AIR 401 — is every student's personal mentor: he owns the rank plan, runs the one-on-one mentor sessions and reviews progress with parents. Classes are taught by named subject specialists: Agarwal Sir (PhD, IIT Bombay) and Dr. Mrinmayee (PhD, IIT Kharagpur) for Physics and Chemistry, Dilip Sir for Mathematics and Physics, and Dr. Todkar and Priya Madam for NEET Biology.",
   },
   {
     question: 'What is the difference between the offline and online versions?',
@@ -72,7 +72,7 @@ const PILLARS = [
   {
     icon: GraduationCap,
     title: 'Personal Mentorship by Dilip Sah',
-    text: "A named mentor who owns your rank plan. Dilip Sir (B.Tech IIT Kanpur, JEE AIR 400) runs the one-on-one mentor sessions, resets the plan after every test cycle and briefs parents — this is mentorship, not a batch announcement.",
+    text: "A named mentor who owns your rank plan. Dilip Sir (B.Tech IIT Kanpur, JEE AIR 401) runs the one-on-one mentor sessions, resets the plan after every test cycle and briefs parents — this is mentorship, not a batch announcement.",
   },
   {
     icon: Users,
@@ -108,7 +108,7 @@ const TRACKS = [
     title: 'JEE Top Rankers Track',
     lead: 'For students targeting a top JEE Main percentile and a strong JEE Advanced rank for the IITs.',
     faculty: [
-      'Mathematics & Physics — Dilip Sir (B.Tech IIT Kanpur, JEE AIR 400)',
+      'Mathematics & Physics — Dilip Sir (B.Tech IIT Kanpur, JEE AIR 401)',
       'Physics & Chemistry — Agarwal Sir (PhD, IIT Bombay)',
       'Chemistry — Dr. Mrinmayee (PhD, IIT Kharagpur)',
     ],
@@ -244,7 +244,7 @@ export default function TopRankersProgramPage() {
             </h1>
             <h2 className="text-2xl md:text-3xl bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent font-bold mb-4">For JEE &amp; NEET Aspirants Aiming at the Top</h2>
             <p className="text-xl text-gray-600 mb-4">
-              Personally mentored by <span className="font-bold text-blue-600">Dilip Sah (B.Tech, IIT Kanpur · JEE AIR 400)</span>
+              Personally mentored by <span className="font-bold text-blue-600">Dilip Sah (B.Tech, IIT Kanpur · JEE AIR 401)</span>
             </p>
             <p className="text-lg text-gray-700 mb-8">
               Cohorts capped at 12, subject-specialist faculty, weekly tests with error analysis — delivered the same way offline in Pune and live online.
@@ -291,7 +291,7 @@ export default function TopRankersProgramPage() {
             <div className="bg-white rounded-xl p-8 shadow-lg text-center border-2 border-blue-600">
               <div className="text-5xl md:text-6xl font-black text-blue-600 mb-3">1 : 1</div>
               <p className="text-gray-600 text-lg">Mentorship with Dilip Sah</p>
-              <p className="text-gray-500 mt-2">IIT Kanpur · JEE AIR 400 · 25+ years mentoring</p>
+              <p className="text-gray-500 mt-2">IIT Kanpur · JEE AIR 401 · 25+ years mentoring</p>
             </div>
             <div className="bg-white rounded-xl p-8 shadow-lg text-center">
               <div className="text-5xl md:text-6xl font-black text-purple-600 mb-3">2 Modes</div>
@@ -311,7 +311,7 @@ export default function TopRankersProgramPage() {
           </div>
           <div className="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 md:p-12 border-2 border-blue-100">
             <p className="text-gray-800 text-lg mb-6">
-              Dilip Sir cleared JEE with an <span className="font-bold">All India Rank of 400</span> and holds a B.Tech from <span className="font-bold">IIT Kanpur</span> and an MBA from <span className="font-bold">IIM Ahmedabad</span>. After 25+ years across technology leadership and teaching, he founded BuzzyBrains Academy to give bright students what a 60-student classroom can&apos;t: someone who notices their specific gap.
+              Dilip Sir cleared JEE with an <span className="font-bold">All India Rank of 401</span> and holds a B.Tech from <span className="font-bold">IIT Kanpur</span> and an MBA from <span className="font-bold">IIM Ahmedabad</span>. After 25+ years across technology leadership and teaching, he founded BuzzyBrains Academy to give bright students what a 60-student classroom can&apos;t: someone who notices their specific gap.
             </p>
             <div className="grid md:grid-cols-3 gap-4">
               {[

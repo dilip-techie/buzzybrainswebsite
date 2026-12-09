@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     question: 'Who teaches each subject?',
-    answer: "Physics, Chemistry and Mathematics are led by founder Dilip Sir (IIT Kanpur, JEE AIR 400, 25+ years of mentoring), and Biology is led by Dr. Todkar, a practicing General Physician.",
+    answer: "Physics, Chemistry and Mathematics are led by founder Dilip Sir (IIT Kanpur, JEE AIR 401, 25+ years of mentoring), and Biology is led by Dr. Todkar, a practicing General Physician.",
   },
   {
     question: 'Does this also help with JEE Main or NEET preparation?',
@@ -36,7 +36,7 @@ const WHY_ITEMS = [
   {
     icon: Brain,
     title: 'Led by Dilip Sir, Biology by Dr. Todkar',
-    description: 'Physics, Chemistry and Maths led personally by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 400, 25+ years mentoring), with Biology led by Dr. Todkar, a practicing General Physician.',
+    description: 'Physics, Chemistry and Maths led personally by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 401, 25+ years mentoring), with Biology led by Dr. Todkar, a practicing General Physician.',
   },
   {
     icon: Clock,

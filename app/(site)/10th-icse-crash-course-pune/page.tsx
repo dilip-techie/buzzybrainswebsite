@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     question: 'Who teaches each subject?',
-    answer: "Mathematics, Physics and Chemistry are led by founder Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 400, 25+ years of mentoring), and Biology is led by Dr. Todkar, a practicing General Physician.",
+    answer: "Mathematics, Physics and Chemistry are led by founder Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 401, 25+ years of mentoring), and Biology is led by Dr. Todkar, a practicing General Physician.",
   },
   {
     question: 'When does the batch run, given ICSE exam timing?',
@@ -36,7 +36,7 @@ const WHY_ITEMS = [
   {
     icon: Brain,
     title: 'Led by Dilip Sir, Biology by Dr. Todkar',
-    description: 'Maths, Physics and Chemistry led personally by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 400), with Biology led by Dr. Todkar, a practicing General Physician.',
+    description: 'Maths, Physics and Chemistry led personally by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 401), with Biology led by Dr. Todkar, a practicing General Physician.',
   },
   {
     icon: Clock,

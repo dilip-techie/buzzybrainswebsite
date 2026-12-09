@@ -1,6 +1,6 @@
 # BuzzyBrains Academy Blog Content — Index
 
-15 long-form SEO/AEO articles (2,500–3,500 words each), covering Maths & Science Olympiad preparation (10 articles) and Cambridge IGCSE / IB (5 articles). All facts about BuzzyBrains Academy used throughout are consistent with the live site: founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, 25+ years of mentoring experience), Amanora/Hadapsar, Pune, maximum 12 students per batch.
+15 long-form SEO/AEO articles (2,500–3,500 words each), covering Maths & Science Olympiad preparation (10 articles) and Cambridge IGCSE / IB (5 articles). All facts about BuzzyBrains Academy used throughout are consistent with the live site: founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, 25+ years of mentoring experience), Amanora/Hadapsar, Pune, maximum 12 students per batch.
 
 Each entry below lists: slug, primary keyword, target search intent, meta description, and internal linking recommendations.
 
@@ -148,6 +148,6 @@ Each entry below lists: slug, primary keyword, target search intent, meta descri
 
 ## Publishing Notes
 
-- All 15 articles use **JEE AIR 400** and **25+ years of experience** for founder Dilip Sah — confirmed consistent with existing live-site facts (do not change to AIR 401 / 15+ years, which appeared in an earlier draft brief but conflicts with the live site).
+- All 15 articles use **JEE AIR 401** and **25+ years of experience** for founder Dilip Sah — confirmed consistent with existing live-site facts (do not change to AIR 401 / 15+ years, which appeared in an earlier draft brief but conflicts with the live site).
 - No testimonials, fabricated statistics, or invented pages were used. Internal links point only to real, live BuzzyBrains Academy pages and existing blog posts.
 - Recommended publishing cadence: 2-3 articles per week, alternating clusters, to avoid a single-day content dump that looks unnatural to search engines.

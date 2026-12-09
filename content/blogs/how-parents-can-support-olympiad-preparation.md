@@ -89,7 +89,7 @@ Selecting an advanced book or programme because "the topper's family uses it," w
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) works closely with parents as part of BuzzyBrains Academy's approach — not just students. A few observations from that experience:
+Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) works closely with parents as part of BuzzyBrains Academy's approach — not just students. A few observations from that experience:
 
 - **Regular, transparent parent updates** matter more than parents checking scores themselves — a mentor can contextualize a dip in a way a raw number can't.
 - **Small batches (max 12 students)** allow faculty to give parents specific, individual feedback about their child, not generic progress notes.

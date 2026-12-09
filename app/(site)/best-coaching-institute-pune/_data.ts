@@ -17,12 +17,12 @@ export const FAQS: Faq[] = [
   {
     question: 'Who founded BuzzyBrains Academy?',
     answer:
-      'BuzzyBrains Academy was founded by Dilip Sah in 2021. He is an alumnus of IIT Kanpur (JEE All India Rank 400) and IIM Ahmedabad, with 25+ years of technology leadership experience before turning to full-time teaching. He personally teaches Mathematics and mentors the academic direction of every program at the academy.',
+      'BuzzyBrains Academy was founded by Dilip Sah in 2021. He is an alumnus of IIT Kanpur (JEE All India Rank 401) and IIM Ahmedabad, with 25+ years of technology leadership experience before turning to full-time teaching. He personally teaches Mathematics and mentors the academic direction of every program at the academy.',
   },
   {
     question: "What is Dilip Sah's educational background?",
     answer:
-      'Dilip Sah cleared JEE with an All India Rank of 400 and studied at IIT Kanpur, followed by a management degree from IIM Ahmedabad. He spent 25+ years in technology leadership roles before founding BuzzyBrains Academy in 2021, bringing a combination of engineering rigor, business insight and real-world technology experience into how the academy teaches.',
+      'Dilip Sah cleared JEE with an All India Rank of 401 and studied at IIT Kanpur, followed by a management degree from IIM Ahmedabad. He spent 25+ years in technology leadership roles before founding BuzzyBrains Academy in 2021, bringing a combination of engineering rigor, business insight and real-world technology experience into how the academy teaches.',
   },
   {
     question: 'Which classes and grades does BuzzyBrains Academy teach?',

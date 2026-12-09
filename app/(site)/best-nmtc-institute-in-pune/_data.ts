@@ -19,7 +19,7 @@ export const DATA: BestInstituteData = {
   whyUsBullets: [
     { title: 'Level-matched preparation across all five NMTC levels', text: "Primary through Senior, each with its own diagnostic baseline and pacing." },
     { title: 'Dedicated Stage 2 proof-writing practice', text: "once Stage 1 is cleared, preparation shifts specifically to structuring and presenting a complete written solution — the actual skill Stage 2 tests." },
-    { title: 'Mathematics faculty who coach olympiad-level reasoning', text: "led by Dipak JK Sir (IOQM/RMO/INMO/IMO coach since 2010) and Dilip Sir (IIT Kanpur, JEE AIR 400)." },
+    { title: 'Mathematics faculty who coach olympiad-level reasoning', text: "led by Dipak JK Sir (IOQM/RMO/INMO/IMO coach since 2010) and Dilip Sir (IIT Kanpur, JEE AIR 401)." },
     { title: 'Batch capped at 12 students', text: "so written Stage 2 solutions can be reviewed individually rather than just answer-checked." },
     { title: 'Both online and offline batches', text: "from the Amanora, Hadapsar campus, or the same curriculum live online." },
   ],
@@ -37,7 +37,7 @@ export const DATA: BestInstituteData = {
   facultyIntro: "The same Mathematics mentors who coach IOQM and AMC also lead NMTC preparation:",
   faculty: [
     { name: 'Dipak JK Sir', role: 'IOQM → RMO → INMO → IMO Coach, also AMC 8/10/12, AIME & USAMO', creds: 'M.Tech (Design Engineering), IIT Bombay, GATE-qualified, B.E. (Mechanical)', note: 'Brings the same olympiad-proof-writing discipline to NMTC Stage 2.' },
-    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
     { name: 'Arun Sir', role: 'Mathematics Mentor — Grades 6-12, Engineering Maths & Olympiad', creds: 'M.Sc. Mathematics', note: '12+ years teaching across all boards, including olympiad mathematics.' },
   ],
   commonMistakesHeading: 'Common Mistakes When Choosing an NMTC Institute',

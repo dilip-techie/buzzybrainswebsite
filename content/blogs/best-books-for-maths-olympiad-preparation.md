@@ -87,7 +87,7 @@ Past IOQM, PRMO, INMO and NMTC papers are essential once the underlying topic ar
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided hundreds of students through exactly this book-selection process. A few principles used at BuzzyBrains Academy:
+Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided hundreds of students through exactly this book-selection process. A few principles used at BuzzyBrains Academy:
 
 - **Books are assigned by diagnosed level, not by grade alone.** Two Grade 9 students might need different books depending on their actual topic-area readiness.
 - **Small batches (max 12 students)** allow mentors to check whether a student is genuinely engaging with a book's problems, not just progressing through pages.

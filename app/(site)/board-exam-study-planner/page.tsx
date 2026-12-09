@@ -236,7 +236,7 @@ export default function BoardExamStudyPlannerPage() {
           <div className="tip-grid" style={{ gridTemplateColumns: '1fr 1fr 1fr' }}>
             <div className="tip-card tip">
               <div className="tip-card-icon"><Sparkles size={18} /></div>
-              <p><strong>Built by IIT Kanpur faculty</strong>Founder Dilip Sah — IIT Kanpur alumnus, JEE AIR 400, 25+ years mentoring students across boards.</p>
+              <p><strong>Built by IIT Kanpur faculty</strong>Founder Dilip Sah — IIT Kanpur alumnus, JEE AIR 401, 25+ years mentoring students across boards.</p>
             </div>
             <div className="tip-card tip">
               <div className="tip-card-icon"><FileText size={18} /></div>

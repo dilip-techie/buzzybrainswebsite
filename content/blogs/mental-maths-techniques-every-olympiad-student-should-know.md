@@ -78,7 +78,7 @@ None of these techniques help with the actual bottleneck in Olympiad mathematics
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct about this topic: mental maths matters, but it's consistently oversold as a shortcut to competition success. At BuzzyBrains Academy:
+Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct about this topic: mental maths matters, but it's consistently oversold as a shortcut to competition success. At BuzzyBrains Academy:
 
 - **We teach a small, curated set of these shortcuts** — not the full traditional list — specifically at the points in the syllabus where they remove friction from an otherwise concept-heavy problem.
 - **Small batches (max 12 students)** let mentors check that a student is applying a technique with real understanding, not just executing a memorized trick.

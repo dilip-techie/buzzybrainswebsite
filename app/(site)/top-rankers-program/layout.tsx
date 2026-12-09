@@ -5,7 +5,7 @@ import { buildLanguageAlternates } from '@/lib/seo/hreflang';
 export const metadata: Metadata = {
   title: 'Top Rankers Program for JEE & NEET — Mentorship by Dilip Sah, IIT Kanpur | BuzzyBrains Academy',
   description:
-    'A premium, small-cohort rank program for JEE Main + Advanced and NEET UG, personally mentored by Dilip Sah (IIT Kanpur, JEE AIR 400). Available offline at Amanora, Pune and live online — same faculty, same tests, batches capped at 12.',
+    'A premium, small-cohort rank program for JEE Main + Advanced and NEET UG, personally mentored by Dilip Sah (IIT Kanpur, JEE AIR 401). Available offline at Amanora, Pune and live online — same faculty, same tests, batches capped at 12.',
   keywords:
     'top rankers program JEE NEET, JEE top rank coaching Pune, NEET top rank coaching Pune, premium JEE mentorship, IIT Kanpur mentor JEE, JEE Advanced rank program, NEET UG 2027 rank program, online JEE coaching, online NEET coaching, offline JEE coaching Pune, small batch JEE NEET coaching, personal mentorship JEE NEET, JEE 2027 NEET 2027 top rank preparation',
   alternates: {
@@ -42,7 +42,7 @@ export default function TopRankersLayout({ children }: { children: React.ReactNo
       <ProgramJsonLd
         type="Course"
         name="Top Rankers Program for JEE & NEET"
-        description="A premium rank-focused program for JEE Main + Advanced and NEET UG, personally mentored by Dilip Sah (IIT Kanpur alumnus, JEE AIR 400): small cohorts capped at 12, subject-specialist faculty, weekly tests with error analysis and one-on-one mentor sessions. Offered offline at Amanora, Pune and as live online classes."
+        description="A premium rank-focused program for JEE Main + Advanced and NEET UG, personally mentored by Dilip Sah (IIT Kanpur alumnus, JEE AIR 401): small cohorts capped at 12, subject-specialist faculty, weekly tests with error analysis and one-on-one mentor sessions. Offered offline at Amanora, Pune and as live online classes."
         path="/top-rankers-program"
         courseModes={['onsite', 'online']}
       />

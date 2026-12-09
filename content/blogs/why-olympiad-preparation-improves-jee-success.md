@@ -79,7 +79,7 @@ Once dedicated JEE preparation begins in Grade 11, it should take priority in to
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 400, **25+ years of mentoring experience**) has direct, personal insight into this overlap — having gone through JEE preparation himself. A few things BuzzyBrains Academy builds into its programmes based on this:
+Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 401, **25+ years of mentoring experience**) has direct, personal insight into this overlap — having gone through JEE preparation himself. A few things BuzzyBrains Academy builds into its programmes based on this:
 
 - **Olympiad and JEE-track students are taught with the same concept-first philosophy**, so skills genuinely transfer rather than existing as two separate, disconnected tracks.
 - **Small batches (max 12 students)** allow mentors to adjust each student's Olympiad-to-JEE time balance individually, rather than applying a single fixed schedule to everyone.

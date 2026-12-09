@@ -19,7 +19,7 @@ export const DATA: BestInstituteData = {
   whyUsBullets: [
     { title: 'A dedicated IOQM coach since 2010', text: "Dipak JK Sir (M.Tech, Design Engineering, IIT Bombay) has run the IOQM → RMO → INMO → IMO pipeline, alongside AMC 8/10/12, AIME and USAMO, for 15+ years — this is his specialization, not a side subject." },
     { title: 'Batch capped at 12 students', text: "small enough that every student's problem-solving approach gets reviewed individually, which matters for an exam graded purely on the final integer answer." },
-    { title: "Founder-level involvement in Mathematics", text: "Dilip Sir (B.Tech IIT Kanpur, JEE AIR 400) is personally involved in the academy's Mathematics teaching philosophy across every program, including olympiad tracks." },
+    { title: "Founder-level involvement in Mathematics", text: "Dilip Sir (B.Tech IIT Kanpur, JEE AIR 401) is personally involved in the academy's Mathematics teaching philosophy across every program, including olympiad tracks." },
     { title: 'Diagnostic-first preparation', text: "every student starts with a diagnostic bubble test to establish a real baseline before a personal preparation plan is built — not a one-size-fits-all syllabus dump." },
     { title: 'Both online and offline batches', text: "live in-person classes from the Amanora, Hadapsar campus with smart digital boards, or the same curriculum live online." },
   ],
@@ -39,7 +39,7 @@ export const DATA: BestInstituteData = {
   facultyIntro: "Two mentors lead Mathematics at BuzzyBrains Academy, both directly involved in olympiad coaching:",
   faculty: [
     { name: 'Dipak JK Sir', role: 'IOQM → RMO → INMO → IMO Coach, also AMC 8/10/12, AIME & USAMO', creds: 'M.Tech (Design Engineering), IIT Bombay, GATE-qualified, B.E. (Mechanical)', note: 'Coaching this exact pipeline since 2010.' },
-    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
     { name: 'Arun Sir', role: 'Mathematics Mentor — Grades 6-12, Engineering Maths & Olympiad', creds: 'M.Sc. Mathematics', note: '12+ years teaching across all boards, including olympiad mathematics.' },
   ],
   commonMistakesHeading: 'Common Mistakes When Choosing an IOQM Institute',

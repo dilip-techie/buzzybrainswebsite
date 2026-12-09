@@ -85,7 +85,7 @@ Despite testing different things, the two are not unrelated. Genuine conceptual 
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has taught both tracks extensively. A few principles that shape how BuzzyBrains Academy structures its programmes:
+Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has taught both tracks extensively. A few principles that shape how BuzzyBrains Academy structures its programmes:
 
 - **Foundation coaching and Olympiad training are taught with the same concept-first philosophy**, so the connection between the two is built deliberately, not left to chance.
 - **Small batches (max 12 students)** let mentors calibrate how much emphasis a specific student needs on each track, since not every strong school-maths student needs the same Olympiad ramp-up.
