@@ -117,7 +117,7 @@ To close the loop and give the new content real link equity, update:
 - **Depth signals topical authority.** A 2,500-3,500 word article that fully answers a query (with Quick Answer, FAQ, and structured data) is far more likely to be the source an AI Overview or ChatGPT/Claude/Gemini/Perplexity cites than a fragment.
 - **The FAQ + Quick Answer format is directly extractable.** Every article's Quick Answer section (40-60 words) and FAQ section (10+ Q&A pairs) are formatted for direct lifting into a featured snippet or AI-generated answer.
 - **Dense internal linking within a real, live cluster** (not just to a homepage) signals to crawlers that this is a coherent topic authority, not a disconnected content farm.
-- **Consistent entity grounding** — every article references Dilip Sah (IIT Kanpur, JEE AIR 400, 25+ years), the same real address, and the same real batch-size figure — builds the kind of consistent, cross-referenced entity profile that AI systems use to build confidence in a source before citing it.
+- **Consistent entity grounding** — every article references Dilip Sah (IIT Kanpur, JEE AIR 401, 25+ years), the same real address, and the same real batch-size figure — builds the kind of consistent, cross-referenced entity profile that AI systems use to build confidence in a source before citing it.
 
 ## 5. Recommended Next Steps
 

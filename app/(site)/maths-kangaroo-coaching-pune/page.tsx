@@ -69,7 +69,7 @@ export default function MathsKangarooCoachingPunePage() {
       />
       <Faculty
         title="Mentors who make competition maths fun."
-        subtitle="Led by an IIT Bombay-trained maths specialist and a JEE AIR 400 founder — both IIT alumni who have personally mentored students from their very first olympiad."
+        subtitle="Led by an IIT Bombay-trained maths specialist and a JEE AIR 401 founder — both IIT alumni who have personally mentored students from their very first olympiad."
       />
       <Testimonials />
       <FAQ faqs={kangarooFaqs} />

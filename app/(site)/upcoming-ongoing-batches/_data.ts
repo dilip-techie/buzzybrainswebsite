@@ -34,13 +34,13 @@ export interface Batch {
 
 export const INSTRUCTOR = {
   name: 'Dilip Sah',
-  credentials: 'B.Tech, IIT Kanpur · JEE Rank 400',
+  credentials: 'B.Tech, IIT Kanpur · JEE Rank 401',
   role: 'Founder & Lead Mentor, BuzzyBrains Academy',
   profileHref: '/faculty',
 } as const;
 
 export const QUICK_ANSWER =
-  "BuzzyBrains Academy is currently enrolling online batches for AS Level Maths, A Level Maths, Further Maths, Further Mechanics, Further Probability & Statistics, SAT, Physics Olympiad (F=ma), IOQM 2027, AMC 8 and AMC 10, and offline (in-person) Foundation batches for Grades 7, 8 and 9 in Pune. All batches are led by Dilip Sah (B.Tech, IIT Kanpur, JEE Rank 400) and capped at 12 students. A free demo class is available for every batch.";
+  "BuzzyBrains Academy is currently enrolling online batches for AS Level Maths, A Level Maths, Further Maths, Further Mechanics, Further Probability & Statistics, SAT, Physics Olympiad (F=ma), IOQM 2027, AMC 8 and AMC 10, and offline (in-person) Foundation batches for Grades 7, 8 and 9 in Pune. All batches are led by Dilip Sah (B.Tech, IIT Kanpur, JEE Rank 401) and capped at 12 students. A free demo class is available for every batch.";
 
 const A_LEVEL_HREF = '/international-boards#a-level';
 const FOUNDATION_TOPICS = ['Mathematics', 'Physics', 'Chemistry', 'Biology'];
@@ -148,7 +148,7 @@ export const BATCH_FAQS = [
   {
     question: 'Who teaches these batches?',
     answer:
-      'The batches are taught by Dilip Sah, who holds a B.Tech from IIT Kanpur and secured a JEE Rank of 400. He is the founder and lead mentor of BuzzyBrains Academy.',
+      'The batches are taught by Dilip Sah, who holds a B.Tech from IIT Kanpur and secured a JEE Rank of 401. He is the founder and lead mentor of BuzzyBrains Academy.',
   },
   {
     question: 'Which batches are online and which are offline?',

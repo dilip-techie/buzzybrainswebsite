@@ -38,7 +38,7 @@ export const DATA: BestInstituteData = {
   facultyIntro: "The same Mathematics mentors who coach IOQM lead AMC preparation, since the underlying skills overlap heavily:",
   faculty: [
     { name: 'Dipak JK Sir', role: 'AMC 8/10/12, AIME & USAMO Coach, also IOQM → RMO → INMO → IMO', creds: 'M.Tech (Design Engineering), IIT Bombay, GATE-qualified, B.E. (Mechanical)', note: 'Coaching this exact pipeline since 2010.' },
-    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
     { name: 'Arun Sir', role: 'Mathematics Mentor — Grades 6-12, Engineering Maths & Olympiad', creds: 'M.Sc. Mathematics', note: '12+ years teaching across all boards, including olympiad mathematics.' },
   ],
   commonMistakesHeading: 'Common Mistakes When Choosing an AMC Institute',

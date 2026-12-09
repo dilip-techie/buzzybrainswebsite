@@ -142,7 +142,7 @@ const METHODOLOGY = [
 ];
 
 const WHY_CHOOSE = [
-  { title: 'IIT Kanpur Mentorship', desc: 'Learn from an IIT Kanpur graduate (JEE AIR ~400) who teaches the why behind every method — the depth AP exams are designed to test.', gradient: 'var(--grad-blue)', icon: Award },
+  { title: 'IIT Kanpur Mentorship', desc: 'Learn from an IIT Kanpur graduate (JEE AIR 401) who teaches the why behind every method — the depth AP exams are designed to test.', gradient: 'var(--grad-blue)', icon: Award },
   { title: '1-on-1 or Small Batches', desc: 'Choose fully personalized one-on-one mentoring, or small batches capped at 12 — either way, misconceptions get caught and corrected the week they appear, not in May.', gradient: 'var(--grad-purple)', icon: Users },
   { title: 'FRQ-First Training', desc: 'Free-response questions decide your score band. We train rubric-aligned writing from day one, graded against College Board standards.', gradient: 'var(--grad-amber)', icon: Target },
   { title: 'US-Timezone Friendly', desc: 'Live online classes scheduled to suit students in the US and internationally, with recordings and doubt support between sessions.', gradient: 'var(--grad-green)', icon: Clock },
@@ -396,7 +396,7 @@ export default function ApExamPage() {
             <div style={{ flex: 1, minWidth: 240 }}>
               <h3 style={{ fontSize: 20, marginBottom: 4 }}>Dilip Sah</h3>
               <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--blue)', marginBottom: 10 }}>
-                Founder &amp; Lead Educator · IIT Kanpur · JEE AIR ~400
+                Founder &amp; Lead Educator · IIT Kanpur · JEE AIR 401
               </div>
               <p style={{ fontSize: 14.5, color: 'var(--text-2)' }}>
                 After a career leading technology teams as a CTO and co-founder, Dilip returned to his first love:

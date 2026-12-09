@@ -98,7 +98,7 @@ export const faculty = [
   {
     name: 'Dilip Sir',
     role: 'Founder & Lead Mentor — Mathematics & Physics, Foundation to Olympiad',
-    creds: 'B.Tech, IIT Kanpur • MBA, IIM Ahmedabad • JEE AIR 400',
+    creds: 'B.Tech, IIT Kanpur • MBA, IIM Ahmedabad • JEE AIR 401',
     badge: '25+ yrs experience',
   },
   {

@@ -19,7 +19,7 @@ export const DATA: BestInstituteData = {
   whyUsBullets: [
     { title: 'One faculty team across every major maths olympiad track', text: "SOF IMO, IOQM, NMTC, AMC 8/10/12, AIME and USAMO, plus Math Kangaroo — coordinated, not siloed." },
     { title: 'A dedicated olympiad coach since 2010', text: "Dipak JK Sir runs the IOQM → RMO → INMO → IMO pipeline and the AMC → AIME → USAMO ladder personally." },
-    { title: 'Founder-level Mathematics leadership', text: "Dilip Sir (B.Tech IIT Kanpur, JEE AIR 400) personally shapes the academy's concept-first Mathematics teaching across every program." },
+    { title: 'Founder-level Mathematics leadership', text: "Dilip Sir (B.Tech IIT Kanpur, JEE AIR 401) personally shapes the academy's concept-first Mathematics teaching across every program." },
     { title: 'Diagnostic-first placement', text: "every student starts with a diagnostic bubble test so the right olympiad track and level is chosen from real evidence, not a guess." },
     { title: 'Batch capped at 12 students', text: "across every olympiad track, so individual problem-solving approaches get reviewed, not just final scores." },
   ],
@@ -36,7 +36,7 @@ export const DATA: BestInstituteData = {
   facultyIntro: "Three mentors lead Mathematics olympiad coaching, each with a specific area of depth:",
   faculty: [
     { name: 'Dipak JK Sir', role: 'IOQM → RMO → INMO → IMO Coach, also AMC 8/10/12, AIME & USAMO', creds: 'M.Tech (Design Engineering), IIT Bombay, GATE-qualified, B.E. (Mechanical)', note: 'Coaching this exact pipeline since 2010.' },
-    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years shaping the academy\'s concept-first Mathematics approach.' },
     { name: 'Arun Sir', role: 'Mathematics Mentor — Grades 6-12, Engineering Maths & Olympiad', creds: 'M.Sc. Mathematics', note: '12+ years teaching across all boards, including olympiad mathematics.' },
   ],
   commonMistakesHeading: 'Common Mistakes When Choosing a Maths Olympiad Institute',

@@ -31,13 +31,13 @@ export const CATEGORY_CONTENT: Record<BlogCategory, CategoryContent> = {
       'These are BuzzyBrains Academy\'s IIT-JEE guides — practical, concept-first articles on JEE Main and JEE Advanced covering exam pattern, NCERT strategy, subject-wise time allocation, mock-test review, dropper-year planning, and what different percentile bands realistically convert to in NIT/IIT admissions.',
     intro: [
       'JEE Main and JEE Advanced reward genuinely different skills — speed and breadth versus deep, multi-concept reasoning — and most preparation mistakes trace back to treating them as the same exam. These guides break down exactly how to sequence NCERT mastery, subject-wise time allocation, and mock-test strategy across the two-year JEE runway.',
-      'Written by founder Dilip Sah, an IIT Kanpur alumnus (JEE AIR 400) with 25+ years of mentoring experience, and the BuzzyBrains Academy faculty team.',
+      'Written by founder Dilip Sah, an IIT Kanpur alumnus (JEE AIR 401) with 25+ years of mentoring experience, and the BuzzyBrains Academy faculty team.',
     ],
     faqs: [
       { question: 'What is the difference between JEE Main and JEE Advanced?', answer: 'JEE Main rewards fast, accurate execution of known methods across a wide syllabus, while JEE Advanced tests deep, multi-concept reasoning on fewer, more unusual problems that often combine ideas from different chapters.' },
       { question: 'When should JEE preparation actually start?', answer: 'Formal, syllabus-aligned JEE preparation naturally begins in Class 11, but genuine readiness — solid Class 8-10 trigonometry, algebra and mechanics — is built years earlier and is the single highest-leverage early investment.' },
       { question: 'Is NCERT enough for JEE preparation?', answer: 'NCERT is the essential, non-negotiable base and defines the actual syllabus boundary, especially for Chemistry — but Physics and Mathematics need significant additional problem-solving depth on top of it, particularly for JEE Advanced.' },
-      { question: 'How is BuzzyBrains Academy\'s JEE coaching different?', answer: 'Small batches (max 12 students) under founder Dilip Sah — an IIT Kanpur alumnus with JEE AIR 400 — allow individualized subject-time allocation and direct mentor feedback on JEE Advanced-style multi-concept problem-solving.' },
+      { question: 'How is BuzzyBrains Academy\'s JEE coaching different?', answer: 'Small batches (max 12 students) under founder Dilip Sah — an IIT Kanpur alumnus with JEE AIR 401 — allow individualized subject-time allocation and direct mentor feedback on JEE Advanced-style multi-concept problem-solving.' },
     ],
   },
   neet: {
@@ -85,7 +85,7 @@ export const CATEGORY_CONTENT: Record<BlogCategory, CategoryContent> = {
       'These are BuzzyBrains Academy\'s Olympiad guides — articles covering India\'s IOQM-INMO-IMO pipeline, AMC 8, NSO, Kangaroo Math, core problem-solving techniques (geometry, combinatorics, number theory), and how genuine Olympiad training builds the reasoning skill JEE Advanced specifically rewards.',
     intro: [
       'Olympiad mathematics tests a genuinely different skill from board exams — non-routine, proof-based reasoning on problems deliberately built so the obvious method doesn\'t apply cleanly. These guides cover the real preparation pathway, from Grade 6-7 curiosity-building through structured IOQM-track training, plus the specific topic techniques (geometry, combinatorics) that make up most competition papers.',
-      'Written by founder Dilip Sah, an IIT Kanpur alumnus (JEE AIR 400) who has personally mentored Olympiad-track students for 25+ years.',
+      'Written by founder Dilip Sah, an IIT Kanpur alumnus (JEE AIR 401) who has personally mentored Olympiad-track students for 25+ years.',
     ],
     faqs: [
       { question: 'What is the Olympiad pipeline in India?', answer: 'The official pipeline runs IOQM → INMO → IMO, coordinated under HBCSE guidance and open to Classes 8-12, separate from school-level exams like SOF and NMTC which serve as earlier, more accessible entry points.' },

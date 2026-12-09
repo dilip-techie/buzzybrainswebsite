@@ -36,7 +36,7 @@ export const DATA: BestInstituteData = {
   facultyHeading: 'Meet the Physics Olympiad Faculty',
   facultyIntro: "Both mentors coaching Physics Olympiad also teach JEE-level Physics directly:",
   faculty: [
-    { name: 'Dilip Sir', role: 'Founder & Physics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years mentoring JEE and olympiad Physics directly.' },
+    { name: 'Dilip Sir', role: 'Founder & Physics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years mentoring JEE and olympiad Physics directly.' },
     { name: 'Agarwal Sir', role: 'JEE & Olympiad Physics Mentor', creds: 'PhD, IIT Bombay', note: 'A sharp, research-trained problem-solver known for exam-focused clarity.' },
   ],
   commonMistakesHeading: 'Common Mistakes When Choosing a Physics Olympiad Institute',

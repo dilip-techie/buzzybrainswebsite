@@ -88,7 +88,7 @@ Take 2–3 full, timed 40-minute mocks under real conditions — no calculator, 
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-BuzzyBrains Academy includes AMC 8 preparation within its Olympiad programme, led by founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**). A few things that consistently help beginners:
+BuzzyBrains Academy includes AMC 8 preparation within its Olympiad programme, led by founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**). A few things that consistently help beginners:
 
 - **Practice without a calculator from day one**, even for topics where a calculator would normally be allowed at school — building that muscle early avoids exam-day surprises.
 - **Small batches allow real pacing coaching.** With a cap of **12 students per batch**, a mentor can watch how an individual student allocates time across a practice set and coach that specifically, not just review final scores.

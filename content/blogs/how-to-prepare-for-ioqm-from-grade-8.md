@@ -83,7 +83,7 @@ Only now should full 3-hour, 30-question timed mocks begin, roughly one every 10
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-BuzzyBrains Academy's Olympiad programme is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** (JEE All India Rank 400) with **25+ years of mentoring experience**. A few things we consistently see work for Grade 8 starters:
+BuzzyBrains Academy's Olympiad programme is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** (JEE All India Rank 401) with **25+ years of mentoring experience**. A few things we consistently see work for Grade 8 starters:
 
 - **Depth before breadth, every time.** A Grade 8 student who genuinely masters algebra before moving on outperforms one who's "touched" all four topics superficially.
 - **Small batches make sequencing possible.** With a cap of **12 students per batch**, a mentor can hold a student on a topic until it's genuinely solid, rather than moving the whole batch forward on a fixed calendar regardless of readiness.

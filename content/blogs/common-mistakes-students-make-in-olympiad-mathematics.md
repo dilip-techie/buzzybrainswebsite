@@ -98,7 +98,7 @@ Generic "hard maths problems" practice is not the same as practicing the specifi
 
 ## Expert Tips from BuzzyBrains Academy Faculty
 
-Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years mentoring experience**) has watched these patterns repeat across hundreds of students. A few observations that shape how BuzzyBrains Academy structures preparation:
+Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years mentoring experience**) has watched these patterns repeat across hundreds of students. A few observations that shape how BuzzyBrains Academy structures preparation:
 
 - **Small batches catch these mistakes early.** With a cap of **12 students per batch**, a mentor can spot a specific pattern — like consistently avoiding geometry problems — before it becomes a deeply entrenched gap.
 - **Weekly review sessions, not just weekly tests**, give space to actually discuss *why* a mistake happened, not just record that it did.

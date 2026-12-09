@@ -33,7 +33,7 @@ export const DATA: BestInstituteData = {
   facultyIntro: "Mentors who teach across the full Grade 6-10 range, not just one narrow band:",
   faculty: [
     { name: 'Arun Sir', role: 'Mathematics Mentor — Grades 6-12, Engineering Maths & Olympiad', creds: 'M.Sc. Mathematics', note: '12+ years teaching across all boards, from Foundation through Engineering Mathematics.' },
-    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: '25+ years shaping the academy\'s concept-first Foundation approach.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mathematics Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: '25+ years shaping the academy\'s concept-first Foundation approach.' },
     { name: 'Shivangi Madam', role: 'Science Mentor', creds: 'B.E., Pune University', note: 'Makes learning hands-on, curious and confidence-building for young minds.' },
   ],
   commonMistakesHeading: 'Common Mistakes When Choosing a Foundation Institute',

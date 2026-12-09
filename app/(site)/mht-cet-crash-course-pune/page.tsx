@@ -40,7 +40,7 @@ const WHY_ITEMS = [
   {
     icon: Brain,
     title: 'Led by Dilip Sir, Biology by Dr. Todkar',
-    description: 'Designed and personally taught by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 400, 25+ years mentoring Pune students) across Physics, Chemistry and Maths. Biology is led by Dr. Todkar, a practicing General Physician.',
+    description: 'Designed and personally taught by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 401, 25+ years mentoring Pune students) across Physics, Chemistry and Maths. Biology is led by Dr. Todkar, a practicing General Physician.',
   },
   {
     icon: Clock,

@@ -70,7 +70,7 @@ export default function NmtcCoachingPunePage() {
       />
       <Faculty
         title="Mentors who grade every proof personally."
-        subtitle="Led by an IIT Bombay-trained maths specialist and a JEE AIR 400 founder — both IIT alumni who review written solutions individually, not just final answers."
+        subtitle="Led by an IIT Bombay-trained maths specialist and a JEE AIR 401 founder — both IIT alumni who review written solutions individually, not just final answers."
       />
       <Testimonials />
       <FAQ faqs={nmtcFaqs} />

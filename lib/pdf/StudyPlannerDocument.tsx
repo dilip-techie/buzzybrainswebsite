@@ -308,7 +308,7 @@ function CoverPage() {
         ))}
         <View style={{ marginTop: 40, borderTopWidth: 1, borderTopColor: BRAND.line, paddingTop: 16 }}>
           <Text style={{ fontSize: 9, color: BRAND.inkMuted }}>
-            Prepared by Dilip Sah (IIT Kanpur alumnus, JEE AIR 400) and the BuzzyBrains Academy faculty team.
+            Prepared by Dilip Sah (IIT Kanpur alumnus, JEE AIR 401) and the BuzzyBrains Academy faculty team.
           </Text>
           <Text style={{ fontSize: 9, color: BRAND.inkMuted, marginTop: 4 }}>
             Head Office: 212, Amanora Ascent Avenue, Amanora, Hadapsar, Pune · buzzybrainsacademy.com
@@ -475,7 +475,7 @@ function ChecklistPage() {
         </Text>
         <Text style={{ fontSize: 9.5, color: '#CBD5E1', lineHeight: 1.6, marginBottom: 8 }}>
           BuzzyBrains Academy runs small batches (max 12 students) across CBSE, ICSE, IGCSE, IB and Maharashtra Board,
-          led by founder Dilip Sah — IIT Kanpur alumnus, JEE AIR 400, 25+ years of mentoring experience.
+          led by founder Dilip Sah — IIT Kanpur alumnus, JEE AIR 401, 25+ years of mentoring experience.
         </Text>
         <Text style={{ fontSize: 9.5, color: BRAND.amber, fontFamily: 'Helvetica-Bold' }}>
           Book a free demo class: +91 98505 70525 · hello@buzzybrainsacademy.com

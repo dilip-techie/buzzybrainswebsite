@@ -57,7 +57,7 @@ export const DATA: BestInstituteData = {
     {
       name: 'Dilip Sir',
       role: 'Founder & Mentor, Mathematics & Physics',
-      creds: 'B.Tech IIT Kanpur, MBA IIM Ahmedabad, JEE AIR 400',
+      creds: 'B.Tech IIT Kanpur, MBA IIM Ahmedabad, JEE AIR 401',
       note: 'Leads Foundation and IIT-JEE Mathematics & Physics.',
     },
     {

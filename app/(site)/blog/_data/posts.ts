@@ -1188,7 +1188,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "At BuzzyBrains Academy, Olympiad coaching is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** who cleared JEE with an **All India Rank of 400**, bringing over **25+ years of mentoring experience** to how the programme is structured. A few principles that shape our approach:" },
+      { kind: 'p', text: "At BuzzyBrains Academy, Olympiad coaching is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** who cleared JEE with an **All India Rank of 401**, bringing over **25+ years of mentoring experience** to how the programme is structured. A few principles that shape our approach:" },
       {
         kind: 'ul',
         items: [
@@ -1339,7 +1339,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "BuzzyBrains Academy's Olympiad programme is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** (JEE All India Rank 400) with **25+ years of mentoring experience**. A few things we consistently see work for Grade 8 starters:" },
+      { kind: 'p', text: "BuzzyBrains Academy's Olympiad programme is led by founder **Dilip Sah**, an **IIT Kanpur alumnus** (JEE All India Rank 401) with **25+ years of mentoring experience**. A few things we consistently see work for Grade 8 starters:" },
       {
         kind: 'ul',
         items: [
@@ -1492,7 +1492,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "BuzzyBrains Academy includes AMC 8 preparation within its Olympiad programme, led by founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**). A few things that consistently help beginners:" },
+      { kind: 'p', text: "BuzzyBrains Academy includes AMC 8 preparation within its Olympiad programme, led by founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**). A few things that consistently help beginners:" },
       {
         kind: 'ul',
         items: [
@@ -1764,7 +1764,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'p', text: "Generic \"hard maths problems\" practice is not the same as practicing the specific format of a target exam — whether that's IOQM's integer-answer style, AMC 8's multiple-choice format, or another exam's structure entirely." },
       { kind: 'p', text: "**The fix:** In the final months before an exam, practice should specifically mirror the real exam's format, not just its general difficulty level." },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched these patterns repeat across hundreds of students. A few observations that shape how BuzzyBrains Academy structures preparation:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched these patterns repeat across hundreds of students. A few observations that shape how BuzzyBrains Academy structures preparation:" },
       {
         kind: 'ul',
         items: [
@@ -1899,7 +1899,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 400, **25+ years of mentoring experience**) has direct, personal insight into this overlap — having gone through JEE preparation himself. A few things BuzzyBrains Academy builds into its programmes based on this:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 401, **25+ years of mentoring experience**) has direct, personal insight into this overlap — having gone through JEE preparation himself. A few things BuzzyBrains Academy builds into its programmes based on this:" },
       {
         kind: 'ul',
         items: [
@@ -2074,7 +2074,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided hundreds of students through exactly this book-selection process. A few principles used at BuzzyBrains Academy:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided hundreds of students through exactly this book-selection process. A few principles used at BuzzyBrains Academy:" },
       {
         kind: 'ul',
         items: [
@@ -2198,7 +2198,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) works closely with parents as part of BuzzyBrains Academy's approach — not just students. A few observations from that experience:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) works closely with parents as part of BuzzyBrains Academy's approach — not just students. A few observations from that experience:" },
       {
         kind: 'ul',
         items: [
@@ -2331,7 +2331,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has taught both tracks extensively. A few principles that shape how BuzzyBrains Academy structures its programmes:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has taught both tracks extensively. A few principles that shape how BuzzyBrains Academy structures its programmes:" },
       {
         kind: 'ul',
         items: [
@@ -2467,7 +2467,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct about this topic: mental maths matters, but it's consistently oversold as a shortcut to competition success. At BuzzyBrains Academy:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct about this topic: mental maths matters, but it's consistently oversold as a shortcut to competition success. At BuzzyBrains Academy:" },
       {
         kind: 'ul',
         items: [
@@ -3278,7 +3278,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 400, **25+ years of mentoring experience**) has coached students through this exact exam structure for decades. A few principles that shape how BuzzyBrains Academy prepares students for JEE Main specifically:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 401, **25+ years of mentoring experience**) has coached students through this exact exam structure for decades. A few principles that shape how BuzzyBrains Academy prepares students for JEE Main specifically:" },
       {
         kind: 'ul',
         items: [
@@ -3409,7 +3409,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched this exact time-allocation mistake repeat across hundreds of students. A few principles BuzzyBrains Academy builds into its JEE coaching:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched this exact time-allocation mistake repeat across hundreds of students. A few principles BuzzyBrains Academy builds into its JEE coaching:" },
       {
         kind: 'ul',
         items: [
@@ -3534,7 +3534,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct with students about this: skipping NCERT is one of the most common, avoidable mistakes he sees among otherwise strong students. At BuzzyBrains Academy:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct with students about this: skipping NCERT is one of the most common, avoidable mistakes he sees among otherwise strong students. At BuzzyBrains Academy:" },
       {
         kind: 'ul',
         items: [
@@ -3657,7 +3657,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many students through dropper years specifically. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many students through dropper years specifically. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -3779,7 +3779,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) treats exam-day time management as a trainable skill in its own right, not an afterthought. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) treats exam-day time management as a trainable skill in its own right, not an afterthought. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -4253,7 +4253,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many NEET dropper-year students through exactly this kind of structured comeback. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many NEET dropper-year students through exactly this kind of structured comeback. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -4492,7 +4492,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "At BuzzyBrains Academy, geometry coaching is shaped by founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) belief that geometry intuition is built, not innate. A few principles that shape the approach:" },
+      { kind: 'p', text: "At BuzzyBrains Academy, geometry coaching is shaped by founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) belief that geometry intuition is built, not innate. A few principles that shape the approach:" },
       {
         kind: 'ul',
         items: [
@@ -4616,7 +4616,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "BuzzyBrains Academy's Olympiad faculty, under founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) concept-first philosophy, treat combinatorics's deceptive \"easiness\" as something to train carefully, not take for granted:" },
+      { kind: 'p', text: "BuzzyBrains Academy's Olympiad faculty, under founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) concept-first philosophy, treat combinatorics's deceptive \"easiness\" as something to train carefully, not take for granted:" },
       {
         kind: 'ul',
         items: [
@@ -4739,7 +4739,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct with IOQM-qualified students about this transition. A few principles BuzzyBrains Academy applies for INMO-track preparation:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct with IOQM-qualified students about this transition. A few principles BuzzyBrains Academy applies for INMO-track preparation:" },
       {
         kind: 'ul',
         items: [
@@ -4859,7 +4859,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has structured Olympiad preparation for hundreds of students around exactly this kind of balanced routine. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has structured Olympiad preparation for hundreds of students around exactly this kind of balanced routine. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -5096,7 +5096,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 400, **25+ years of mentoring experience**) has guided many NEET students to strong first-attempt results by building exactly these habits early. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 401, **25+ years of mentoring experience**) has guided many NEET students to strong first-attempt results by building exactly these habits early. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -5219,7 +5219,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 400, **25+ years of mentoring experience**) has guided many students to strong first-attempt results by building exactly these habits early. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 401, **25+ years of mentoring experience**) has guided many students to strong first-attempt results by building exactly these habits early. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -5701,7 +5701,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "BuzzyBrains Academy's JEE faculty, under founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) approach, treat mock-test review as a structured, non-negotiable part of preparation:" },
+      { kind: 'p', text: "BuzzyBrains Academy's JEE faculty, under founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) approach, treat mock-test review as a structured, non-negotiable part of preparation:" },
       {
         kind: 'ul',
         items: [
@@ -5817,7 +5817,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has seen the \"more hours equals more success\" myth undermine otherwise capable NEET students repeatedly. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has seen the \"more hours equals more success\" myth undermine otherwise capable NEET students repeatedly. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -5935,7 +5935,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched these exact five patterns repeat across hundreds of JEE students. A few principles BuzzyBrains Academy applies to catch them early:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched these exact five patterns repeat across hundreds of JEE students. A few principles BuzzyBrains Academy applies to catch them early:" },
       {
         kind: 'ul',
         items: [
@@ -6170,7 +6170,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many students through exactly this final-stretch structure. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many students through exactly this final-stretch structure. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -6288,7 +6288,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched these exact five patterns repeat across hundreds of NEET students. A few principles BuzzyBrains Academy applies to catch them early:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched these exact five patterns repeat across hundreds of NEET students. A few principles BuzzyBrains Academy applies to catch them early:" },
       {
         kind: 'ul',
         items: [
@@ -6407,7 +6407,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is honest with families that coaching is not automatically the right answer for every student. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is honest with families that coaching is not automatically the right answer for every student. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -6523,7 +6523,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many students through exactly this final-stretch structure. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many students through exactly this final-stretch structure. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -6639,7 +6639,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has seen the \"more hours equals more success\" myth undermine otherwise capable JEE students repeatedly. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has seen the \"more hours equals more success\" myth undermine otherwise capable JEE students repeatedly. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -6756,7 +6756,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is honest with families that coaching is not automatically the right answer for every student. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is honest with families that coaching is not automatically the right answer for every student. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -6872,7 +6872,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built his own JEE Advanced success on exactly this kind of deliberate, multi-concept practice. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built his own JEE Advanced success on exactly this kind of deliberate, multi-concept practice. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -7106,7 +7106,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct with families that \"starting early\" is often misunderstood. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct with families that \"starting early\" is often misunderstood. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -7223,7 +7223,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct with families that \"starting early\" is often misunderstood. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct with families that \"starting early\" is often misunderstood. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -7341,7 +7341,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many Main-qualified students through exactly this critical transition window. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many Main-qualified students through exactly this critical transition window. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -7462,7 +7462,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 400, **25+ years of mentoring experience**) has watched the CSE/AI-DS demand squeeze intensify over many admission cycles. A few principles BuzzyBrains Academy applies for families starting this early:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE All India Rank 401, **25+ years of mentoring experience**) has watched the CSE/AI-DS demand squeeze intensify over many admission cycles. A few principles BuzzyBrains Academy applies for families starting this early:" },
       {
         kind: 'ul',
         items: [
@@ -7583,7 +7583,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has always argued that genuine, concept-first preparation is not just academically better — it is more resilient to exactly this kind of real-world disruption. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has always argued that genuine, concept-first preparation is not just academically better — it is more resilient to exactly this kind of real-world disruption. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -7703,7 +7703,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah**, an **IIT Kanpur alumnus** who cleared JEE with an **All India Rank of 400** and brings **25+ years of mentoring experience** to BuzzyBrains Academy, has direct, personal insight into exactly this overlap — having gone through both worlds himself. A few principles that shape the Olympiad programme:" },
+      { kind: 'p', text: "Founder **Dilip Sah**, an **IIT Kanpur alumnus** who cleared JEE with an **All India Rank of 401** and brings **25+ years of mentoring experience** to BuzzyBrains Academy, has direct, personal insight into exactly this overlap — having gone through both worlds himself. A few principles that shape the Olympiad programme:" },
       {
         kind: 'ul',
         items: [
@@ -7822,7 +7822,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is direct with families about this honest map, rather than selling an unrealistic picture. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is direct with families about this honest map, rather than selling an unrealistic picture. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -8177,7 +8177,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many students through exactly this decision. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many students through exactly this decision. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -9432,7 +9432,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched these exact five patterns repeat across hundreds of SAT students. A few principles BuzzyBrains Academy applies to catch them early:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched these exact five patterns repeat across hundreds of SAT students. A few principles BuzzyBrains Academy applies to catch them early:" },
       {
         kind: 'ul',
         items: [
@@ -9771,7 +9771,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       { kind: 'h2', text: "Expert Tips from BuzzyBrains Academy Faculty" },
-      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many students through exactly this decision. A few principles BuzzyBrains Academy applies:" },
+      { kind: 'p', text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many students through exactly this decision. A few principles BuzzyBrains Academy applies:" },
       {
         kind: 'ul',
         items: [
@@ -12554,7 +12554,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'answer', text: "SAT Problem Solving & Data Analysis (PSDA) is a Digital SAT Math domain worth roughly 15% of the section — about 5–7 questions — testing ratios, percentages, statistics, probability, data interpretation, linear models and mathematical modeling. It rewards reasoning and careful interpretation of real-world scenarios more than raw algebraic speed, which is why even strong algebra students can underperform here without targeted practice." },
       { kind: 'h2', text: "What Is SAT Problem Solving & Data Analysis?" },
       { kind: 'p', text: "Problem Solving & Data Analysis accounts for approximately 15% of the SAT Math section, typically around 5–7 questions. These questions evaluate your ability to analyze tables and graphs, interpret statistical information, solve real-life mathematical problems, work with percentages and ratios, make predictions using linear models, apply probability concepts, and think critically under time pressure. Rather than testing memorization, these questions measure how effectively you use mathematics to solve practical problems." },
-      { kind: 'p', text: "At BuzzyBrains Academy, we've helped students preparing for the SAT, AP Calculus, Cambridge, IB, and Olympiads develop strong analytical thinking skills. Under the guidance of founder **Dilip Sah** (IIT Kanpur alumnus, **JEE AIR 400**), students learn how to solve challenging problems efficiently while building genuine confidence." },
+      { kind: 'p', text: "At BuzzyBrains Academy, we've helped students preparing for the SAT, AP Calculus, Cambridge, IB, and Olympiads develop strong analytical thinking skills. Under the guidance of founder **Dilip Sah** (IIT Kanpur alumnus, **JEE AIR 401**), students learn how to solve challenging problems efficiently while building genuine confidence." },
       { kind: 'h2', text: "Topics You Must Master" },
       { kind: 'h3', text: "1. Ratios, Rates, and Proportions" },
       { kind: 'p', text: "You'll encounter questions involving unit rates, speed-distance-time, density, work problems, and direct and inverse variation." },
@@ -12640,7 +12640,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         kind: 'ul',
         items: [
-        "**IIT Kanpur faculty guidance** — led by founder Dilip Sah, JEE AIR 400",
+        "**IIT Kanpur faculty guidance** — led by founder Dilip Sah, JEE AIR 401",
         "**25+ years of mentoring experience**",
         "**Small batches (maximum 12 students)**",
         "Personalized study plans",
@@ -12651,7 +12651,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       { kind: 'p', text: "Our focus is on helping students build confidence, improve reasoning, and maximize their SAT Math scores." },
       { kind: 'h2', text: "Ready to Boost Your SAT Math Score?" },
-      { kind: 'p', text: "Book a free diagnostic session with founder Dilip Sah (IIT Kanpur alumnus, JEE AIR 400) and receive:" },
+      { kind: 'p', text: "Book a free diagnostic session with founder Dilip Sah (IIT Kanpur alumnus, JEE AIR 401) and receive:" },
       {
         kind: 'ul',
         items: [
@@ -18442,7 +18442,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) and NEET Biology faculty **Dr. Todkar** and **Priya Madam** build every dropper-year plan around this same phased structure:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) and NEET Biology faculty **Dr. Todkar** and **Priya Madam** build every dropper-year plan around this same phased structure:',
       },
       {
         kind: 'ul',
@@ -18946,7 +18946,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) build second-attempt plans around this diagnostic-first structure:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) build second-attempt plans around this diagnostic-first structure:',
       },
       {
         kind: 'ul',
@@ -19044,7 +19044,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (JEE AIR 400) tailor repeater plans specifically to this distinction:',
+        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (JEE AIR 401) tailor repeater plans specifically to this distinction:',
       },
       {
         kind: 'ul',
@@ -19139,7 +19139,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (JEE AIR 400) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) actively steer repeater students away from blanket restarts:',
+        text: 'Founder **Dilip Sah** (JEE AIR 401) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) actively steer repeater students away from blanket restarts:',
       },
       {
         kind: 'ul',
@@ -19825,7 +19825,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built BuzzyBrains Academy\'s Foundation Program around exactly this early-detection principle:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built BuzzyBrains Academy\'s Foundation Program around exactly this early-detection principle:',
       },
       {
         kind: 'ul',
@@ -19926,7 +19926,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'How BuzzyBrains Academy\'s Methodology Is Built to Close This Gap' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built the Foundation Program\'s four-stage **Discover → Understand → Practice → Excel** methodology specifically around this gap:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built the Foundation Program\'s four-stage **Discover → Understand → Practice → Excel** methodology specifically around this gap:',
       },
       {
         kind: 'ul',
@@ -20231,7 +20231,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) builds both skills deliberately into the Foundation Program:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) builds both skills deliberately into the Foundation Program:',
       },
       {
         kind: 'ul',
@@ -20440,7 +20440,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) deliberately connects the Foundation and Olympiad programs at BuzzyBrains Academy:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) deliberately connects the Foundation and Olympiad programs at BuzzyBrains Academy:',
       },
       {
         kind: 'ul',
@@ -20751,7 +20751,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built BuzzyBrains Academy\'s batch structure around exactly this principle:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built BuzzyBrains Academy\'s batch structure around exactly this principle:',
       },
       {
         kind: 'ul',
@@ -21315,7 +21315,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many Class 10-11 families through exactly this decision, and treats it as a diagnostic question rather than a guess:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many Class 10-11 families through exactly this decision, and treats it as a diagnostic question rather than a guess:',
       },
       {
         kind: 'ul',
@@ -21422,7 +21422,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) structure the final six months around this same phased, error-log-driven approach:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) structure the final six months around this same phased, error-log-driven approach:',
       },
       {
         kind: 'ul',
@@ -21627,7 +21627,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has seen avoidable registration errors cost students real stress in exam season, and BuzzyBrains Academy builds a few habits around this specifically:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has seen avoidable registration errors cost students real stress in exam season, and BuzzyBrains Academy builds a few habits around this specifically:',
       },
       {
         kind: 'ul',
@@ -21841,7 +21841,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400) build Physics practice around this exact JEE-versus-NEET distinction:',
+        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401) build Physics practice around this exact JEE-versus-NEET distinction:',
       },
       {
         kind: 'ul',
@@ -21945,7 +21945,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), based in Pune, has guided many Maharashtra-based families through exactly this dual-exam planning:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), based in Pune, has guided many Maharashtra-based families through exactly this dual-exam planning:',
       },
       {
         kind: 'ul',
@@ -22151,7 +22151,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) build the inter-session gap around this same diagnostic-first structure:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) build the inter-session gap around this same diagnostic-first structure:',
       },
       {
         kind: 'ul',
@@ -22254,7 +22254,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "BuzzyBrains Academy's NEET and JEE faculty, under founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) honest, hype-free approach, guide families through predictor results without letting them drive unnecessary anxiety:",
+        text: "BuzzyBrains Academy's NEET and JEE faculty, under founder **Dilip Sah's** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) honest, hype-free approach, guide families through predictor results without letting them drive unnecessary anxiety:",
       },
       {
         kind: 'ul',
@@ -22363,7 +22363,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) matches specific books to specific diagnosed gaps rather than assigning a generic reading list:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) matches specific books to specific diagnosed gaps rather than assigning a generic reading list:',
       },
       {
         kind: 'ul',
@@ -22469,7 +22469,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) treats book-based self-study as a structured skill, not passive reading time:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) treats book-based self-study as a structured skill, not passive reading time:',
       },
       {
         kind: 'ul',
@@ -22576,7 +22576,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) guides families toward a deliberately staged resource budget rather than an upfront book-buying spree:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) guides families toward a deliberately staged resource budget rather than an upfront book-buying spree:',
       },
       {
         kind: 'ul',
@@ -22682,7 +22682,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) sequences Olympiad reading to match each grade\'s realistic time and readiness, not a fixed universal list:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) sequences Olympiad reading to match each grade\'s realistic time and readiness, not a fixed universal list:',
       },
       {
         kind: 'ul',
@@ -22784,7 +22784,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched these exact patterns repeat across many self-study families, and BuzzyBrains Academy structures book selection to avoid them:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched these exact patterns repeat across many self-study families, and BuzzyBrains Academy structures book selection to avoid them:',
       },
       {
         kind: 'ul',
@@ -23381,7 +23381,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) structure the final term around this parallel-track approach:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) and Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) structure the final term around this parallel-track approach:',
       },
       {
         kind: 'ul',
@@ -23472,7 +23472,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) guides Maharashtra CET-track families to treat official current-year information as the only reliable source:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) guides Maharashtra CET-track families to treat official current-year information as the only reliable source:',
       },
       {
         kind: 'ul',
@@ -23568,7 +23568,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400) build CET preparation directly on top of genuine board mastery, rather than as a separate track:',
+        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401) build CET preparation directly on top of genuine board mastery, rather than as a separate track:',
       },
       {
         kind: 'ul',
@@ -23670,7 +23670,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families build a realistic, date-specific priority plan each year rather than relying on assumption:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families build a realistic, date-specific priority plan each year rather than relying on assumption:',
       },
       {
         kind: 'ul',
@@ -23772,7 +23772,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps Maharashtra families weigh this decision honestly rather than defaulting either way:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps Maharashtra families weigh this decision honestly rather than defaulting either way:',
       },
       {
         kind: 'ul',
@@ -23873,7 +23873,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) guides families through this decision based on specifics, not a default assumption either way:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) guides families through this decision based on specifics, not a default assumption either way:',
       },
       {
         kind: 'ul',
@@ -23969,7 +23969,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400) structure the inter-attempt gap around this same diagnostic-first approach:',
+        text: 'Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay) and founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401) structure the inter-attempt gap around this same diagnostic-first approach:',
       },
       {
         kind: 'ul',
@@ -24070,7 +24070,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families weigh this decision as an honest, specific tradeoff rather than a default assumption:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families weigh this decision as an honest, specific tradeoff rather than a default assumption:',
       },
       {
         kind: 'ul',
@@ -24166,7 +24166,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) makes sure families understand exactly what a given cycle\'s scoring rule does and doesn\'t change:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) makes sure families understand exactly what a given cycle\'s scoring rule does and doesn\'t change:',
       },
       {
         kind: 'ul',
@@ -24268,7 +24268,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families set a realistic target early, specifically so this post-first-attempt decision is grounded in real numbers, not guesswork:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families set a realistic target early, specifically so this post-first-attempt decision is grounded in real numbers, not guesswork:',
       },
       {
         kind: 'ul',
@@ -24360,7 +24360,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) points out that a short, well-structured sprint window is often more effective than students expect, precisely because it forces focus:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) points out that a short, well-structured sprint window is often more effective than students expect, precisely because it forces focus:',
       },
       {
         kind: 'ul',
@@ -24459,7 +24459,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families make this decision based on the actual target list rather than general momentum:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families make this decision based on the actual target list rather than general momentum:',
       },
       {
         kind: 'ul',
@@ -24551,7 +24551,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided students through the shift from paper-SAT to Digital SAT strategy since the format change:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided students through the shift from paper-SAT to Digital SAT strategy since the format change:',
       },
       {
         kind: 'ul',
@@ -24650,7 +24650,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) is already adjusting Class 11 preparation calendars for Pune families in light of the proposed shift:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) is already adjusting Class 11 preparation calendars for Pune families in light of the proposed shift:',
       },
       {
         kind: 'ul',
@@ -24748,7 +24748,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) works closely with Pune families through each CAP round, and flags Round 4 specifically as a round students under-prepare for:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) works closely with Pune families through each CAP round, and flags Round 4 specifically as a round students under-prepare for:',
       },
       {
         kind: 'ul',
@@ -24840,7 +24840,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) walks Pune families through the allotment-to-reporting window each CAP round, having seen avoidable last-minute issues cost students seats:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) walks Pune families through the allotment-to-reporting window each CAP round, having seen avoidable last-minute issues cost students seats:',
       },
       {
         kind: 'ul',
@@ -24932,7 +24932,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) reviews round-wise cutoff patterns with Pune families before every CAP round to set realistic, current expectations:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) reviews round-wise cutoff patterns with Pune families before every CAP round to set realistic, current expectations:',
       },
       {
         kind: 'ul',
@@ -25029,7 +25029,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, guide Pune NEET families through both the central and state counselling processes each year:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, guide Pune NEET families through both the central and state counselling processes each year:',
       },
       {
         kind: 'ul',
@@ -25129,7 +25129,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, help NEET families prepare their Round 2 choice list before the registration window even opens:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, help NEET families prepare their Round 2 choice list before the registration window even opens:',
       },
       {
         kind: 'ul',
@@ -25226,7 +25226,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, help families weigh the resignation decision carefully given how consequential and time-bound it is:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, help families weigh the resignation decision carefully given how consequential and time-bound it is:',
       },
       {
         kind: 'ul',
@@ -25318,7 +25318,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, help NEET families read cutoff movement realistically rather than guessing at fixed numbers:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Dr. Todkar and Priya Madam**, help NEET families read cutoff movement realistically rather than guessing at fixed numbers:',
       },
       {
         kind: 'ul',
@@ -25421,7 +25421,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), track NTA process announcements closely to separate what genuinely affects student preparation from what doesn\'t:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), track NTA process announcements closely to separate what genuinely affects student preparation from what doesn\'t:',
       },
       {
         kind: 'ul',
@@ -25529,7 +25529,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), use the pre-notification window deliberately with Class 11 students:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), use the pre-notification window deliberately with Class 11 students:',
       },
       {
         kind: 'ul',
@@ -25626,7 +25626,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay) and **Dr. Todkar**, track policy developments like this one to give families an accurate, non-speculative picture:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay) and **Dr. Todkar**, track policy developments like this one to give families an accurate, non-speculative picture:',
       },
       {
         kind: 'ul',
@@ -25729,7 +25729,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), review each student\'s specific eligibility situation before committing to BITSAT preparation:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), review each student\'s specific eligibility situation before committing to BITSAT preparation:',
       },
       {
         kind: 'ul',
@@ -25828,7 +25828,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), help Class 11 families build a shared-first, specialize-later preparation plan:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), help Class 11 families build a shared-first, specialize-later preparation plan:',
       },
       {
         kind: 'ul',
@@ -25926,7 +25926,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), track official BITSAT announcements closely each cycle to keep families accurately informed:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), track official BITSAT announcements closely each cycle to keep families accurately informed:',
       },
       {
         kind: 'ul',
@@ -28501,7 +28501,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps Indian families recalibrate their mental model of how a US holistic application actually weighs test scores:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps Indian families recalibrate their mental model of how a US holistic application actually weighs test scores:',
       },
       {
         kind: 'ul',
@@ -28599,7 +28599,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has seen strong Indian maths students consistently underestimate this exact gap:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has seen strong Indian maths students consistently underestimate this exact gap:',
       },
       {
         kind: 'ul',
@@ -28701,7 +28701,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided several students through this exact final-stretch score jump:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided several students through this exact final-stretch score jump:',
       },
       {
         kind: 'ul',
@@ -28802,7 +28802,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps students build a retake plan that actually takes advantage of superscoring:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps students build a retake plan that actually takes advantage of superscoring:',
       },
       {
         kind: 'ul',
@@ -28900,7 +28900,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) makes sure Indian families understand this distinction clearly before any PSAT planning begins:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) makes sure Indian families understand this distinction clearly before any PSAT planning begins:',
       },
       {
         kind: 'ul',
@@ -29003,7 +29003,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), help STEM-focused families build a genuinely coherent AP sequence rather than chasing course count:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), help STEM-focused families build a genuinely coherent AP sequence rather than chasing course count:',
       },
       {
         kind: 'ul',
@@ -29104,7 +29104,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), help students choose based on their actual intended major rather than general prestige assumptions:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), help students choose based on their actual intended major rather than general prestige assumptions:',
       },
       {
         kind: 'ul',
@@ -29207,7 +29207,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families set an AP course load calibrated to the student\'s actual school context and genuine capacity:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families set an AP course load calibrated to the student\'s actual school context and genuine capacity:',
       },
       {
         kind: 'ul',
@@ -29310,7 +29310,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), guide many Indian students through self-studied AP exams each year:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), alongside **Agarwal Sir** (PhD, IIT Bombay), guide many Indian students through self-studied AP exams each year:',
       },
       {
         kind: 'ul',
@@ -29402,7 +29402,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families set realistic expectations about AP credit rather than assuming universal savings:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families set realistic expectations about AP credit rather than assuming universal savings:',
       },
       {
         kind: 'ul',
@@ -29500,7 +29500,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) guides young mathematicians through this exact multi-year pathway:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) guides young mathematicians through this exact multi-year pathway:',
       },
       {
         kind: 'ul',
@@ -29602,7 +29602,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families choose the AMC level that genuinely matches each student\'s content readiness:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families choose the AMC level that genuinely matches each student\'s content readiness:',
       },
       {
         kind: 'ul',
@@ -29699,7 +29699,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) works with many Grade 4-6 students at exactly this foundational stage:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) works with many Grade 4-6 students at exactly this foundational stage:',
       },
       {
         kind: 'ul',
@@ -29791,7 +29791,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps students set realistic score targets based on genuine cutoff patterns, not a single year\'s number:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps students set realistic score targets based on genuine cutoff patterns, not a single year\'s number:',
       },
       {
         kind: 'ul',
@@ -29890,7 +29890,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) walks first-time AMC students through their score reports to build genuine understanding, not just a number:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) walks first-time AMC students through their score reports to build genuine understanding, not just a number:',
       },
       {
         kind: 'ul',
@@ -29988,7 +29988,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families set genuinely honest expectations about this elite tier:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families set genuinely honest expectations about this elite tier:',
       },
       {
         kind: 'ul',
@@ -30091,7 +30091,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps students build a genuine, coherent mathematical narrative around their competition achievements:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps students build a genuine, coherent mathematical narrative around their competition achievements:',
       },
       {
         kind: 'ul',
@@ -30194,7 +30194,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps students prepare genuine, useful context for their recommenders without overstepping ethical boundaries:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps students prepare genuine, useful context for their recommenders without overstepping ethical boundaries:',
       },
       {
         kind: 'ul',
@@ -30292,7 +30292,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps international STEM applicants choose the simplest, most practical application platform for their actual target list:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps international STEM applicants choose the simplest, most practical application platform for their actual target list:',
       },
       {
         kind: 'ul',
@@ -30395,7 +30395,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps math-focused students build a genuine, coherent spike rather than a strategically assembled one:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps math-focused students build a genuine, coherent spike rather than a strategically assembled one:',
       },
       {
         kind: 'ul',
@@ -30505,7 +30505,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps Indian families build a realistic, well-informed college list around actual financial aid policies:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps Indian families build a realistic, well-informed college list around actual financial aid policies:',
       },
       {
         kind: 'ul',
@@ -30608,7 +30608,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps students choose between (or genuinely combine) olympiads and research based on authentic strength:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps students choose between (or genuinely combine) olympiads and research based on authentic strength:',
       },
       {
         kind: 'ul',
@@ -30711,7 +30711,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) builds individualized versions of this roadmap for families starting at different points:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) builds individualized versions of this roadmap for families starting at different points:',
       },
       {
         kind: 'ul',
@@ -30813,7 +30813,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families build genuinely sustainable schedules rather than ones that look ambitious on paper but aren\'t realistic in practice:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families build genuinely sustainable schedules rather than ones that look ambitious on paper but aren\'t realistic in practice:',
       },
       {
         kind: 'ul',
@@ -30911,7 +30911,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families make this prioritization decision honestly, based on genuine current standing rather than assumption:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families make this prioritization decision honestly, based on genuine current standing rather than assumption:',
       },
       {
         kind: 'ul',
@@ -31012,7 +31012,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps families work through this full checklist deliberately over multiple years, not in a final-year rush:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps families work through this full checklist deliberately over multiple years, not in a final-year rush:',
       },
       {
         kind: 'ul',
@@ -31115,7 +31115,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) structures each family\'s 4-year plan around this general phased approach, adapted individually:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) structures each family\'s 4-year plan around this general phased approach, adapted individually:',
       },
       {
         kind: 'ul',
@@ -31218,7 +31218,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps Indian families recalibrate their expectations around this genuinely different system:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps Indian families recalibrate their expectations around this genuinely different system:',
       },
       {
         kind: 'ul',
@@ -31315,7 +31315,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided many Grade 11 starters to genuinely strong outcomes despite the later start:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided many Grade 11 starters to genuinely strong outcomes despite the later start:',
       },
       {
         kind: 'ul',
@@ -31418,7 +31418,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) helps Indian families build an honest, well-organized budget for the full application journey:',
+        text: 'Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) helps Indian families build an honest, well-organized budget for the full application journey:',
       },
       {
         kind: 'ul',
@@ -31543,7 +31543,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has been recalibrating batch schedules at BuzzyBrains Academy since the Commissioner's statement first circulated in September:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has been recalibrating batch schedules at BuzzyBrains Academy since the Commissioner's statement first circulated in September:",
       },
       {
         kind: 'ul',
@@ -31682,7 +31682,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has spent the past few weeks walking Pune parents through exactly this comparison, one family at a time:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has spent the past few weeks walking Pune parents through exactly this comparison, one family at a time:",
       },
       {
         kind: 'ul',
@@ -31811,7 +31811,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has been building exactly this kind of phased calendar with Pune students since the December window was first confirmed:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has been building exactly this kind of phased calendar with Pune students since the December window was first confirmed:",
       },
       {
         kind: 'ul',
@@ -31939,7 +31939,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has personally been through JEE preparation and has been adjusting BuzzyBrains Academy's combined CET-JEE batches specifically around this new sequencing:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has personally been through JEE preparation and has been adjusting BuzzyBrains Academy's combined CET-JEE batches specifically around this new sequencing:",
       },
       {
         kind: 'ul',
@@ -32048,7 +32048,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched these same five mistakes repeat across Pune families for over two decades of admission cycles:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched these same five mistakes repeat across Pune families for over two decades of admission cycles:",
       },
       {
         kind: 'ul',
@@ -32193,7 +32193,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched several notification cycles play out, and his read on this one is consistent with what he tells every Class 12 batch the moment real dates appear:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched several notification cycles play out, and his read on this one is consistent with what he tells every Class 12 batch the moment real dates appear:",
       },
       {
         kind: 'ul',
@@ -32318,7 +32318,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) builds every Class 12 batch's calendar around attempting both sessions by default, and adjusts only when a student has a genuine, specific reason not to:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) builds every Class 12 batch's calendar around attempting both sessions by default, and adjusts only when a student has a genuine, specific reason not to:",
       },
       {
         kind: 'ul',
@@ -32435,7 +32435,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), together with Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay), structure the final hundred days around exactly this subject-differentiated approach:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), together with Mathematics & Physics mentor **Agarwal Sir** (PhD, IIT Bombay), structure the final hundred days around exactly this subject-differentiated approach:",
       },
       {
         kind: 'ul',
@@ -32563,7 +32563,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has seen the confirmed-dates-versus-expected-dates confusion trip up otherwise well-prepared families every cycle, and BuzzyBrains Academy builds a few specific habits around it:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has seen the confirmed-dates-versus-expected-dates confusion trip up otherwise well-prepared families every cycle, and BuzzyBrains Academy builds a few specific habits around it:",
       },
       {
         kind: 'ul',
@@ -32692,7 +32692,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) went through this exact Main-to-Advanced transition himself, and structures BuzzyBrains Academy's IIT-JEE program around it directly:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) went through this exact Main-to-Advanced transition himself, and structures BuzzyBrains Academy's IIT-JEE program around it directly:",
       },
       {
         kind: 'ul',
@@ -32807,7 +32807,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) builds this kind of date-backward timeline with every AMC batch as soon as the MAA calendar is confirmed, rather than waiting for exam season to start feeling urgent:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) builds this kind of date-backward timeline with every AMC batch as soon as the MAA calendar is confirmed, rather than waiting for exam season to start feeling urgent:",
       },
       {
         kind: 'ul',
@@ -32900,7 +32900,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) runs this exact three-question check with every new family before recommending a level:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) runs this exact three-question check with every new family before recommending a level:",
       },
       {
         kind: 'ul',
@@ -33010,7 +33010,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has guided students across every stage of this pathway, from a first Math Kangaroo attempt through to USAMO-level proof work:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has guided students across every stage of this pathway, from a first Math Kangaroo attempt through to USAMO-level proof work:",
       },
       {
         kind: 'ul',
@@ -33109,7 +33109,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) plans the eight-day window between this cycle's two sittings as a deliberate part of the prep calendar, not an afterthought:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) plans the eight-day window between this cycle's two sittings as a deliberate part of the prep calendar, not an afterthought:",
       },
       {
         kind: 'ul',
@@ -33209,7 +33209,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) works with many students making exactly this transition from strong CBSE/ICSE/State Board results into AMC-style problem-solving:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) works with many students making exactly this transition from strong CBSE/ICSE/State Board results into AMC-style problem-solving:",
       },
       {
         kind: 'ul',
@@ -33272,7 +33272,7 @@ export const BLOG_POSTS: BlogPost[] = [
         kind: 'ul',
         items: [
           "The Crash Course is an 8-week sprint into MHT CET 2027 Session 1 (opening December 15, 2026), with support carried through the Session 2 attempt in April 2027 and results in May — one enrollment covers both attempts.",
-          "It is led personally by Dilip Sir (IIT Kanpur alumnus, JEE AIR 400, 25+ years of mentoring experience) — not delegated to junior faculty — with the Biology sessions led by Dr. Todkar, a practicing General Physician.",
+          "It is led personally by Dilip Sir (IIT Kanpur alumnus, JEE AIR 401, 25+ years of mentoring experience) — not delegated to junior faculty — with the Biology sessions led by Dr. Todkar, a practicing General Physician.",
           "Batches are capped at 12 students so every weekly mock gets reviewed chapter-by-chapter, not just scored and forgotten.",
           "The curriculum is weightage-first: it starts from CET's actual high-scoring chapters, not a page-by-page reread of the textbook.",
           "It's explicitly built as a top-up for students who've mostly finished their PCM/PCB syllabus, not a substitute for a full-year foundation.",
@@ -33311,7 +33311,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built the Crash Course curriculum directly around this year's compressed timeline:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built the Crash Course curriculum directly around this year's compressed timeline:",
       },
       {
         kind: 'ul',
@@ -33341,7 +33341,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: 'Who teaches the course — is it Dilip Sir personally?',
-        answer: "Yes. Dilip Sir (IIT Kanpur alumnus, JEE AIR 400, 25+ years of mentoring experience) leads the course directly and personally reviews every weekly mock with the batch. The one exception is Biology for PCB students, which is led by Dr. Todkar, a practicing General Physician.",
+        answer: "Yes. Dilip Sir (IIT Kanpur alumnus, JEE AIR 401, 25+ years of mentoring experience) leads the course directly and personally reviews every weekly mock with the batch. The one exception is Biology for PCB students, which is led by Dr. Todkar, a practicing General Physician.",
       },
       {
         question: "What if my child hasn't finished the full syllabus yet?",
@@ -33411,7 +33411,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) personally screens every enrollment for fit before a student joins the Crash Course:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) personally screens every enrollment for fit before a student joins the Crash Course:",
       },
       {
         kind: 'ul',
@@ -33521,7 +33521,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built this week-by-week structure directly around what he's seen slow students down in past CET cycles:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built this week-by-week structure directly around what he's seen slow students down in past CET cycles:",
       },
       {
         kind: 'ul',
@@ -33690,7 +33690,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched a lot of Class 10 cohorts move through their boards. His practical advice for the two-exam year:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched a lot of Class 10 cohorts move through their boards. His practical advice for the two-exam year:",
       },
       {
         kind: 'ul',
@@ -33874,7 +33874,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) tends to give parents the same three instructions:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) tends to give parents the same three instructions:",
       },
       {
         kind: 'ul',
@@ -34059,7 +34059,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) recommends a few habits that cost nothing:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) recommends a few habits that cost nothing:",
       },
       {
         kind: 'ul',
@@ -34220,7 +34220,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has a few rules of thumb from years of watching students face unfamiliar questions:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has a few rules of thumb from years of watching students face unfamiliar questions:",
       },
       {
         kind: 'ul',
@@ -34426,7 +34426,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) offers parents a short list:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) offers parents a short list:",
       },
       {
         kind: 'ul',
@@ -34601,7 +34601,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built the 10th ICSE Crash Course around this same structure:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built the 10th ICSE Crash Course around this same structure:",
       },
       {
         kind: 'ul',
@@ -34783,7 +34783,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) leads Physics in our 10th ICSE Crash Course. His approach to Class 10 Physics is simple and unglamorous:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) leads Physics in our 10th ICSE Crash Course. His approach to Class 10 Physics is simple and unglamorous:",
       },
       {
         kind: 'ul',
@@ -34969,7 +34969,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) leads Chemistry in the 10th ICSE Crash Course. Three habits he pushes:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) leads Chemistry in the 10th ICSE Crash Course. Three habits he pushes:",
       },
       {
         kind: 'ul',
@@ -35153,7 +35153,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Biology in the 10th ICSE Crash Course is led by Dr. Todkar, a practicing General Physician. Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) built the programme around three habits that apply across all four subjects, and they suit Biology especially well:",
+        text: "Biology in the 10th ICSE Crash Course is led by Dr. Todkar, a practicing General Physician. Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) built the programme around three habits that apply across all four subjects, and they suit Biology especially well:",
       },
       {
         kind: 'ul',
@@ -35344,7 +35344,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) leads Maths in the 10th ICSE Crash Course. His advice for the paper:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) leads Maths in the 10th ICSE Crash Course. His advice for the paper:",
       },
       {
         kind: 'ul',
@@ -35527,7 +35527,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) has watched a great many board-year students, and the pattern he keeps returning to is this:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) has watched a great many board-year students, and the pattern he keeps returning to is this:",
       },
       {
         kind: 'ul',
@@ -35695,7 +35695,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), who leads Physics in our crash course, offers a few habits worth building:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), who leads Physics in our crash course, offers a few habits worth building:",
       },
       {
         kind: 'ul',
@@ -35894,7 +35894,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), who leads Chemistry in our crash course, keeps the advice short:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), who leads Chemistry in our crash course, keeps the advice short:",
       },
       {
         kind: 'ul',
@@ -36054,7 +36054,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**), who leads Maths in our crash course, puts it in three lines:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**), who leads Maths in our crash course, puts it in three lines:",
       },
       {
         kind: 'ul',
@@ -36242,7 +36242,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: 'Expert Tips from BuzzyBrains Academy Faculty' },
       {
         kind: 'p',
-        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 400, **25+ years of mentoring experience**) and Dr. Todkar, a practicing General Physician who leads Biology in our crash course, would give you these three habits:",
+        text: "Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring experience**) and Dr. Todkar, a practicing General Physician who leads Biology in our crash course, would give you these three habits:",
       },
       {
         kind: 'ul',
@@ -49115,7 +49115,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: "Faculty: what 'IITian' should mean" },
       {
         kind: 'p',
-        text: "Anyone can write IITian on a brochure. Ask who will teach your child, which IIT they studied at, which subject they teach and whether they take the regular classes. At BuzzyBrains Academy, the founder, Dilip Sir, is an IIT Kanpur B.Tech and IIM Ahmedabad MBA who cleared JEE with an All India Rank of 400 and has over 25 years of teaching experience. Use the same questions with any institute you consider. See our guide on [verifying IITian faculty claims](/blog/how-to-verify-iitian-faculty-claims-questions-to-ask-a-coaching-institute).",
+        text: "Anyone can write IITian on a brochure. Ask who will teach your child, which IIT they studied at, which subject they teach and whether they take the regular classes. At BuzzyBrains Academy, the founder, Dilip Sir, is an IIT Kanpur B.Tech and IIM Ahmedabad MBA who cleared JEE with an All India Rank of 401 and has over 25 years of teaching experience. Use the same questions with any institute you consider. See our guide on [verifying IITian faculty claims](/blog/how-to-verify-iitian-faculty-claims-questions-to-ask-a-coaching-institute).",
       },
       { kind: 'h2', text: "Batch size matters more than you think" },
       {
@@ -49140,7 +49140,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         question: "Who teaches at BuzzyBrains Academy?",
-        answer: "Faculty are IIT and IIM alumni and subject specialists, led by founder Dilip Sir (B.Tech IIT Kanpur, MBA IIM Ahmedabad, JEE AIR 400). Batches are capped at 12 students.",
+        answer: "Faculty are IIT and IIM alumni and subject specialists, led by founder Dilip Sir (B.Tech IIT Kanpur, MBA IIM Ahmedabad, JEE AIR 401). Batches are capped at 12 students.",
       },
       {
         question: "How early should we decide?",
@@ -49273,7 +49273,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { kind: 'h2', text: "What a clear answer looks like" },
       {
         kind: 'p',
-        text: "At BuzzyBrains Academy, for example, the founder Dilip Sir holds a B.Tech from IIT Kanpur and an MBA from IIM Ahmedabad, ranked AIR 400 in JEE, and has over 25 years of teaching experience, with each subject taught by a subject-specific faculty member. You should expect that level of specificity from any institute, and you can see it on our [best JEE coaching in Pune page](/best-jee-coaching-institute-in-pune).",
+        text: "At BuzzyBrains Academy, for example, the founder Dilip Sir holds a B.Tech from IIT Kanpur and an MBA from IIM Ahmedabad, ranked AIR 401 in JEE, and has over 25 years of teaching experience, with each subject taught by a subject-specific faculty member. You should expect that level of specificity from any institute, and you can see it on our [best JEE coaching in Pune page](/best-jee-coaching-institute-in-pune).",
       },
       { kind: 'h2', text: "Red flags" },
       {

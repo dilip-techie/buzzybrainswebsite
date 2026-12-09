@@ -164,7 +164,7 @@ export default function BestCoachingInstitutePunePage() {
             <h2 id="founder-dilip-sah">Meet the Founder: Dilip Sah</h2>
             <p>
               BuzzyBrains Academy was founded in 2021 by Dilip Sah, an alumnus of IIT Kanpur, where he cleared JEE
-              with an All India Rank of 400, and IIM Ahmedabad. Before starting the academy, he spent 25+ years in
+              with an All India Rank of 401, and IIM Ahmedabad. Before starting the academy, he spent 25+ years in
               technology leadership roles. He personally teaches Mathematics at the academy and shapes its
               concept-first teaching philosophy across every program.
             </p>
@@ -185,7 +185,7 @@ export default function BestCoachingInstitutePunePage() {
               specialists across Physics, Chemistry, Biology and Mathematics:
             </p>
             <ul>
-              <li><strong>Dilip Sir</strong> — Mathematics & Physics; B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, AIR 400. A meticulous, concept-first mentor with 25+ years of experience.</li>
+              <li><strong>Dilip Sir</strong> — Mathematics & Physics; B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, AIR 401. A meticulous, concept-first mentor with 25+ years of experience.</li>
               <li><strong>Agarwal Sir</strong> — Chemistry & Physics; PhD, IIT Bombay. A sharp, research-trained problem-solver known for exam-focused clarity.</li>
               <li><strong>Dr. Mrinmayee</strong> — Chemistry; PhD, IIT Kharagpur. A precise, research-driven educator specializing in JEE and NEET Chemistry.</li>
               <li><strong>Dr. Todkar</strong> — Biology; General Physician, NEET Biology expert. A seasoned, empathetic physician-educator.</li>

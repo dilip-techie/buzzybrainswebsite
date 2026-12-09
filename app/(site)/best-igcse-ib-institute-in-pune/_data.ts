@@ -33,7 +33,7 @@ export const DATA: BestInstituteData = {
   facultyHeading: 'Meet the IGCSE & IB Faculty',
   facultyIntro: "Faculty with genuine cross-curriculum experience lead international-board coaching:",
   faculty: [
-    { name: 'Dilip Sir', role: 'Founder & Lead Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 400', note: 'Deep understanding of Cambridge IGCSE/A Level, IB and AP syllabi alongside Indian boards.' },
+    { name: 'Dilip Sir', role: 'Founder & Lead Mentor', creds: 'B.Tech, IIT Kanpur, MBA, IIM Ahmedabad, JEE AIR 401', note: 'Deep understanding of Cambridge IGCSE/A Level, IB and AP syllabi alongside Indian boards.' },
     { name: 'Pooja Madam', role: 'One-to-One Online Mathematics Coaching, Grades 6-12', creds: 'B.Tech, IIT Delhi', note: 'Builds conceptual foundations across CBSE, ICSE, Cambridge, IGCSE, IB and Olympiad Mathematics.' },
     { name: 'Arun Sir', role: 'Mathematics Mentor — Grades 6-12, Engineering Maths & Olympiad', creds: 'M.Sc. Mathematics', note: '12+ years teaching across all boards.' },
   ],

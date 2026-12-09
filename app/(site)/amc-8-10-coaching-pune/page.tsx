@@ -70,7 +70,7 @@ export default function Amc810CoachingPunePage() {
       />
       <Faculty
         title="Mentors who've sat where your child is sitting."
-        subtitle="Led by an IOQM / AMC specialist and a JEE AIR 400 founder — both IIT alumni who have personally coached students through the AMC pipeline."
+        subtitle="Led by an IOQM / AMC specialist and a JEE AIR 401 founder — both IIT alumni who have personally coached students through the AMC pipeline."
       />
       <Testimonials />
       <FAQ faqs={amcFaqs} />

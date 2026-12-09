@@ -36,7 +36,7 @@ const WHY_ITEMS = [
   {
     icon: Brain,
     title: 'Led by Dilip Sir, Biology by Dr. Todkar',
-    description: 'Maths, Physics and Chemistry led personally by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 400, 25+ years mentoring), with the Biology section led by Dr. Todkar, a practicing General Physician.',
+    description: 'Maths, Physics and Chemistry led personally by Dilip Sir (B.Tech, IIT Kanpur, JEE AIR 401, 25+ years mentoring), with the Biology section led by Dr. Todkar, a practicing General Physician.',
   },
   {
     icon: Clock,

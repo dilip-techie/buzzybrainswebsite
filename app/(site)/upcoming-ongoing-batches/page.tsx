@@ -92,7 +92,7 @@ export default function BatchesPage() {
             <h2>Taught by {INSTRUCTOR.name}</h2>
             <p className="bt-inst-cred">{INSTRUCTOR.credentials}</p>
             <p className="bt-inst-bio">
-              {INSTRUCTOR.name} is the founder and lead mentor of BuzzyBrains Academy. With a B.Tech from IIT Kanpur and a JEE Rank of 400, he leads every batch on this page with a concept-first approach: a topic is not done until the student can explain why it works, not just how to solve it.
+              {INSTRUCTOR.name} is the founder and lead mentor of BuzzyBrains Academy. With a B.Tech from IIT Kanpur and a JEE Rank of 401, he leads every batch on this page with a concept-first approach: a topic is not done until the student can explain why it works, not just how to solve it.
             </p>
             <Link prefetch={false} href={INSTRUCTOR.profileHref} className="bt-more">Meet the faculty →</Link>
           </div>
