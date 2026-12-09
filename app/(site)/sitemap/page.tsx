@@ -58,6 +58,7 @@ const SECTIONS: SiteSection[] = [
       { href: '/cat-exam', label: 'CAT Coaching' },
       { href: '/olympiad-math', label: 'Maths Excellence Program' },
       { href: '/olympiads', label: 'Olympiad Program' },
+      { href: '/amc-8-coaching-pune', label: 'AMC 8 Coaching' },
       { href: '/ukmt-coaching-pune', label: 'UKMT Coaching (Mathematical Challenges)' },
       { href: '/physics-olympiad-coaching-pune', label: 'Physics Olympiad Coaching (NSEP, INPhO, F=ma, BPhO)' },
       { href: '/nsep-coaching-pune', label: 'NSEP Coaching (Physics Olympiad)' },
