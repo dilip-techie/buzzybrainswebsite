@@ -38,7 +38,7 @@ BuzzyBrains Academy also teaches students in the USA, Canada, Singapore and Aust
 
 ## Engineering students (university level)
 
-[Engineering Coaching](https://www.buzzybrainsacademy.com/engineering-coaching): engineering maths, statics, dynamics, strength of materials, thermodynamics, fluid mechanics, Python and AI for engineers, and engineering physics, matched to the student's own university syllabus. A free diagnostic comes first. BuzzyBrains Academy teaches concepts only and never completes graded work. It is not affiliated with any university.
+[Engineering Coaching](https://www.buzzybrainsacademy.com/engineering-coaching): three subject groups. Core: engineering maths, physics and chemistry. Computer science: Python programming, AI and machine learning. Mechanical engineering: statics, dynamics, strength of materials, thermodynamics, fluid mechanics and heat transfer. All are matched to the student's own university syllabus. A free diagnostic comes first. BuzzyBrains Academy teaches concepts only and never completes graded work. It is not affiliated with any university.
 
 Country pages with local course names, term calendars and class times:
 - [Engineering tutoring in the UAE](https://www.buzzybrainsacademy.com/engineering-coaching/uae)

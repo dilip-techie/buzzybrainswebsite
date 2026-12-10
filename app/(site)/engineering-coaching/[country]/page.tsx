@@ -10,6 +10,7 @@ import FAQ from '@/components/olympiad/FAQ';
 import EngineeringHeroVisual from '@/components/engineering/EngineeringHeroVisual';
 import EngineeringEnquiry from '@/components/engineering/EngineeringEnquiry';
 import { faculty } from '@/lib/olympiad/data';
+import { engineeringCategories } from '../_data';
 import { ENGINEERING_COUNTRIES, ENGINEERING_HUB_PATH, countryPath, engineeringHreflang } from '@/lib/engineering/countries';
 import { ProgramJsonLd, FaqJsonLd } from '../../../components/JsonLd';
 
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
   const c = findCountry((await params).country);
   if (!c) return {};
   const url = `https://www.buzzybrainsacademy.com${countryPath(c.slug)}`;
-  const image = 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg';
+  const image = `https://www.buzzybrainsacademy.com/images/og/engineering-coaching-${c.slug}.png`;
   // No brand suffix: these titles are already close to the length search results show.
   const title = c.metaTitle;
   return {
@@ -86,7 +87,7 @@ export default async function EngineeringCountryPage({ params }: { params: Promi
         badges={['🎁 FREE Engineering Diagnostic', `${c.flag} Online for students ${c.inName}`]}
         titleLines={c.heroTitle}
         highlight={c.heroHighlight}
-        taglineSub="Maths · Mechanical · Python & AI · Physics"
+        taglineSub="Core · Computer Science · Mechanical"
         lede={c.heroLede}
         chips={[
           { label: 'One-to-one, live online', color: '#2563EB' },
@@ -117,6 +118,18 @@ export default async function EngineeringCountryPage({ params }: { params: Promi
       <section id="courses" className="oly-section">
         <div className="oly-container">
           <SectionHeading icon={BookOpen} eyebrow="Courses" title={c.coursesHeading} />
+          <div className="mt-9 grid gap-5 md:grid-cols-3">
+            {engineeringCategories.map((category) => (
+              <div key={category.id} className="rounded-2xl border border-oly-line bg-white p-6">
+                <h3 className="text-[17px] font-extrabold text-oly-ink">{category.label}</h3>
+                <ul className="mt-3 space-y-1.5">
+                  {category.tracks.map((t) => (
+                    <li key={t.id} className="text-[14px] text-oly-ink/70">{t.name}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
           <div className="mt-9 overflow-hidden rounded-2xl border border-oly-line bg-white">
             {c.courses.map((course) => (
               <div key={course.theirs} className="grid gap-1 border-b border-oly-line px-6 py-4 last:border-b-0 sm:grid-cols-[1fr_1.2fr] sm:gap-6">

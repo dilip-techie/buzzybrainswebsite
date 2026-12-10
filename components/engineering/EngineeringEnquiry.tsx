@@ -20,7 +20,11 @@ type FormValues = z.infer<typeof schema>;
 
 const COUNTRIES = ['India', 'United Arab Emirates', 'Singapore', 'Australia', 'United Kingdom', 'United States', 'Canada', 'Other'];
 const YEARS = ['1st year', '2nd year', '3rd year', '4th year', 'Other'];
-const SUBJECTS = ['Engineering Maths', 'Mechanical subjects', 'Python & AI for engineers', 'Engineering Physics', 'Engineering Chemistry', 'Not sure yet'];
+const SUBJECT_GROUPS = [
+  { label: 'Core Subjects', subjects: ['Engineering Maths', 'Engineering Physics', 'Engineering Chemistry'] },
+  { label: 'Computer Science', subjects: ['Python programming', 'AI & machine learning'] },
+  { label: 'Mechanical Engineering', subjects: ['Mechanics & strength of materials', 'Thermodynamics & fluids'] },
+];
 
 /** Enquiry form for college students (the olympiad LeadForm only handles school grades
  * and Indian mobile numbers). Opens WhatsApp with the details filled in. */
@@ -120,7 +124,12 @@ export default function EngineeringEnquiry({ defaultCountry = '' }: { defaultCou
                   <Field label="Subject" error={errors.subject?.message}>
                     <select {...register('subject')} className="oly-field-input" defaultValue="">
                       <option value="" disabled>Select a subject</option>
-                      {SUBJECTS.map((s) => <option key={s} value={s}>{s}</option>)}
+                      {SUBJECT_GROUPS.map((g) => (
+                        <optgroup key={g.label} label={g.label}>
+                          {g.subjects.map((s) => <option key={s} value={s}>{s}</option>)}
+                        </optgroup>
+                      ))}
+                      <option value="Not sure yet">Not sure yet</option>
                     </select>
                   </Field>
                 </div>

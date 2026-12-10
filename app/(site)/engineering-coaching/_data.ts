@@ -1,50 +1,116 @@
 import type { Track } from '@/lib/olympiad/data';
 
-export const engineeringTracks: Track[] = [
+export interface EngineeringCategory {
+  id: string;
+  label: string;
+  title: string;
+  subtitle: string;
+  tracks: Track[];
+}
+
+export const engineeringCategories: EngineeringCategory[] = [
   {
-    id: 'eng-maths',
-    code: 'Maths',
-    name: 'Engineering Mathematics',
-    grades: 'Years 1–2',
-    blurb: 'Calculus, linear algebra, differential equations, transforms, probability and numerical methods, taught for understanding first and exam marks with it.',
-    meta: [['Also called', 'Calculus I–III, ODEs'], ['Practice', 'Exam-style problems']],
-    topics: ['Calculus', 'Linear Algebra', 'Differential Equations', 'Probability'],
-    outcome: 'The base every engineering branch builds on',
-    color: 'brand',
-    href: '/engineering-maths-coaching',
+    // The hero's "See the subjects" button points at this id.
+    id: 'oly-tracks',
+    label: 'Core Subjects',
+    title: 'Maths, Physics and Chemistry.',
+    subtitle: 'The first-year subjects that every engineering branch builds on.',
+    tracks: [
+      {
+        id: 'eng-maths',
+        code: 'Maths',
+        name: 'Engineering Mathematics',
+        grades: 'Years 1–2',
+        blurb: 'Calculus, linear algebra, differential equations, transforms, probability and numerical methods, taught for understanding first and exam marks with it.',
+        meta: [['Also called', 'Calculus I–III, ODEs'], ['Practice', 'Exam-style problems']],
+        topics: ['Calculus', 'Linear Algebra', 'Differential Equations', 'Probability'],
+        outcome: 'The base every engineering branch builds on',
+        color: 'brand',
+        href: '/engineering-maths-coaching',
+      },
+      {
+        id: 'eng-physics',
+        code: 'Physics',
+        name: 'Engineering Physics',
+        grades: 'Year 1',
+        blurb: 'First-year physics for engineers: waves and optics, quantum basics, electromagnetism and materials, matched to the way your own course is examined.',
+        meta: [['Best taken with', 'Engineering Maths'], ['Focus', 'Concepts and numericals']],
+        topics: ['Waves & Optics', 'Quantum Basics', 'Electromagnetism', 'Materials'],
+        outcome: 'A secure first-year foundation',
+        color: 'amber',
+      },
+      {
+        id: 'eng-chemistry',
+        code: 'Chemistry',
+        name: 'Engineering Chemistry',
+        grades: 'Year 1',
+        blurb: 'First-year chemistry for engineers: electrochemistry, corrosion, polymers, water technology and fuels, taught through the reasons behind each process.',
+        meta: [['Also called', 'General Chemistry'], ['Focus', 'Concepts and numericals']],
+        topics: ['Electrochemistry', 'Corrosion', 'Polymers', 'Water & Fuels'],
+        outcome: 'Clear answers instead of memorised notes',
+        color: 'sky',
+      },
+    ],
   },
   {
-    id: 'eng-mechanics',
-    code: 'Mechanical',
-    name: 'Core Mechanical Subjects',
-    grades: 'Years 1–3',
-    blurb: 'The courses where many students get stuck: statics, dynamics, strength of materials, thermodynamics and fluid mechanics, built up from free-body diagrams and first principles.',
-    meta: [['Also called', 'Mechanics of Materials'], ['Method', 'Diagrams first']],
-    topics: ['Statics & Dynamics', 'Strength of Materials', 'Thermodynamics', 'Fluid Mechanics'],
-    outcome: 'Confidence with multi-step design problems',
-    color: 'amber',
+    id: 'computer-science',
+    label: 'Computer Science',
+    title: 'Python and AI.',
+    subtitle: 'Programming and machine learning taught through engineering problems, for students of any branch.',
+    tracks: [
+      {
+        id: 'eng-python',
+        code: 'Python',
+        name: 'Python Programming for Engineers',
+        grades: 'Any year',
+        blurb: 'Programming taught through engineering problems: functions, arrays, plotting and numerical methods.',
+        meta: [['Starts from', 'No coding needed'], ['Style', 'Build as you learn']],
+        topics: ['Python', 'NumPy & Plotting', 'Numerical Methods'],
+        outcome: 'Write and debug your own programs',
+        color: 'brand',
+      },
+      {
+        id: 'eng-ai',
+        code: 'AI',
+        name: 'AI and Machine Learning',
+        grades: 'After basic Python',
+        blurb: 'A first, honest introduction to machine learning: working with data, training simple models and judging whether the results can be trusted.',
+        meta: [['Starts from', 'Basic Python'], ['Style', 'Small projects']],
+        topics: ['Data Handling', 'Machine Learning Basics', 'Model Evaluation'],
+        outcome: 'A small portfolio of working projects',
+        color: 'sky',
+      },
+    ],
   },
   {
-    id: 'eng-python-ai',
-    code: 'Python & AI',
-    name: 'Python and AI for Engineers',
-    grades: 'Any year',
-    blurb: 'Programming taught through engineering problems: arrays and plotting, numerical methods, working with data, and a first, honest introduction to machine learning.',
-    meta: [['Starts from', 'No coding needed'], ['Style', 'Build as you learn']],
-    topics: ['Python', 'NumPy & Plotting', 'Numerical Methods', 'Machine Learning Basics'],
-    outcome: 'A small portfolio of working projects',
-    color: 'sky',
-  },
-  {
-    id: 'eng-physics',
-    code: 'Physics',
-    name: 'Engineering Physics',
-    grades: 'Year 1',
-    blurb: 'First-year physics for engineers: waves and optics, quantum basics, electromagnetism and materials, matched to the way your own course is examined.',
-    meta: [['Best taken with', 'Engineering Maths'], ['Focus', 'Concepts and numericals']],
-    topics: ['Waves & Optics', 'Quantum Basics', 'Electromagnetism', 'Materials'],
-    outcome: 'A secure first-year foundation',
-    color: 'brand',
+    id: 'mechanical-engineering',
+    label: 'Mechanical Engineering',
+    title: 'Mechanics and thermofluids.',
+    subtitle: 'The courses where many students get stuck, built up from diagrams and first principles.',
+    tracks: [
+      {
+        id: 'eng-mechanics',
+        code: 'Mechanics',
+        name: 'Mechanics and Strength of Materials',
+        grades: 'Years 1–2',
+        blurb: 'Statics, dynamics and strength of materials, starting from free-body diagrams and building up to stress, strain and beam problems.',
+        meta: [['Also called', 'Mechanics of Materials'], ['Method', 'Diagrams first']],
+        topics: ['Statics', 'Dynamics', 'Strength of Materials'],
+        outcome: 'Confidence with multi-step design problems',
+        color: 'amber',
+      },
+      {
+        id: 'eng-thermofluids',
+        code: 'Thermofluids',
+        name: 'Thermodynamics and Fluid Mechanics',
+        grades: 'Years 2–3',
+        blurb: 'Energy, entropy and cycles, then fluid statics, Bernoulli, pipe flow and the basics of heat transfer.',
+        meta: [['Also called', 'Thermofluids'], ['Method', 'First principles']],
+        topics: ['Thermodynamics', 'Fluid Mechanics', 'Heat Transfer'],
+        outcome: 'Know which equation applies and why',
+        color: 'brand',
+      },
+    ],
   },
 ];
 
@@ -59,7 +125,7 @@ export const engineeringRoadmap = [
 export const engineeringFaqs = [
   {
     q: 'Which engineering subjects do you coach?',
-    a: 'Engineering mathematics, core mechanical subjects (statics, dynamics, strength of materials, thermodynamics and fluid mechanics), Python and AI for engineers, and engineering physics. Engineering chemistry is available on request, so tell us your syllabus.',
+    a: 'Three groups. Core subjects: engineering mathematics, physics and chemistry. Computer science: Python programming, and AI and machine learning. Mechanical engineering: statics, dynamics, strength of materials, thermodynamics, fluid mechanics and heat transfer.',
   },
   {
     q: 'Will you follow my university’s syllabus?',
