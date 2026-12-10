@@ -8,17 +8,17 @@ export const metadata: Metadata = {
     'ICSE (Grade 10) & ISC (Grade 12) Test Series — full-length papers set to the exact CISCE blueprint, including separate Physics, Chemistry & Biology papers, marked within 72 hours.',
   keywords:
     'ICSE test series, ISC test series, ICSE board exam mock papers, ICSE Class 10 test series Pune, ISC Class 12 test series Pune, CISCE specimen papers, ICSE Physics Chemistry Biology test series',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/icse-board-test-series' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/icse-board-test-series' },
   openGraph: {
     title: 'ICSE & ISC Board Test Series 2027 | Grade 10 & 12 Mock Papers',
     description:
       'IITian Mentorship. Full-length ICSE/ISC (CISCE) board-pattern papers, examiner-style evaluation and a marked scorecard within 72 hours. By BuzzyBrains Academy, Pune.',
-    url: 'https://buzzybrainsacademy.com/icse-board-test-series',
+    url: 'https://www.buzzybrainsacademy.com/icse-board-test-series',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'ICSE & ISC Board Test Series - BuzzyBrains Academy',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'ICSE & ISC Board Test Series 2027 | Grade 10 & 12 Mock Papers',
     description: 'IITian Mentorship. Full-length ICSE/ISC (CISCE) board-pattern papers, examiner-style evaluation and a marked scorecard within 72 hours. By BuzzyBrains Academy, Pune.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

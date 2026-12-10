@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'Commerce coaching in Pune for Class 11-12 — CBSE, ICSE, State Board, IGCSE and IB — plus CUET, CA Foundation and IPMAT prep support. Small batches, max 10.',
   keywords:
     'Commerce coaching Pune, Commerce classes Pune, Class 11 Commerce coaching, Class 12 Commerce coaching, Accountancy classes Pune, Economics tuition Pune, Business Studies tuition Pune, Applied Maths coaching Pune, CUET commerce coaching, CA Foundation coaching Pune, IPMAT preparation Pune, IGCSE Business Studies tuition Pune, IGCSE Economics coaching Pune, IB Business Management tuition Pune, IB Economics coaching Pune, IB Diploma Commerce coaching Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/commerce-tuitions' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/commerce-tuitions' },
   openGraph: {
     title: 'BuzzyBrains Commerce Tuitions | BuzzyBrains Academy',
     description: 'IITian Mentorship. Class 11-12 Commerce coaching in Pune — CBSE, ICSE, State Board, IGCSE and IB Diploma — Accountancy, Economics, Business Studies, Applied Maths, plus CUET, CA Foundation, IPMAT, NPAT and SET prep support.',
-    url: 'https://buzzybrainsacademy.com/commerce-tuitions',
+    url: 'https://www.buzzybrainsacademy.com/commerce-tuitions',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'BuzzyBrains Commerce Tuitions',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BuzzyBrains Commerce Tuitions | BuzzyBrains Academy',
     description: 'IITian Mentorship. Class 11-12 Commerce coaching in Pune — CBSE, ICSE, State Board, IGCSE and IB Diploma — Accountancy, Economics, Business Studies, Applied Maths, plus CUET, CA Foundation, IPMAT, NPAT and SET prep support.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

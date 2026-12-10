@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   description:
     'Dedicated NMTC coaching in Pune across all five AMTI levels — Primary, Sub-Junior, Junior, Inter and Senior. IIT-alumni mentors, batches capped at 12.',
   keywords: 'NMTC coaching Pune, NMTC classes, AMTI NMTC, National Mathematics Talent Contest, NMTC Part B, NMTC preparation',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/nmtc-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/nmtc-coaching-pune' },
   openGraph: {
     title: 'NMTC Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated NMTC coaching across all five AMTI levels — IIT-alumni mentors, batches capped at 12, individual Part B review.',
-    url: 'https://buzzybrainsacademy.com/nmtc-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/nmtc-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'NMTC Coaching in Pune - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'NMTC Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated NMTC coaching across all five AMTI levels — IIT-alumni mentors, batches capped at 12, individual Part B review.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

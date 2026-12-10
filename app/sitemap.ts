@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { BLOG_POSTS } from './(site)/blog/_data/posts';
 
-const SITE_URL = 'https://buzzybrainsacademy.com';
+const SITE_URL = 'https://www.buzzybrainsacademy.com';
 
 type ChangeFreq = MetadataRoute.Sitemap[number]['changeFrequency'];
 

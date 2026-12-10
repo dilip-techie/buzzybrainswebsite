@@ -4,15 +4,15 @@ import { ProgramJsonLd } from "../../components/JsonLd";
 export const metadata: Metadata = {
   title: "Grade 10 Board Coaching for 90%+ Scores | BuzzyBrains Academy",
   description: "Achieve 90%+ in Grade 10 board exams with expert coaching from an IITian mentor. Comprehensive Maths & Science curriculum, proven success strategies.",
-  alternates: { canonical: "https://buzzybrainsacademy.com/10th-board" },
+  alternates: { canonical: "https://www.buzzybrainsacademy.com/10th-board" },
   openGraph: {
     title: "Grade 10 Board Exam Coaching | Score 90%+",
     description: "IITian Mentorship. Achieve 90%+ in Grade 10 board exams with expert coaching from an IITian mentor (IIT Kanpur).",
-    url: "https://buzzybrainsacademy.com/10th-board",
+    url: "https://www.buzzybrainsacademy.com/10th-board",
     siteName: "BuzzyBrains Academy",
     images: [
       {
-        url: "https://buzzybrainsacademy.com/images/buzzybrains_social.jpg",
+        url: "https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg",
         width: 1200,
         height: 630,
         alt: "Grade 10 Board Exam Coaching - BuzzyBrains Academy",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Grade 10 Board Exam Coaching | Score 90%+",
     description: "IITian Mentorship. Achieve 90%+ in Grade 10 board exams with expert coaching from an IITian mentor (IIT Kanpur).",
-    images: ["https://buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
+    images: ["https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
   },
 };
 

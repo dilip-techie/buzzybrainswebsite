@@ -9,18 +9,18 @@ export const metadata: Metadata = {
   keywords:
     'ICSE class 10 crash course Pune, 10th ICSE physics chemistry biology maths crash course, ICSE board exam 2027 preparation, ICSE class 10 tuition Pune, 10th ICSE science tutor Pune, ICSE class 10 last minute revision, ICSE board exam Feb March 2027',
   alternates: {
-    canonical: 'https://buzzybrainsacademy.com/10th-icse-crash-course-pune',
-    languages: buildLanguageAlternates('https://buzzybrainsacademy.com/10th-icse-crash-course-pune'),
+    canonical: 'https://www.buzzybrainsacademy.com/10th-icse-crash-course-pune',
+    languages: buildLanguageAlternates('https://www.buzzybrainsacademy.com/10th-icse-crash-course-pune'),
   },
   openGraph: {
     title: '10th ICSE Crash Course — Maths, Physics, Chemistry & Biology',
     description:
       'A focused pre-board sprint across all four ICSE Class 10 papers: high-weightage chapter triage, board-pattern mocks, led by Dilip Sir (IIT Kanpur) with Biology by Dr. Todkar.',
-    url: 'https://buzzybrainsacademy.com/10th-icse-crash-course-pune',
+    url: 'https://www.buzzybrainsacademy.com/10th-icse-crash-course-pune',
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: '10th ICSE Crash Course - BuzzyBrains Academy',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '10th ICSE Crash Course — Maths, Physics, Chemistry & Biology',
     description: 'A focused pre-board sprint across all four ICSE Class 10 papers, led by Dilip Sir (IIT Kanpur) with Biology by Dr. Todkar. 12 students per batch.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

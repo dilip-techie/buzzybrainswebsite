@@ -7,17 +7,17 @@ export const metadata: Metadata = {
     'AP Calculus, Physics, Chemistry, Statistics and Computer Science A — small batches, FRQ-first training and full mocks. Online and at our Pune centre.',
   keywords:
     'AP exam coaching, AP Calculus AB BC, AP Physics 1, AP Physics C, AP Chemistry, AP Statistics, AP Computer Science A, AP score 5, College Board exam prep, AP exam coaching Pune, AP tutoring online',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ap-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ap-exam' },
   openGraph: {
     title: 'AP Exam Coaching — Aim for the 5',
     description:
       'IITian Mentorship. Advanced Placement coaching by an IIT Kanpur graduate. AP Calculus, Physics, Chemistry, Statistics & Computer Science A. Small batches, FRQ-first practice, full-length mocks.',
-    url: 'https://buzzybrainsacademy.com/ap-exam',
+    url: 'https://www.buzzybrainsacademy.com/ap-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'AP Exam Coaching - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AP Exam Coaching — Aim for the 5',
     description: 'IITian Mentorship. Advanced Placement coaching by an IIT Kanpur graduate. AP Calculus, Physics, Chemistry, Statistics & Computer Science A. Small batches, FRQ-first practice, full-length mocks.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

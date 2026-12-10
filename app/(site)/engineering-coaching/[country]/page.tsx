@@ -26,8 +26,8 @@ function findCountry(slug: string) {
 export async function generateMetadata({ params }: { params: Promise<{ country: string }> }): Promise<Metadata> {
   const c = findCountry((await params).country);
   if (!c) return {};
-  const url = `https://buzzybrainsacademy.com${countryPath(c.slug)}`;
-  const image = 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg';
+  const url = `https://www.buzzybrainsacademy.com${countryPath(c.slug)}`;
+  const image = 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg';
   // No brand suffix: these titles are already close to the length search results show.
   const title = c.metaTitle;
   return {

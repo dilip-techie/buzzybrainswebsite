@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   description:
     'Dedicated Math Kangaroo coaching in Pune across all six levels — Pre-Ecolier to Student. IIT-alumni mentors, batches capped at 12.',
   keywords: 'Math Kangaroo coaching Pune, Math Kangaroo classes, Math Kangaroo levels, Math Kangaroo preparation India',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/maths-kangaroo-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/maths-kangaroo-coaching-pune' },
   openGraph: {
     title: 'Math Kangaroo Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated Math Kangaroo coaching across all six levels — Pre-Ecolier to Student. IIT-alumni mentors, batches capped at 12.',
-    url: 'https://buzzybrainsacademy.com/maths-kangaroo-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/maths-kangaroo-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Math Kangaroo Coaching in Pune - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Math Kangaroo Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated Math Kangaroo coaching across all six levels — Pre-Ecolier to Student. IIT-alumni mentors, batches capped at 12.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

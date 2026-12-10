@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd, FaqJsonLd, WebApplicationJsonLd } from '../../compone
 const TITLE = 'Free Study Timetable Generator for JEE & NEET | Mentored by IITian | BuzzyBrains Academy';
 const DESCRIPTION =
   'Mark your coaching and heavy school days, get a realistic weekly JEE/NEET study timetable built around subject rotation, a weekly mock day and real rest — mentored by IITian faculty, no signup required.';
-const URL = 'https://buzzybrainsacademy.com/study-timetable-generator';
+const URL = 'https://www.buzzybrainsacademy.com/study-timetable-generator';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Free Study Timetable Generator - BuzzyBrains Academy',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: TITLE,
     description: `IITian Mentorship. ${DESCRIPTION}`,
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

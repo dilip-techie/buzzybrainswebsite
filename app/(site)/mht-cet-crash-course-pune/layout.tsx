@@ -9,18 +9,18 @@ export const metadata: Metadata = {
   keywords:
     'MHT CET crash course Pune, MHT CET 2027 preparation, MHT CET Session 1 Session 2 batch, MHT CET December session coaching, MHT CET last minute preparation Pune, MHT CET PCM PCB crash course, MHT CET best of two attempts, MHT CET coaching near Amanora Pune',
   alternates: {
-    canonical: 'https://buzzybrainsacademy.com/mht-cet-crash-course-pune',
-    languages: buildLanguageAlternates('https://buzzybrainsacademy.com/mht-cet-crash-course-pune'),
+    canonical: 'https://www.buzzybrainsacademy.com/mht-cet-crash-course-pune',
+    languages: buildLanguageAlternates('https://www.buzzybrainsacademy.com/mht-cet-crash-course-pune'),
   },
   openGraph: {
     title: 'MHT CET Crash Course — Both Attempts, Till May',
     description:
       'An 8-week sprint into MHT CET 2027 Session 1, carried through the April Session 2 attempt and results in May: high-weightage chapter triage, timed CET-pattern mocks and attempt strategy, mentored by IIT alumni faculty.',
-    url: 'https://buzzybrainsacademy.com/mht-cet-crash-course-pune',
+    url: 'https://www.buzzybrainsacademy.com/mht-cet-crash-course-pune',
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'MHT CET Crash Course - BuzzyBrains Academy',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'MHT CET Crash Course — Both Attempts, Till May',
     description: 'An 8-week sprint into MHT CET 2027 Session 1, carried through Session 2 and results in May, mentored by IIT alumni faculty. 12 students per batch.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

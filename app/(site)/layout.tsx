@@ -35,8 +35,8 @@ export default function SiteLayout({
           name: 'BuzzyBrains Academy',
           description:
             'Premium coaching institute in Pune for IIT-JEE, NEET, Olympiads, NTSE and Foundation courses (Grades 6–10) with IITian faculty and AI-powered learning.',
-          url: 'https://buzzybrainsacademy.com',
-          logo: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+          url: 'https://www.buzzybrainsacademy.com',
+          logo: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
           telephone: '+91-98505-70525',
           email: 'hello@buzzybrainsacademy.com',
           address: {

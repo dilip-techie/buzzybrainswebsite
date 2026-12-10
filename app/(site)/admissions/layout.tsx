@@ -4,15 +4,15 @@ import { BreadcrumbJsonLd } from "../../components/JsonLd";
 export const metadata: Metadata = {
   title: "Admissions & Merit Scholarships (Up to 90%) | BuzzyBrains Academy",
   description: "Apply for premium coaching programs with scholarships of up to 90% for JEE, NEET and all group batches and a transparent admission process.",
-  alternates: { canonical: "https://buzzybrainsacademy.com/admissions" },
+  alternates: { canonical: "https://www.buzzybrainsacademy.com/admissions" },
   openGraph: {
     title: "Admission Enquiry & Merit Scholarships (Up to 90%)",
     description: "IITian Mentorship. Apply for premium coaching programs with scholarships of up to 90% for JEE, NEET and all group batches and a transparent admission process.",
-    url: "https://buzzybrainsacademy.com/admissions",
+    url: "https://www.buzzybrainsacademy.com/admissions",
     siteName: "BuzzyBrains Academy",
     images: [
       {
-        url: "https://buzzybrainsacademy.com/images/buzzybrains_social.jpg",
+        url: "https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg",
         width: 1200,
         height: 630,
         alt: "Admissions - BuzzyBrains Academy",
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Admission Enquiry & Merit Scholarships (Up to 90%)",
     description: "IITian Mentorship. Apply for premium coaching programs with scholarships of up to 90% for JEE, NEET and all group batches and a transparent admission process.",
-    images: ["https://buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
+    images: ["https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
   },
 };
 

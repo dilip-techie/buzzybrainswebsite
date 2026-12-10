@@ -4,7 +4,7 @@ seo_title: "Olympiad Maths vs School Maths: Key Differences Explained | BuzzyBra
 meta_title: "Olympiad vs School Mathematics: The Real Differences (2026)"
 meta_description: "How Olympiad mathematics genuinely differs from school maths — in skill, format, and mindset — and why success in one doesn't automatically transfer to the other, from BuzzyBrains Academy, Pune."
 slug: "olympiad-vs-school-mathematics-key-differences"
-canonical_url: "https://buzzybrainsacademy.com/blog/olympiad-vs-school-mathematics-key-differences"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/olympiad-vs-school-mathematics-key-differences"
 og_title: "Olympiad vs School Mathematics: Key Differences"
 og_description: "Why Olympiad maths and school maths test genuinely different skills — and what that means for how you should prepare for each."
 twitter_description: "Olympiad maths isn't just 'harder school maths.' Here's what actually differs, and why it matters."
@@ -145,7 +145,7 @@ Olympiad mathematics and school mathematics are not two difficulty levels of the
 
 ## CTA
 
-Want to understand where your child's Olympiad reasoning skills currently stand? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
+Want to understand where your child's Olympiad reasoning skills currently stand? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -158,9 +158,9 @@ Want to understand where your child's Olympiad reasoning skills currently stand?
   "headline": "Olympiad vs School Mathematics: Key Differences",
   "description": "How Olympiad mathematics genuinely differs from school maths in skill, format and mindset.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/olympiad-vs-school-mathematics-key-differences" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/olympiad-vs-school-mathematics-key-differences" }
 }
 ```
 
@@ -180,9 +180,9 @@ Want to understand where your child's Olympiad reasoning skills currently stand?
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Olympiad vs School Mathematics: Key Differences", "item": "https://buzzybrainsacademy.com/blog/olympiad-vs-school-mathematics-key-differences" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Olympiad vs School Mathematics: Key Differences", "item": "https://www.buzzybrainsacademy.com/blog/olympiad-vs-school-mathematics-key-differences" }
   ]
 }
 ```

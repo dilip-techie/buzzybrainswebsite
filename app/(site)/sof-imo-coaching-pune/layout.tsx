@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   description:
     'Dedicated coaching for all six SOF (Science Olympiad Foundation) exams — IMO, NSO, IEO, NCO, IGKO and ISSO — for Grades 1-12 in Pune. Batches capped at 12.',
   keywords: 'SOF olympiad coaching Pune, SOF IMO coaching, NSO coaching Pune, IEO coaching, NCO cyber olympiad coaching, IGKO coaching, ISSO social studies olympiad, Science Olympiad Foundation classes Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/sof-imo-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/sof-imo-coaching-pune' },
   openGraph: {
     title: 'SOF Exam Coaching Pune | IMO, NSO, IEO, NCO, IGKO & ISSO',
     description: 'IITian Mentorship. Dedicated coaching for all six SOF exams — IMO, NSO, IEO, NCO, IGKO and ISSO — for Grades 1-12. Batches capped at 12.',
-    url: 'https://buzzybrainsacademy.com/sof-imo-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/sof-imo-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'SOF Olympiad Coaching Pune - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'SOF Exam Coaching Pune | IMO, NSO, IEO, NCO, IGKO & ISSO',
     description: 'IITian Mentorship. Dedicated coaching for all six SOF exams — IMO, NSO, IEO, NCO, IGKO and ISSO — for Grades 1-12. Batches capped at 12.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'Structured CAT preparation — VARC, DILR and Quantitative Ability — with sectional-time-native mocks and small batches capped at 12.',
   keywords:
     'CAT coaching, CAT exam prep, Common Admission Test, CAT VARC DILR QA, CAT DILR strategy, CAT quantitative ability, MBA entrance coaching, CAT coaching Pune, IIM entrance exam',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/cat-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/cat-exam' },
   openGraph: {
     title: 'CAT Coaching — India\'s Top MBA Entrance Exam',
     description: 'IITian Mentorship. Structured, sectional-time-native CAT preparation with section-wise mastery and full-length mocks, mentored in small batches.',
-    url: 'https://buzzybrainsacademy.com/cat-exam',
+    url: 'https://www.buzzybrainsacademy.com/cat-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'CAT Coaching - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CAT Coaching — India\'s Top MBA Entrance Exam',
     description: 'IITian Mentorship. Structured, sectional-time-native CAT preparation with section-wise mastery and full-length mocks, mentored in small batches.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

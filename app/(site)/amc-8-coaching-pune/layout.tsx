@@ -9,16 +9,16 @@ export const metadata: Metadata = {
     'AMC 8 coaching for Grades 5-8 in Pune and online: IIT-alumni mentors, batches capped at 12, timed AMC-style papers and Honor Roll results from students in India, Singapore, the UK, the USA and Dubai.',
   keywords:
     'AMC 8 coaching, AMC 8 coaching Pune, AMC 8 online coaching, AMC 8 preparation, AMC 8 Honor Roll, AMC 8 classes India, AMC 8 Singapore, AMC 8 UK, AMC 8 USA, AMC 8 Australia',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/amc-8-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/amc-8-coaching-pune' },
   openGraph: {
     title: 'AMC 8 Coaching — BuzzyBrains Academy',
     description: 'AMC 8 coaching with IIT-alumni mentors, small batches and Honor Roll results across five countries.',
-    url: 'https://buzzybrainsacademy.com/amc-8-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/amc-8-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'AMC 8 Coaching - BuzzyBrains Academy',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AMC 8 Coaching — BuzzyBrains Academy',
     description: 'AMC 8 coaching with IIT-alumni mentors, in batches of up to 12.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

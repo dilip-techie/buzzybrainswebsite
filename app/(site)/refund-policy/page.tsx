@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Refund Policy | BuzzyBrains Academy',
   description: "BuzzyBrains Academy's refund and cancellation policy for program fees.",
-  alternates: { canonical: 'https://buzzybrainsacademy.com/refund-policy' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/refund-policy' },
   robots: { index: true, follow: true },
 };
 

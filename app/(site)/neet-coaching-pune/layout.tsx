@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'How to evaluate NEET coaching in Pune, why NCERT depth matters, and how BuzzyBrains Academy structures NEET prep for Grades 11-12 and droppers.',
   keywords: 'NEET coaching Pune, NEET coaching institute Pune, best NEET coaching Pune, NEET Biology coaching',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/neet-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/neet-coaching-pune' },
   openGraph: {
     title: 'NEET Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. A complete guide to choosing NEET coaching in Pune, and how BuzzyBrains Academy structures its NEET program.',
-    url: 'https://buzzybrainsacademy.com/neet-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/neet-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'NEET Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. A complete guide to choosing NEET coaching in Pune, and how BuzzyBrains Academy structures its NEET program.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

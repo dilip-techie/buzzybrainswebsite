@@ -4,7 +4,7 @@ seo_title: "IB Mathematics AA vs AI: Which Should You Choose? | BuzzyBrains Acad
 meta_title: "IB Mathematics AA vs AI: Complete Comparison (2026)"
 meta_description: "A clear, honest comparison of IB Mathematics Analysis & Approaches (AA) and Applications & Interpretation (AI) — content, difficulty, and how to choose the right one, from BuzzyBrains Academy, Pune."
 slug: "ib-mathematics-aa-vs-ai-which-should-you-choose"
-canonical_url: "https://buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose"
 og_title: "IB Mathematics AA vs AI: Which Should You Choose?"
 og_description: "A clear comparison of IB Maths AA and AI, and a practical framework for choosing the right one for your goals."
 twitter_description: "IB Maths AA or AI? Here's a clear, honest comparison to help you choose."
@@ -141,7 +141,7 @@ Choosing between IB Mathematics AA and AI is not about which is "easier" — it'
 
 ## CTA
 
-Trying to decide between IB Maths AA and AI? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune, for personalized guidance based on your goals.
+Trying to decide between IB Maths AA and AI? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune, for personalized guidance based on your goals.
 
 ---
 
@@ -154,9 +154,9 @@ Trying to decide between IB Maths AA and AI? [Book a free demo class](https://bu
   "headline": "IB Mathematics AA vs AI: Which Should You Choose?",
   "description": "A clear, honest comparison of IB Mathematics AA and AI to help students choose the right course.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose" }
 }
 ```
 
@@ -176,9 +176,9 @@ Trying to decide between IB Maths AA and AI? [Book a free demo class](https://bu
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "IB Mathematics AA vs AI: Which Should You Choose?", "item": "https://buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "IB Mathematics AA vs AI: Which Should You Choose?", "item": "https://www.buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose" }
   ]
 }
 ```

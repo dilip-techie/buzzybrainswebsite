@@ -4,7 +4,7 @@ seo_title: "Complete Guide to Cambridge IGCSE Mathematics 0580 | BuzzyBrains Aca
 meta_title: "Cambridge IGCSE Mathematics 0580: Complete Guide (2026)"
 meta_description: "A complete guide to Cambridge IGCSE Mathematics (0580) — syllabus, Core vs Extended tiers, grading, and how to prepare, from BuzzyBrains Academy's Cambridge-experienced faculty in Pune."
 slug: "complete-guide-cambridge-igcse-mathematics-0580"
-canonical_url: "https://buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580"
 og_title: "Complete Guide to Cambridge IGCSE Mathematics (0580)"
 og_description: "Everything students and parents need to know about Cambridge IGCSE Mathematics 0580 — syllabus, tiers, grading, and preparation strategy."
 twitter_description: "A complete guide to Cambridge IGCSE Maths (0580) — syllabus, Core vs Extended, and how to prepare well."
@@ -151,7 +151,7 @@ Cambridge IGCSE Mathematics (0580) rewards genuine content mastery combined with
 
 ## CTA
 
-Considering Core or Extended tier, or want expert guidance on Cambridge IGCSE Maths preparation? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
+Considering Core or Extended tier, or want expert guidance on Cambridge IGCSE Maths preparation? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -164,9 +164,9 @@ Considering Core or Extended tier, or want expert guidance on Cambridge IGCSE Ma
   "headline": "Complete Guide to Cambridge IGCSE Mathematics (0580)",
   "description": "A complete guide to Cambridge IGCSE Mathematics 0580 — syllabus, tiers, grading, and preparation strategy.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580" }
 }
 ```
 
@@ -186,9 +186,9 @@ Considering Core or Extended tier, or want expert guidance on Cambridge IGCSE Ma
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Complete Guide to Cambridge IGCSE Mathematics (0580)", "item": "https://buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Complete Guide to Cambridge IGCSE Mathematics (0580)", "item": "https://www.buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580" }
   ]
 }
 ```

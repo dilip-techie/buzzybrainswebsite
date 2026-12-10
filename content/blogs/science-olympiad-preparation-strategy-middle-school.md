@@ -4,7 +4,7 @@ seo_title: "Science Olympiad Preparation Strategy for Middle School Students | B
 meta_title: "Science Olympiad Preparation for Middle School: Complete Strategy (2026)"
 meta_description: "A complete Science Olympiad preparation strategy for middle school students — NSO, IJSO and subject-wise Olympiads explained, with a realistic study plan from BuzzyBrains Academy, Pune."
 slug: "science-olympiad-preparation-strategy-middle-school"
-canonical_url: "https://buzzybrainsacademy.com/blog/science-olympiad-preparation-strategy-middle-school"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/science-olympiad-preparation-strategy-middle-school"
 og_title: "Science Olympiad Preparation Strategy for Middle School"
 og_description: "How middle school students should structure Science Olympiad preparation — from NSO to IJSO — and what actually separates strong performers."
 twitter_description: "A complete Science Olympiad prep strategy for middle schoolers — NSO, IJSO, and how to actually prepare well."
@@ -145,7 +145,7 @@ Science Olympiad success in middle school comes down to one core shift: moving f
 
 ## CTA
 
-Want a personalized Science Olympiad readiness assessment for your child? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
+Want a personalized Science Olympiad readiness assessment for your child? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -158,9 +158,9 @@ Want a personalized Science Olympiad readiness assessment for your child? [Book 
   "headline": "Science Olympiad Preparation Strategy for Middle School",
   "description": "A complete Science Olympiad preparation strategy for middle school students.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/science-olympiad-preparation-strategy-middle-school" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/science-olympiad-preparation-strategy-middle-school" }
 }
 ```
 
@@ -180,9 +180,9 @@ Want a personalized Science Olympiad readiness assessment for your child? [Book 
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Science Olympiad Preparation Strategy for Middle School", "item": "https://buzzybrainsacademy.com/blog/science-olympiad-preparation-strategy-middle-school" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Science Olympiad Preparation Strategy for Middle School", "item": "https://www.buzzybrainsacademy.com/blog/science-olympiad-preparation-strategy-middle-school" }
   ]
 }
 ```

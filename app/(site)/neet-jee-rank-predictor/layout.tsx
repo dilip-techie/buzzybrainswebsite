@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd, FaqJsonLd, WebApplicationJsonLd } from '../../compone
 const TITLE = 'Free NEET & JEE Main Rank + College Predictor | Mentored by IITian | BuzzyBrains Academy';
 const DESCRIPTION =
   'Enter your expected NEET score or JEE Main percentile and get an honest, banded read on what it typically converts to — no fake precise cutoffs, just the real pattern from recent years, mentored by IITian faculty.';
-const URL = 'https://buzzybrainsacademy.com/neet-jee-rank-predictor';
+const URL = 'https://www.buzzybrainsacademy.com/neet-jee-rank-predictor';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Free NEET & JEE Main Rank + College Predictor - BuzzyBrains Academy',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: TITLE,
     description: `IITian Mentorship. ${DESCRIPTION}`,
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

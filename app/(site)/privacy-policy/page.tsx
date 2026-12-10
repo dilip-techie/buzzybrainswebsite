@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Privacy Policy | BuzzyBrains Academy',
   description: 'How BuzzyBrains Academy collects, uses and protects your personal information.',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/privacy-policy' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/privacy-policy' },
   robots: { index: true, follow: true },
 };
 

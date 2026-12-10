@@ -387,8 +387,8 @@ export const NSE_EXAMS: Record<NseSlug, NseExam> = {
 };
 
 export function buildNseMetadata(exam: NseExam): Metadata {
-  const url = `https://buzzybrainsacademy.com${exam.path}`;
-  const image = 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg';
+  const url = `https://www.buzzybrainsacademy.com${exam.path}`;
+  const image = 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg';
   return {
     title: exam.metaTitle,
     description: exam.metaDescription,

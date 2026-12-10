@@ -7,17 +7,17 @@ export const metadata: Metadata = {
     'From Math to Coding — structured olympiad training for IMO, AMC, IOQM, NSEP, NSEC, NSEB, NSO, IOI and more, led by IIT/IIM alumni.',
   keywords:
     'olympiad coaching, IMO, AMC 8 10 12, IOQM, RMO, INMO, NSEP, IPhO, NSEC, IChO, NSEB, IBO, NSO, IJSO, IOI, ZIO, INOI, Kangaroo Math, SOF, science olympiad, coding olympiad',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/olympiads' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/olympiads' },
   openGraph: {
     title: 'Elite Olympiad Program — Every Subject, Every Prominent Competition',
     description:
       'IITian Mentorship. Elite, merit-based: minimum 80% marks to apply. From Math to Coding — structured olympiad training for IMO, AMC, IOQM, NSEP, NSEC, NSEB, NSO, IOI and more, led by IIT/IIM alumni.',
-    url: 'https://buzzybrainsacademy.com/olympiads',
+    url: 'https://www.buzzybrainsacademy.com/olympiads',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Olympiad Program - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Elite Olympiad Program — Every Subject, Every Prominent Competition',
     description: 'IITian Mentorship. Elite, merit-based: minimum 80% marks to apply. From Math to Coding — structured olympiad training for IMO, AMC, IOQM, NSEP, NSEC, NSEB, NSO, IOI and more, led by IIT/IIM alumni.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

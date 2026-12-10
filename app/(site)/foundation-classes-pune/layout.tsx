@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'Why starting foundation-level coaching early matters, and how BuzzyBrains Academy structures its Foundation program.',
   keywords: 'foundation classes Pune, foundation coaching Pune, grade 6 7 8 9 10 coaching Pune, NTSE coaching Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/foundation-classes-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/foundation-classes-pune' },
   openGraph: {
     title: 'Foundation Classes Pune (Grades 6-10) | BuzzyBrains Academy',
     description: 'IITian Mentorship. Why starting foundation-level coaching early matters, and how BuzzyBrains Academy structures its Foundation program.',
-    url: 'https://buzzybrainsacademy.com/foundation-classes-pune',
+    url: 'https://www.buzzybrainsacademy.com/foundation-classes-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Foundation Classes Pune (Grades 6-10) | BuzzyBrains Academy',
     description: 'IITian Mentorship. Why starting foundation-level coaching early matters, and how BuzzyBrains Academy structures its Foundation program.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

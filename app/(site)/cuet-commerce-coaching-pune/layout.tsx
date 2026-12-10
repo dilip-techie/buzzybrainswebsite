@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'How to prepare for the CUET Commerce domain papers alongside Class 12 boards, and how BuzzyBrains Academy structures CUET Commerce coaching in Pune.',
   keywords: 'CUET Commerce coaching Pune, CUET Commerce classes Pune, CUET Accountancy coaching, CUET Economics coaching Pune, CUET Business Studies coaching',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/cuet-commerce-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/cuet-commerce-coaching-pune' },
   openGraph: {
     title: 'CUET Commerce Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. How to prepare for CUET Commerce domain papers alongside board exams, and how BuzzyBrains Academy structures CUET Commerce coaching.',
-    url: 'https://buzzybrainsacademy.com/cuet-commerce-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/cuet-commerce-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CUET Commerce Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. How to prepare for CUET Commerce domain papers alongside board exams, and how BuzzyBrains Academy structures CUET Commerce coaching.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

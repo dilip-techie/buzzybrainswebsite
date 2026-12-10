@@ -4,7 +4,7 @@ seo_title: "How Personalized Tutoring Improves IGCSE and IB Results | BuzzyBrain
 meta_title: "How Personalized Tutoring Improves IGCSE and IB Results (2026)"
 meta_description: "Why personalized, small-batch tutoring genuinely improves IGCSE and IB results — beyond generic claims, with specific mechanisms and honest limits, from BuzzyBrains Academy, Pune."
 slug: "how-personalized-tutoring-improves-igcse-ib-results"
-canonical_url: "https://buzzybrainsacademy.com/blog/how-personalized-tutoring-improves-igcse-ib-results"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/how-personalized-tutoring-improves-igcse-ib-results"
 og_title: "How Personalized Tutoring Improves IGCSE and IB Results"
 og_description: "The specific, honest mechanisms by which personalized tutoring improves IGCSE and IB outcomes — not just a generic claim."
 twitter_description: "Does personalized tutoring actually improve IGCSE and IB results? Here's the honest, specific answer."
@@ -85,8 +85,8 @@ BuzzyBrains Academy's approach to IGCSE and IB support is built directly around 
 
 ## Recommended Resources
 
-- Our guide to [choosing between IGCSE Core and Extended tiers](https://buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580), useful groundwork before evaluating tutoring needs
-- Our guide on [IB Maths AA vs AI](https://buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose), for families navigating IB subject choices alongside tutoring decisions
+- Our guide to [choosing between IGCSE Core and Extended tiers](https://www.buzzybrainsacademy.com/blog/complete-guide-cambridge-igcse-mathematics-0580), useful groundwork before evaluating tutoring needs
+- Our guide on [IB Maths AA vs AI](https://www.buzzybrainsacademy.com/blog/ib-mathematics-aa-vs-ai-which-should-you-choose), for families navigating IB subject choices alongside tutoring decisions
 
 ## Summary Table
 
@@ -136,7 +136,7 @@ Personalized tutoring's real value for IGCSE and IB students comes from specific
 
 ## CTA
 
-Curious how personalized, small-batch tutoring could help your child's IGCSE or IB results? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
+Curious how personalized, small-batch tutoring could help your child's IGCSE or IB results? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -149,9 +149,9 @@ Curious how personalized, small-batch tutoring could help your child's IGCSE or 
   "headline": "How Personalized Tutoring Improves IGCSE and IB Results",
   "description": "The specific, honest mechanisms by which personalized tutoring improves IGCSE and IB outcomes.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/how-personalized-tutoring-improves-igcse-ib-results" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/how-personalized-tutoring-improves-igcse-ib-results" }
 }
 ```
 
@@ -171,9 +171,9 @@ Curious how personalized, small-batch tutoring could help your child's IGCSE or 
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "How Personalized Tutoring Improves IGCSE and IB Results", "item": "https://buzzybrainsacademy.com/blog/how-personalized-tutoring-improves-igcse-ib-results" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "How Personalized Tutoring Improves IGCSE and IB Results", "item": "https://www.buzzybrainsacademy.com/blog/how-personalized-tutoring-improves-igcse-ib-results" }
   ]
 }
 ```

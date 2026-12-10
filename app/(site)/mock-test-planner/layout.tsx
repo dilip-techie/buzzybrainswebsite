@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd, FaqJsonLd, WebApplicationJsonLd } from '../../compone
 const TITLE = 'Free Mock Test Schedule Planner for JEE & NEET | Mentored by IITian | BuzzyBrains Academy';
 const DESCRIPTION =
   'Enter your JEE or NEET exam date and get a phased mock-test calendar — diagnostic, core, intensive, taper — instead of a vague "take lots of mocks" plan. Mentored by IITian faculty, no signup required.';
-const URL = 'https://buzzybrainsacademy.com/mock-test-planner';
+const URL = 'https://www.buzzybrainsacademy.com/mock-test-planner';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Free Mock Test Schedule Planner - BuzzyBrains Academy',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: TITLE,
     description: `IITian Mentorship. ${DESCRIPTION}`,
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

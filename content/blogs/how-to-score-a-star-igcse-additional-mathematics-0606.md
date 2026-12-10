@@ -4,7 +4,7 @@ seo_title: "How to Score A* in Cambridge IGCSE Additional Mathematics 0606 | Buz
 meta_title: "How to Score A* in IGCSE Additional Mathematics 0606 (2026)"
 meta_description: "A practical strategy for scoring A* in Cambridge IGCSE Additional Mathematics (0606) — syllabus focus areas, common pitfalls, and exam technique, from BuzzyBrains Academy, Pune."
 slug: "how-to-score-a-star-igcse-additional-mathematics-0606"
-canonical_url: "https://buzzybrainsacademy.com/blog/how-to-score-a-star-igcse-additional-mathematics-0606"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/how-to-score-a-star-igcse-additional-mathematics-0606"
 og_title: "How to Score A* in Cambridge IGCSE Additional Mathematics (0606)"
 og_description: "A practical, honest strategy for scoring A* in IGCSE Additional Mathematics — what actually matters."
 twitter_description: "Scoring A* in IGCSE Additional Maths (0606) takes more than content knowledge. Here's the full strategy."
@@ -145,7 +145,7 @@ A* in Cambridge IGCSE Additional Mathematics comes from treating it as the genui
 
 ## CTA
 
-Aiming for A* in IGCSE Additional Mathematics? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
+Aiming for A* in IGCSE Additional Mathematics? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -158,9 +158,9 @@ Aiming for A* in IGCSE Additional Mathematics? [Book a free demo class](https://
   "headline": "How to Score A* in Cambridge IGCSE Additional Mathematics (0606)",
   "description": "A practical strategy for scoring A* in Cambridge IGCSE Additional Mathematics.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/how-to-score-a-star-igcse-additional-mathematics-0606" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/how-to-score-a-star-igcse-additional-mathematics-0606" }
 }
 ```
 
@@ -180,9 +180,9 @@ Aiming for A* in IGCSE Additional Mathematics? [Book a free demo class](https://
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "How to Score A* in Cambridge IGCSE Additional Mathematics (0606)", "item": "https://buzzybrainsacademy.com/blog/how-to-score-a-star-igcse-additional-mathematics-0606" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "How to Score A* in Cambridge IGCSE Additional Mathematics (0606)", "item": "https://www.buzzybrainsacademy.com/blog/how-to-score-a-star-igcse-additional-mathematics-0606" }
   ]
 }
 ```

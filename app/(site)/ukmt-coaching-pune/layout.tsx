@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'UKMT preparation for the Junior, Intermediate and Senior Mathematical Challenges, in small batches of up to 12 students.',
   keywords:
     'UKMT coaching, UKMT coaching Pune, UK Mathematics Trust, Junior Mathematical Challenge, Intermediate Mathematical Challenge, Senior Mathematical Challenge',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ukmt-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ukmt-coaching-pune' },
   openGraph: {
     title: 'UKMT Coaching — BuzzyBrains Academy',
     description: 'UKMT Mathematical Challenge preparation in small batches.',
-    url: 'https://buzzybrainsacademy.com/ukmt-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/ukmt-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'UKMT Coaching - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'UKMT Coaching — BuzzyBrains Academy',
     description: 'UKMT preparation for the Junior, Intermediate and Senior Mathematical Challenges, in small batches of up to 12 students.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

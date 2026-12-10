@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd, FaqJsonLd, WebApplicationJsonLd } from '../../compone
 const TITLE = 'Free Class 7 Foundation Maths Quiz | Mentored by IITian | BuzzyBrains Academy';
 const DESCRIPTION =
   'A free, 10-question Class 7 Maths quiz covering simple equations, percentages, rational numbers and geometry, with instant scoring and explanations for every answer — mentored by IITian faculty, no signup required.';
-const URL = 'https://buzzybrainsacademy.com/foundation-maths-quiz-class-7';
+const URL = 'https://www.buzzybrainsacademy.com/foundation-maths-quiz-class-7';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Free Class 7 Foundation Maths Quiz - BuzzyBrains Academy',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: TITLE,
     description: `IITian Mentorship. ${DESCRIPTION}`,
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   description:
     'Dedicated IOQM coaching in Pune for Grades 8-12. IIT-alumni mentors, batches capped at 12, weekly timed mock papers, and a structured path to INMO.',
   keywords: 'IOQM coaching Pune, IOQM classes, Indian Olympiad Qualifier in Mathematics, IOQM syllabus, INMO pathway, IOQM preparation',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ioqm-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ioqm-coaching-pune' },
   openGraph: {
     title: 'IOQM Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated IOQM coaching for Grades 8-12 — IIT-alumni mentors, batches capped at 12, weekly timed mocks, and a structured path to INMO.',
-    url: 'https://buzzybrainsacademy.com/ioqm-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/ioqm-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'IOQM Coaching in Pune - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'IOQM Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated IOQM coaching for Grades 8-12 — IIT-alumni mentors, batches capped at 12, weekly timed mocks, and a structured path to INMO.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

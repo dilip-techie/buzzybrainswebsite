@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Terms and Conditions | BuzzyBrains Academy',
   description: 'Terms and conditions for enrolling in and using BuzzyBrains Academy coaching programs and website.',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/terms-and-conditions' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/terms-and-conditions' },
   robots: { index: true, follow: true },
 };
 

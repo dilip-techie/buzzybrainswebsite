@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (isBlogCategory(slug)) {
     const { CATEGORY_CONTENT } = await import('../_data/categoryContent');
     const content = CATEGORY_CONTENT[slug];
-    const url = `https://buzzybrainsacademy.com/blog/${slug}`;
-    const ogImage = `https://buzzybrainsacademy.com/images/og/category-${slug}.png`;
+    const url = `https://www.buzzybrainsacademy.com/blog/${slug}`;
+    const ogImage = `https://www.buzzybrainsacademy.com/images/og/category-${slug}.png`;
     return {
       title: `${content.metaTitle} | BuzzyBrains Academy`,
       description: content.metaDescription,
@@ -63,15 +63,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const post = getPostBySlug(slug);
   if (!post) return {};
-  const ogImage = `https://buzzybrainsacademy.com/images/og/${post.slug}.png`;
+  const ogImage = `https://www.buzzybrainsacademy.com/images/og/${post.slug}.png`;
   return {
     title: `${post.title} | BuzzyBrains Academy`,
     description: `IITian Mentorship. Gateway to Top IITs and AIIMS. ${post.description}`,
-    alternates: { canonical: `https://buzzybrainsacademy.com/blog/${post.slug}` },
+    alternates: { canonical: `https://www.buzzybrainsacademy.com/blog/${post.slug}` },
     openGraph: {
       title: post.title,
       description: `IITian Mentorship. ${post.description}`,
-      url: `https://buzzybrainsacademy.com/blog/${post.slug}`,
+      url: `https://www.buzzybrainsacademy.com/blog/${post.slug}`,
       siteName: 'BuzzyBrains Academy',
       type: 'article',
       images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],

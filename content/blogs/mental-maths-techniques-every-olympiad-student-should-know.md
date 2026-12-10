@@ -4,7 +4,7 @@ seo_title: "Mental Maths Techniques Every Olympiad Student Should Know | BuzzyBr
 meta_title: "Mental Maths Techniques for Olympiad Students (2026)"
 meta_description: "The genuinely useful mental maths techniques for Olympiad students — what actually saves time in competition exams, and where mental maths can't substitute for real problem-solving, from BuzzyBrains Academy, Pune."
 slug: "mental-maths-techniques-every-olympiad-student-should-know"
-canonical_url: "https://buzzybrainsacademy.com/blog/mental-maths-techniques-every-olympiad-student-should-know"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/mental-maths-techniques-every-olympiad-student-should-know"
 og_title: "Mental Maths Techniques Every Olympiad Student Should Know"
 og_description: "The mental maths techniques that genuinely help in Olympiad exams — and an honest look at their real limits."
 twitter_description: "Which mental maths techniques actually help in Olympiad exams? An honest breakdown."
@@ -88,7 +88,7 @@ Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring
 
 - *Vedic Mathematics* — Bharati Krishna Tirthaji (for a broader, optional reference — used selectively, not comprehensively)
 - *Secrets of Mental Math* — Arthur Benjamin and Michael Shermer, for a well-organized, practical selection of techniques
-- Our detailed breakdown: [Vedic Maths Shortcuts That Actually Help in Exams](https://buzzybrainsacademy.com/blog/vedic-maths-shortcuts-that-help-in-exams)
+- Our detailed breakdown: [Vedic Maths Shortcuts That Actually Help in Exams](https://www.buzzybrainsacademy.com/blog/vedic-maths-shortcuts-that-help-in-exams)
 
 ## Summary Table
 
@@ -138,7 +138,7 @@ The right mental maths techniques, learned in a curated, contextual way, give Ol
 
 ## CTA
 
-Want to see how BuzzyBrains Academy integrates mental maths techniques into genuine Olympiad preparation? [Book a free demo class](https://buzzybrainsacademy.com/#contact) in Amanora, Hadapsar, Pune.
+Want to see how BuzzyBrains Academy integrates mental maths techniques into genuine Olympiad preparation? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -151,9 +151,9 @@ Want to see how BuzzyBrains Academy integrates mental maths techniques into genu
   "headline": "Mental Maths Techniques Every Olympiad Student Should Know",
   "description": "The genuinely useful mental maths techniques for Olympiad students, and where they can't substitute for real preparation.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/mental-maths-techniques-every-olympiad-student-should-know" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/mental-maths-techniques-every-olympiad-student-should-know" }
 }
 ```
 
@@ -173,9 +173,9 @@ Want to see how BuzzyBrains Academy integrates mental maths techniques into genu
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Mental Maths Techniques Every Olympiad Student Should Know", "item": "https://buzzybrainsacademy.com/blog/mental-maths-techniques-every-olympiad-student-should-know" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Mental Maths Techniques Every Olympiad Student Should Know", "item": "https://www.buzzybrainsacademy.com/blog/mental-maths-techniques-every-olympiad-student-should-know" }
   ]
 }
 ```

@@ -6,15 +6,15 @@ export const metadata: Metadata = {
   title: 'Programming Classes (Grades 6-12) | BuzzyBrains Academy',
   description: 'Master coding with an IIT Kanpur mentor. Programming classes for Grades 6-12 aligned with CBSE, ICSE, IGCSE and IB. Python, Java, Web Development.',
   keywords: 'programming classes, coding classes, Python, Java, CBSE, ICSE, IGCSE, IB, computer science coaching, grades 6-12',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/programming-classes' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/programming-classes' },
   openGraph: {
     title: 'Programming Classes | Master Coding with IIT Kanpur Expert',
     description: 'IITian Mentorship. Learn programming from an IIT Kanpur graduate. Complete curriculum for all boards, small batches, hands-on projects.',
-    url: 'https://buzzybrainsacademy.com/programming-classes',
+    url: 'https://www.buzzybrainsacademy.com/programming-classes',
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
       },
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Programming Classes | Master Coding with IIT Kanpur Expert',
     description: 'IITian Mentorship. Learn programming from an IIT Kanpur graduate. Complete curriculum for all boards, small batches, hands-on projects.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   description:
     'Dedicated AMC 8 and AMC 10 coaching in Pune for Grades 6-10. IIT-alumni mentors, batches capped at 12, real scoring strategy, and a structured path to AIME.',
   keywords: 'AMC 8 coaching Pune, AMC 10 coaching Pune, American Mathematics Competition classes, AMC preparation India, AIME coaching',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/amc-8-10-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/amc-8-10-coaching-pune' },
   openGraph: {
     title: 'AMC 8 & AMC 10 Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated AMC 8 and AMC 10 coaching for Grades 6-10 — IIT-alumni mentors, batches capped at 12, a structured path to AIME.',
-    url: 'https://buzzybrainsacademy.com/amc-8-10-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/amc-8-10-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'AMC 8 & AMC 10 Coaching in Pune - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AMC 8 & AMC 10 Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Dedicated AMC 8 and AMC 10 coaching for Grades 6-10 — IIT-alumni mentors, batches capped at 12, a structured path to AIME.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

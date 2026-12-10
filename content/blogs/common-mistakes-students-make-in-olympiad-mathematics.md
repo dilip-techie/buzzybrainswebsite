@@ -4,7 +4,7 @@ seo_title: "Common Mistakes Students Make in Olympiad Mathematics (And How to Fi
 meta_title: "Common Olympiad Mathematics Mistakes and How to Fix Them (2026)"
 meta_description: "The most common mistakes students make preparing for Maths Olympiads — from over-reliance on past papers to skipping the 'why' — and how to fix each one, from BuzzyBrains Academy, Pune."
 slug: "common-mistakes-students-make-in-olympiad-mathematics"
-canonical_url: "https://buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics"
 og_title: "Common Mistakes Students Make in Olympiad Mathematics"
 og_description: "The mistakes that quietly derail Olympiad maths preparation — and exactly how to fix each one."
 twitter_description: "Preparing for a Maths Olympiad? Avoid these common, preventable mistakes."
@@ -163,7 +163,7 @@ Most Olympiad mathematics struggles trace back to a small, identifiable set of p
 
 ## CTA
 
-Wondering which of these habits might be holding your child back? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy's IIT Kanpur-mentored faculty in Amanora, Hadapsar, Pune, for a genuine diagnostic conversation.
+Wondering which of these habits might be holding your child back? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy's IIT Kanpur-mentored faculty in Amanora, Hadapsar, Pune, for a genuine diagnostic conversation.
 
 ---
 
@@ -176,9 +176,9 @@ Wondering which of these habits might be holding your child back? [Book a free d
   "headline": "Common Mistakes Students Make in Olympiad Mathematics",
   "description": "The most common mistakes students make preparing for Maths Olympiads, and how to fix each one.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics" }
 }
 ```
 
@@ -198,9 +198,9 @@ Wondering which of these habits might be holding your child back? [Book a free d
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Common Mistakes Students Make in Olympiad Mathematics", "item": "https://buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Common Mistakes Students Make in Olympiad Mathematics", "item": "https://www.buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics" }
   ]
 }
 ```

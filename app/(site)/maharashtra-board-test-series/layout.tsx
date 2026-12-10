@@ -8,17 +8,17 @@ export const metadata: Metadata = {
     'Maharashtra State Board (SSC & HSC) Test Series — full-length papers set to the exact MSBSHSE blueprint, including split Algebra/Geometry and Science-I/Science-II papers, marked within 72 hours.',
   keywords:
     'Maharashtra board test series, SSC test series, HSC test series, MSBSHSE mock papers, SSC Algebra Geometry test series, HSC PCM PCB Commerce test series Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/maharashtra-board-test-series' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/maharashtra-board-test-series' },
   openGraph: {
     title: 'Maharashtra Board Test Series 2027 | SSC & HSC Mock Papers',
     description:
       'IITian Mentorship. Full-length Maharashtra State Board (MSBSHSE) pattern papers, examiner-style evaluation and a marked scorecard within 72 hours. By BuzzyBrains Academy, Pune.',
-    url: 'https://buzzybrainsacademy.com/maharashtra-board-test-series',
+    url: 'https://www.buzzybrainsacademy.com/maharashtra-board-test-series',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Maharashtra Board Test Series - BuzzyBrains Academy',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Maharashtra Board Test Series 2027 | SSC & HSC Mock Papers',
     description: 'IITian Mentorship. Full-length Maharashtra State Board (MSBSHSE) pattern papers, examiner-style evaluation and a marked scorecard within 72 hours. By BuzzyBrains Academy, Pune.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

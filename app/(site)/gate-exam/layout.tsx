@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'GATE preparation for M.Tech, PSU recruitment and research: engineering mathematics, general aptitude and core subject practice, in small batches of up to 12 students.',
   keywords:
     'GATE coaching, GATE coaching Pune, GATE preparation, GATE engineering mathematics, GATE aptitude, M.Tech admission, PSU recruitment',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/gate-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/gate-exam' },
   openGraph: {
     title: 'GATE Coaching — BuzzyBrains Academy',
     description: 'GATE preparation in engineering mathematics, aptitude and core subjects, in small batches.',
-    url: 'https://buzzybrainsacademy.com/gate-exam',
+    url: 'https://www.buzzybrainsacademy.com/gate-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'GATE Coaching — BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'GATE Coaching — BuzzyBrains Academy',
     description: 'GATE preparation in engineering mathematics, aptitude and core subjects, in small batches.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

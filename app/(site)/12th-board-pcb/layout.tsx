@@ -7,18 +7,18 @@ export const metadata: Metadata = {
   description:
     'Complete medical entrance preparation in Physics, Chemistry & Biology with NCERT at the core, mentored by expert faculty.',
   alternates: {
-    canonical: 'https://buzzybrainsacademy.com/12th-board-pcb',
-    languages: buildLanguageAlternates('https://buzzybrainsacademy.com/12th-board-pcb'),
+    canonical: 'https://www.buzzybrainsacademy.com/12th-board-pcb',
+    languages: buildLanguageAlternates('https://www.buzzybrainsacademy.com/12th-board-pcb'),
   },
   openGraph: {
     title: 'NEET Coaching — Grade 11-12 PCB & Droppers',
     description:
       'IITian Mentorship. Complete medical entrance preparation in Physics, Chemistry & Biology with NCERT at the core, mentored by expert faculty.',
-    url: 'https://buzzybrainsacademy.com/12th-board-pcb',
+    url: 'https://www.buzzybrainsacademy.com/12th-board-pcb',
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'NEET Coaching - BuzzyBrains Academy',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'NEET Coaching — Grade 11-12 PCB & Droppers',
     description: 'IITian Mentorship. Complete medical entrance preparation in Physics, Chemistry & Biology with NCERT at the core, mentored by expert faculty.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -6,15 +6,15 @@ export const metadata: Metadata = {
   description:
     'See BuzzyBrains Academy\'s real track record: board results, olympiad qualifiers, our growth story since 2020, and genuine reviews from parents and students in Pune.',
   keywords: 'BuzzyBrains Academy results, BuzzyBrains Academy reviews, coaching institute Pune results, JEE NEET olympiad results Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/achievements' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/achievements' },
   openGraph: {
     title: 'Our Achievements — Results & Reviews',
     description: 'IITian Mentorship. Real results, a real growth story, and genuine reviews from BuzzyBrains Academy families.',
-    url: 'https://buzzybrainsacademy.com/achievements',
+    url: 'https://www.buzzybrainsacademy.com/achievements',
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Our Achievements - BuzzyBrains Academy',
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Our Achievements — Results & Reviews',
     description: 'IITian Mentorship. Real results, a real growth story, and genuine reviews from BuzzyBrains Academy families.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'A guide to olympiad coaching in Pune — how the subjects connect, and how BuzzyBrains Academy structures olympiad prep.',
   keywords: 'olympiad coaching Pune, olympiad classes Pune, IOQM coaching Pune, science olympiad coaching Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/olympiad-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/olympiad-coaching-pune' },
   openGraph: {
     title: "Olympiad Coaching in Pune: A Parent's Guide",
     description: 'IITian Mentorship. A guide to olympiad coaching in Pune across Math, Physics, Chemistry, Biology and Coding.',
-    url: 'https://buzzybrainsacademy.com/olympiad-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/olympiad-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: "Olympiad Coaching in Pune: A Parent's Guide",
     description: 'IITian Mentorship. A guide to olympiad coaching in Pune across Math, Physics, Chemistry, Biology and Coding.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

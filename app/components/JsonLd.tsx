@@ -7,7 +7,7 @@ export default function JsonLd({ data }: { data: Record<string, unknown> }) {
   );
 }
 
-const SITE_URL = 'https://buzzybrainsacademy.com';
+const SITE_URL = 'https://www.buzzybrainsacademy.com';
 
 export function ProgramJsonLd({
   type,
@@ -352,7 +352,7 @@ export function ArticleJsonLd({
             url: SITE_URL,
             logo: {
               '@type': 'ImageObject',
-              url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+              url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
             },
           },
           mainEntityOfPage: { '@type': 'WebPage', '@id': url },

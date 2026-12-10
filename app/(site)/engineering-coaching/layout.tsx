@@ -5,8 +5,8 @@ import { engineeringHreflang } from '@/lib/engineering/countries';
 const title = 'Engineering Coaching: Maths, Mechanics, Python & AI | BuzzyBrains';
 const description =
   'Online and Pune coaching for engineering students: engineering maths, statics, thermodynamics, fluid mechanics, Python and AI. Matched to your university syllabus, with a free diagnostic.';
-const url = 'https://buzzybrainsacademy.com/engineering-coaching';
-const image = 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg';
+const url = 'https://www.buzzybrainsacademy.com/engineering-coaching';
+const image = 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg';
 
 export const metadata: Metadata = {
   title,

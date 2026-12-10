@@ -6,17 +6,17 @@ export const metadata: Metadata = {
   title: "1-on-1 Personalized Coaching | BuzzyBrains Academy",
   description: "Personalized 1-on-1 coaching with an expert IITian mentor (IIT Kanpur & IIM Ahmedabad). Custom learning plans for JEE, NEET or board exams, online or offline.",
   alternates: {
-    canonical: "https://buzzybrainsacademy.com/one-on-one",
-    languages: buildLanguageAlternates("https://buzzybrainsacademy.com/one-on-one"),
+    canonical: "https://www.buzzybrainsacademy.com/one-on-one",
+    languages: buildLanguageAlternates("https://www.buzzybrainsacademy.com/one-on-one"),
   },
   openGraph: {
     title: "1-on-1 Personalized Coaching | Expert IITian & IIM Mentor",
     description: "IITian Mentorship. Custom learning plans for IIT-JEE, NEET, Board Exams and more, with flexible online/offline 1-on-1 sessions.",
-    url: "https://buzzybrainsacademy.com/one-on-one",
+    url: "https://www.buzzybrainsacademy.com/one-on-one",
     siteName: "BuzzyBrains Academy",
     images: [
       {
-        url: "https://buzzybrainsacademy.com/images/buzzybrains_social.jpg",
+        url: "https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg",
         width: 1200,
         height: 630,
         alt: "1-on-1 Personalized Coaching - BuzzyBrains Academy",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "1-on-1 Personalized Coaching | Expert IITian & IIM Mentor",
     description: "IITian Mentorship. Custom learning plans for IIT-JEE, NEET, Board Exams and more, with flexible online/offline 1-on-1 sessions.",
-    images: ["https://buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
+    images: ["https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
   },
 };
 
