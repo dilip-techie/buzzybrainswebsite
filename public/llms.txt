@@ -36,6 +36,17 @@ BuzzyBrains Academy also teaches students in the USA, Canada, Singapore and Aust
 - [Science and computing olympiads](https://buzzybrainsacademy.com/olympiads) and [coding olympiads](https://buzzybrainsacademy.com/coding-olympiads).
 - [Online coaching for students abroad](https://buzzybrainsacademy.com/online-coaching-for-nri-students): time-zone table, how live online batches work, and a free diagnostic call.
 
+## Engineering students (university level)
+
+[Engineering Coaching](https://buzzybrainsacademy.com/engineering-coaching): engineering maths, statics, dynamics, strength of materials, thermodynamics, fluid mechanics, Python and AI for engineers, and engineering physics, matched to the student's own university syllabus. A free diagnostic comes first. BuzzyBrains Academy teaches concepts only and never completes graded work. It is not affiliated with any university.
+
+Country pages with local course names, term calendars and class times:
+- [Engineering tutoring in the UAE](https://buzzybrainsacademy.com/engineering-coaching/uae)
+- [Engineering tuition in Singapore](https://buzzybrainsacademy.com/engineering-coaching/singapore)
+- [Engineering tutoring in Australia](https://buzzybrainsacademy.com/engineering-coaching/australia)
+- [Engineering tutoring in the UK](https://buzzybrainsacademy.com/engineering-coaching/uk)
+- [Engineering tutoring in the USA](https://buzzybrainsacademy.com/engineering-coaching/usa)
+
 ## 2026-27 Crash Courses
 
 Short, weightage-first pre-exam sprint batches (8 weeks, capped at 12 students), distinct from the year-round programs above.

@@ -24,14 +24,14 @@ const SUBJECTS = ['Engineering Maths', 'Mechanical subjects', 'Python & AI for e
 
 /** Enquiry form for college students (the olympiad LeadForm only handles school grades
  * and Indian mobile numbers). Opens WhatsApp with the details filled in. */
-export default function EngineeringEnquiry() {
+export default function EngineeringEnquiry({ defaultCountry = '' }: { defaultCountry?: string } = {}) {
   const [submitted, setSubmitted] = useState(false);
   const {
     register,
     handleSubmit,
     formState: { errors, isSubmitting },
     reset,
-  } = useForm<FormValues>({ resolver: zodResolver(schema) });
+  } = useForm<FormValues>({ resolver: zodResolver(schema), defaultValues: { country: defaultCountry } });
 
   const onSubmit = (data: FormValues) => {
     const message = [
@@ -102,7 +102,7 @@ export default function EngineeringEnquiry() {
                   <input {...register('phone')} className="oly-field-input" inputMode="tel" autoComplete="tel" placeholder="+971 5x xxx xxxx" />
                 </Field>
                 <Field label="Country" error={errors.country?.message}>
-                  <select {...register('country')} className="oly-field-input" defaultValue="">
+                  <select {...register('country')} className="oly-field-input">
                     <option value="" disabled>Select country</option>
                     {COUNTRIES.map((c) => <option key={c} value={c}>{c}</option>)}
                   </select>

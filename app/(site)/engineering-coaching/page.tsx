@@ -11,6 +11,8 @@ import FAQ from '@/components/olympiad/FAQ';
 import EngineeringHeroVisual from '@/components/engineering/EngineeringHeroVisual';
 import EngineeringEnquiry from '@/components/engineering/EngineeringEnquiry';
 import { faculty } from '@/lib/olympiad/data';
+import { ProgramJsonLd, FaqJsonLd } from '../../components/JsonLd';
+import { ENGINEERING_COUNTRIES, countryPath } from '@/lib/engineering/countries';
 import { engineeringTracks, engineeringRoadmap, engineeringFaqs } from './_data';
 
 const stats: StatItem[] = [
@@ -54,6 +56,13 @@ const engineeringFaculty = faculty
 export default function EngineeringCoachingPage() {
   return (
     <main className="oly-page">
+      <ProgramJsonLd
+        type="Course"
+        name="Engineering Coaching"
+        description="Coaching in engineering maths, mechanical subjects, Python and AI, and engineering physics for university students."
+        path="/engineering-coaching"
+      />
+      <FaqJsonLd items={engineeringFaqs.map((f) => ({ question: f.q, answer: f.a }))} />
       <HeroBrand
         elite={false}
         badges={['🎁 FREE Engineering Diagnostic', '⚙️ Engineering Coaching', '📍 Pune & Online']}
@@ -135,12 +144,18 @@ export default function EngineeringCoachingPage() {
               </div>
             ))}
           </div>
-          <p className="mt-8 text-center text-[14px] text-white/60">
-            More on online coaching for{' '}
-            <Link prefetch={false} href="/online-coaching-australia" className="font-semibold text-oly-amber underline">Australia</Link>,{' '}
-            <Link prefetch={false} href="/online-coaching-singapore" className="font-semibold text-oly-amber underline">Singapore</Link> and{' '}
-            <Link prefetch={false} href="/online-coaching-usa" className="font-semibold text-oly-amber underline">the USA</Link>.
-          </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            {ENGINEERING_COUNTRIES.map((c) => (
+              <Link
+                key={c.slug}
+                prefetch={false}
+                href={countryPath(c.slug)}
+                className="rounded-full border border-white/20 px-4 py-2 text-[14px] font-bold text-white transition-colors hover:border-oly-amber hover:text-oly-amber"
+              >
+                {c.flag} Engineering tutoring {c.inName}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -185,7 +200,7 @@ export default function EngineeringCoachingPage() {
         </div>
       </section>
 
-      <FAQ faqs={engineeringFaqs} />
+      <FAQ faqs={engineeringFaqs} title="Questions students ask." />
       <EngineeringEnquiry />
 
       <section className="oly-section">

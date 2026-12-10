@@ -2,7 +2,13 @@ const FONT = 'Manrope,sans-serif';
 
 /** Hero illustration for /engineering-coaching: a live board with a loaded beam,
  * a thermodynamic cycle, a Python cell and an eigenvalue problem. */
-export default function EngineeringHeroVisual() {
+export default function EngineeringHeroVisual({
+  tag = 'Live · Engineering Class',
+  cardSub = 'Timed for your zone',
+}: {
+  tag?: string;
+  cardSub?: string;
+} = {}) {
   return (
     <div className="hero-visual-flex">
       <div
@@ -16,7 +22,7 @@ export default function EngineeringHeroVisual() {
             <i style={{ background: '#F59E0B' }} />
             <i style={{ background: '#10B981' }} />
           </div>
-          <span className="board-tag">Live · Engineering Class</span>
+          <span className="board-tag">{tag}</span>
         </div>
         <svg className="lesson" viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <defs>
@@ -109,7 +115,7 @@ export default function EngineeringHeroVisual() {
         </span>
         <div>
           <b>Live Online</b>
-          <small>Timed for your zone</small>
+          <small>{cardSub}</small>
         </div>
       </div>
     </div>

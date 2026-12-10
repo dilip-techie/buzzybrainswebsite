@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { geistMono } from '@/app/fonts';
-import { ProgramJsonLd, FaqJsonLd } from '../../components/JsonLd';
-import { engineeringFaqs } from './_data';
+import { engineeringHreflang } from '@/lib/engineering/countries';
 
 const title = 'Engineering Coaching: Maths, Mechanics, Python & AI | BuzzyBrains';
 const description =
@@ -14,7 +13,7 @@ export const metadata: Metadata = {
   description,
   keywords:
     'engineering coaching, online engineering tutor, engineering maths tuition, statics tutor, thermodynamics tutor, fluid mechanics help, mechanics of materials, python for engineers, engineering physics coaching',
-  alternates: { canonical: url },
+  alternates: { canonical: url, languages: engineeringHreflang() },
   openGraph: {
     title,
     description,
@@ -28,15 +27,6 @@ export const metadata: Metadata = {
 
 export default function EngineeringCoachingLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className={geistMono.variable}>
-      <ProgramJsonLd
-        type="Course"
-        name="Engineering Coaching (Maths, Mechanical Subjects, Python & AI, Physics)"
-        description={description}
-        path="/engineering-coaching"
-      />
-      <FaqJsonLd items={engineeringFaqs.map((f) => ({ question: f.q, answer: f.a }))} />
-      {children}
-    </div>
+    <div className={geistMono.variable}>{children}</div>
   );
 }
