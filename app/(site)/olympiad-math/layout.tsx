@@ -9,18 +9,18 @@ export const metadata: Metadata = {
   description: 'Elite mathematics training with a grade-wise roadmap from Grade 4 foundations to IOQM, RMO, INMO, AMC and IMO. Batches capped at 12.',
   keywords: 'olympiad mathematics, maths excellence program, INMO, RMO, IOQM, AMC, AIME, IMO, SOF IMO, NMTC, Math Kangaroo, advanced mathematics, problem solving',
   alternates: {
-    canonical: 'https://buzzybrainsacademy.com/olympiad-math',
-    languages: buildLanguageAlternates('https://buzzybrainsacademy.com/olympiad-math'),
+    canonical: 'https://www.buzzybrainsacademy.com/olympiad-math',
+    languages: buildLanguageAlternates('https://www.buzzybrainsacademy.com/olympiad-math'),
   },
   openGraph: {
     title: 'Build Mathematical Thinking Early - BuzzyBrains Academy Olympiad Math',
     description: 'IITian Mentorship. Advanced mathematics program with IITian mentorship focused on olympiad preparation and mathematical excellence.',
-    url: 'https://buzzybrainsacademy.com/olympiad-math',
+    url: 'https://www.buzzybrainsacademy.com/olympiad-math',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Maths Excellence Program - BuzzyBrains Academy'
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Build Mathematical Thinking Early - BuzzyBrains Academy Olympiad Math',
     description: 'IITian Mentorship. Advanced mathematics program with IITian mentorship focused on olympiad preparation and mathematical excellence.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

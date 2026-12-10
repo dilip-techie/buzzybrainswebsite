@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'A guide to IGCSE, IB, AP and Digital SAT coaching in Pune, and how BuzzyBrains Academy structures its International Boards and SAT programs.',
   keywords: 'IGCSE coaching Pune, IB coaching Pune, AP coaching Pune, SAT coaching Pune, international board tuition Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/international-boards-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/international-boards-coaching-pune' },
   openGraph: {
     title: 'International Boards & SAT Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. A guide to IGCSE, IB, AP and Digital SAT coaching in Pune.',
-    url: 'https://buzzybrainsacademy.com/international-boards-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/international-boards-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'International Boards & SAT Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. A guide to IGCSE, IB, AP and Digital SAT coaching in Pune.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

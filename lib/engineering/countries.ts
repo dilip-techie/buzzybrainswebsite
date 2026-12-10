@@ -470,7 +470,7 @@ export function countryPath(slug: EngineeringCountry['slug']) {
 
 /** hreflang map shared by the hub and every country page (they must reference each other). */
 export function engineeringHreflang() {
-  const base = 'https://buzzybrainsacademy.com';
+  const base = 'https://www.buzzybrainsacademy.com';
   return {
     'en-IN': `${base}${ENGINEERING_HUB_PATH}`,
     ...Object.fromEntries(ENGINEERING_COUNTRIES.map((c) => [c.hreflang, `${base}${countryPath(c.slug)}`])),

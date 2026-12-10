@@ -9,18 +9,18 @@ export const metadata: Metadata = {
   keywords:
     'CBSE class 10 crash course Pune, 10th CBSE maths science crash course, CBSE board exam 2027 preparation, class 10 CBSE last minute revision Pune, CBSE class 10 science tuition Pune, 10th CBSE maths tutor Pune, CBSE class 10 May improvement exam',
   alternates: {
-    canonical: 'https://buzzybrainsacademy.com/10th-cbse-crash-course-pune',
-    languages: buildLanguageAlternates('https://buzzybrainsacademy.com/10th-cbse-crash-course-pune'),
+    canonical: 'https://www.buzzybrainsacademy.com/10th-cbse-crash-course-pune',
+    languages: buildLanguageAlternates('https://www.buzzybrainsacademy.com/10th-cbse-crash-course-pune'),
   },
   openGraph: {
     title: '10th CBSE Maths & Science Crash Course — 2026-27',
     description:
       'A focused pre-board sprint for CBSE Class 10 Maths & Science: high-weightage chapter triage, board-pattern mocks and NCERT-line accuracy, led by Dilip Sir (IIT Kanpur) with Biology by Dr. Todkar.',
-    url: 'https://buzzybrainsacademy.com/10th-cbse-crash-course-pune',
+    url: 'https://www.buzzybrainsacademy.com/10th-cbse-crash-course-pune',
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: '10th CBSE Maths & Science Crash Course - BuzzyBrains Academy',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '10th CBSE Maths & Science Crash Course — 2026-27',
     description: 'A focused pre-board sprint for CBSE Class 10 Maths & Science, led by Dilip Sir (IIT Kanpur) with Biology by Dr. Todkar. 12 students per batch.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

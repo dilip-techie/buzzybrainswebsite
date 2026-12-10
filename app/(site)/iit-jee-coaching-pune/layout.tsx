@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'Everything Pune parents ask before choosing IIT-JEE coaching — batch sizes, faculty, and Main vs Advanced strategy for Grades 11-12 and droppers.',
   keywords: 'IIT JEE coaching Pune, JEE coaching institute Pune, best JEE coaching Pune, JEE Main Advanced coaching',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/iit-jee-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/iit-jee-coaching-pune' },
   openGraph: {
     title: 'IIT JEE Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. A complete guide to choosing IIT-JEE coaching in Pune, and how BuzzyBrains Academy structures its JEE program.',
-    url: 'https://buzzybrainsacademy.com/iit-jee-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/iit-jee-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'IIT JEE Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. A complete guide to choosing IIT-JEE coaching in Pune, and how BuzzyBrains Academy structures its JEE program.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

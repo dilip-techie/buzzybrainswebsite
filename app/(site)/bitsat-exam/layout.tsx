@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'BITSAT preparation for admission to BITS Pilani, Goa and Hyderabad: Physics, Chemistry, Mathematics, English Proficiency and Logical Reasoning, in small batches of up to 12 students.',
   keywords:
     'BITSAT coaching, BITSAT coaching Pune, BITSAT preparation, BITS Pilani entrance exam, BITSAT classes, engineering entrance coaching',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/bitsat-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/bitsat-exam' },
   openGraph: {
     title: 'BITSAT Coaching — BuzzyBrains Academy',
     description: 'BITSAT preparation in Physics, Chemistry, Mathematics, English Proficiency and Logical Reasoning, in small batches.',
-    url: 'https://buzzybrainsacademy.com/bitsat-exam',
+    url: 'https://www.buzzybrainsacademy.com/bitsat-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'BITSAT Coaching - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BITSAT Coaching — BuzzyBrains Academy',
     description: 'BITSAT preparation in small batches of up to 12 students.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

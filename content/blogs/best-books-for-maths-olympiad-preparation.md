@@ -4,7 +4,7 @@ seo_title: "Best Books for Maths Olympiad Preparation (Grade by Grade) | BuzzyBr
 meta_title: "Best Books for Maths Olympiad Preparation 2026: Complete List"
 meta_description: "A curated, grade-by-grade list of the best books for Maths Olympiad preparation — from beginner puzzle books to IOQM and INMO-level texts, recommended by BuzzyBrains Academy, Pune."
 slug: "best-books-for-maths-olympiad-preparation"
-canonical_url: "https://buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation"
 og_title: "Best Books for Maths Olympiad Preparation"
 og_description: "A curated, grade-by-grade reading list for Maths Olympiad preparation, from beginner to advanced level."
 twitter_description: "The best books for Maths Olympiad prep, organized by grade and skill level."
@@ -139,7 +139,7 @@ The right Maths Olympiad books, matched carefully to a student's actual level an
 
 ## CTA
 
-Not sure which books match your child's current level? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune, for a genuine diagnostic and a personalized reading list.
+Not sure which books match your child's current level? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune, for a genuine diagnostic and a personalized reading list.
 
 ---
 
@@ -152,9 +152,9 @@ Not sure which books match your child's current level? [Book a free demo class](
   "headline": "Best Books for Maths Olympiad Preparation",
   "description": "A curated, grade-by-grade list of the best books for Maths Olympiad preparation.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation" }
 }
 ```
 
@@ -174,9 +174,9 @@ Not sure which books match your child's current level? [Book a free demo class](
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Best Books for Maths Olympiad Preparation", "item": "https://buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Best Books for Maths Olympiad Preparation", "item": "https://www.buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation" }
   ]
 }
 ```

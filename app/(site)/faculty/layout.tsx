@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import JsonLd, { PersonJsonLd, FaqJsonLd } from '../../components/JsonLd';
 import { FACULTY_PROFILES } from '@/lib/faculty/data';
 
-const SITE_URL = 'https://buzzybrainsacademy.com';
+const SITE_URL = 'https://www.buzzybrainsacademy.com';
 
 const FAQS = [
   {

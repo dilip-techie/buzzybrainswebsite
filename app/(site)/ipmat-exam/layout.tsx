@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'Structured IPMAT preparation — Quantitative Ability, Verbal Ability and WAT-PI coaching — for Class 12 students targeting the 5-year BBA+MBA at IIMs.',
   keywords:
     'IPMAT coaching, IPMAT exam prep, IIM Indore IPMAT, IIM Rohtak IPMAT, Integrated Program in Management, IPMAT quantitative ability, IPMAT verbal ability, IPMAT WAT PI, IPMAT coaching Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ipmat-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ipmat-exam' },
   openGraph: {
     title: 'IPMAT Coaching — 5-Year Integrated Programme in Management',
     description: 'IITian Mentorship. Structured IPMAT preparation with section-wise mastery, full-length mocks and dedicated WAT-PI coaching, mentored in small batches.',
-    url: 'https://buzzybrainsacademy.com/ipmat-exam',
+    url: 'https://www.buzzybrainsacademy.com/ipmat-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'IPMAT Coaching - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'IPMAT Coaching — 5-Year Integrated Programme in Management',
     description: 'IITian Mentorship. Structured IPMAT preparation with section-wise mastery, full-length mocks and dedicated WAT-PI coaching, mentored in small batches.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

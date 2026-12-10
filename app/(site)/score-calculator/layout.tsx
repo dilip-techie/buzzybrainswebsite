@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd, FaqJsonLd, WebApplicationJsonLd } from '../../compone
 const TITLE = 'Free NEET & JEE Main Score Calculator | Mentored by IITian | BuzzyBrains Academy';
 const DESCRIPTION =
   'Enter your correct, incorrect and unattempted counts and get your exact NEET or JEE Main score using the real official marking scheme — instant, no signup, mentored by IITian faculty.';
-const URL = 'https://buzzybrainsacademy.com/score-calculator';
+const URL = 'https://www.buzzybrainsacademy.com/score-calculator';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Free NEET & JEE Main Score Calculator - BuzzyBrains Academy',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: TITLE,
     description: `IITian Mentorship. ${DESCRIPTION}`,
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

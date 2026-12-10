@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   description:
     'Our flagship center is in Amanora, Hadapsar — small-batch IIT-JEE, NEET, Foundation, Olympiad and Maths coaching.',
   keywords: 'coaching classes Amanora, coaching institute Amanora Pune, tuition classes Amanora, JEE NEET coaching Amanora',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/coaching-in-amanora' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/coaching-in-amanora' },
   openGraph: {
     title: 'Coaching Classes in Amanora, Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Our flagship center is in Amanora, Hadapsar — small-batch IIT-JEE, NEET, Foundation, Olympiad and Maths coaching.',
-    url: 'https://buzzybrainsacademy.com/coaching-in-amanora',
+    url: 'https://www.buzzybrainsacademy.com/coaching-in-amanora',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Coaching Classes in Amanora, Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Our flagship center is in Amanora, Hadapsar — small-batch IIT-JEE, NEET, Foundation, Olympiad and Maths coaching.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

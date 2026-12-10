@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'Structured CLAT preparation covering English, Current Affairs, Legal & Logical Reasoning and Quant — passage-first practice, full mocks, batches capped at 12.',
   keywords:
     'CLAT coaching, CLAT exam prep, Common Law Admission Test, CLAT legal reasoning, CLAT logical reasoning, National Law University entrance, CLAT coaching Pune, CLAT mock tests',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/clat-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/clat-exam' },
   openGraph: {
     title: 'CLAT Coaching — National Law Entrance Exam Prep',
     description: 'IITian Mentorship. Structured, passage-first CLAT preparation with section-wise mastery and full-length mocks, mentored in small batches.',
-    url: 'https://buzzybrainsacademy.com/clat-exam',
+    url: 'https://www.buzzybrainsacademy.com/clat-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'CLAT Coaching - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CLAT Coaching — National Law Entrance Exam Prep',
     description: 'IITian Mentorship. Structured, passage-first CLAT preparation with section-wise mastery and full-length mocks, mentored in small batches.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

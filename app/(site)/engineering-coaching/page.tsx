@@ -13,13 +13,13 @@ import EngineeringEnquiry from '@/components/engineering/EngineeringEnquiry';
 import { faculty } from '@/lib/olympiad/data';
 import { ProgramJsonLd, FaqJsonLd } from '../../components/JsonLd';
 import { ENGINEERING_COUNTRIES, countryPath } from '@/lib/engineering/countries';
-import { engineeringTracks, engineeringRoadmap, engineeringFaqs } from './_data';
+import { engineeringCategories, engineeringRoadmap, engineeringFaqs } from './_data';
 
 const stats: StatItem[] = [
   { icon: GraduationCap, value: '25+', label: 'Years of teaching excellence' },
   { icon: Landmark, value: 'IIT Kanpur', label: 'Founder’s B.Tech' },
   { icon: Users, value: '12', label: 'Maximum students per batch' },
-  { icon: Layers, value: '4', label: 'Subject tracks for engineers' },
+  { icon: Layers, value: '3', label: 'Subject groups for engineers' },
   { icon: BookOpen, value: 'Your course', label: 'Taught to your own syllabus' },
   { icon: Globe2, value: 'Online', label: 'Live classes, in India and abroad' },
 ];
@@ -31,6 +31,8 @@ const COURSE_NAMES = [
   { here: 'Strength of Materials', abroad: 'Mechanics of Materials · Solid Mechanics' },
   { here: 'Thermodynamics and Fluids', abroad: 'Thermodynamics · Fluid Mechanics · Heat Transfer' },
   { here: 'Programming and AI', abroad: 'Intro to Programming (Python) · Machine Learning' },
+  { here: 'Engineering Physics', abroad: 'University Physics' },
+  { here: 'Engineering Chemistry', abroad: 'General Chemistry · Chemistry for Engineers' },
 ];
 
 const REGIONS = [
@@ -59,7 +61,7 @@ export default function EngineeringCoachingPage() {
       <ProgramJsonLd
         type="Course"
         name="Engineering Coaching"
-        description="Coaching in engineering maths, mechanical subjects, Python and AI, and engineering physics for university students."
+        description="Coaching in engineering maths, physics and chemistry, Python and AI, and mechanical engineering subjects for university students."
         path="/engineering-coaching"
       />
       <FaqJsonLd items={engineeringFaqs.map((f) => ({ question: f.q, answer: f.a }))} />
@@ -68,13 +70,12 @@ export default function EngineeringCoachingPage() {
         badges={['🎁 FREE Engineering Diagnostic', '⚙️ Engineering Coaching', '📍 Pune & Online']}
         titleLines={['Engineering', 'subjects that']}
         highlight="finally click."
-        taglineSub="Maths · Mechanical · Python & AI · Physics"
+        taglineSub="Core · Computer Science · Mechanical"
         lede="Coaching for engineering students in India and abroad, taught from first principles and matched to your own university syllabus. Small batches or one-on-one."
         chips={[
-          { label: 'Calculus & Linear Algebra', color: '#2563EB' },
-          { label: 'Statics & Thermodynamics', color: '#F59E0B' },
+          { label: 'Maths, Physics & Chemistry', color: '#2563EB' },
           { label: 'Python & AI', color: '#7C3AED' },
-          { label: 'Engineering Physics', color: '#10B981' },
+          { label: 'Statics & Thermodynamics', color: '#F59E0B' },
         ]}
         ctaHref="#eng-enquiry"
         ctaLabel="Book a Free Diagnostic"
@@ -83,16 +84,33 @@ export default function EngineeringCoachingPage() {
         visual={<EngineeringHeroVisual />}
       />
       <TrustBar stats={stats} />
-      <TrackGrid
-        id="oly-tracks"
-        icon={Cog}
-        eyebrow="Subject Tracks"
-        title="Pick the subject that is holding you back."
-        subtitle="Take one course or combine them. Each is planned around your university, branch and semester."
-        tracks={engineeringTracks}
-        ctaHref="#eng-enquiry"
-        columns="sm:grid-cols-2 xl:grid-cols-4"
-      />
+
+      <section className="oly-section bg-oly-paper">
+        <div className="oly-container">
+          <div className="rounded-2xl border-l-4 border-oly-brand-500 bg-white p-7 sm:p-9">
+            <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-oly-brand-500">Quick answer</p>
+            <p className="mt-3 text-[17px] leading-relaxed text-oly-ink">
+              BuzzyBrains Academy coaches engineering students in three groups: core subjects (maths, physics and chemistry),
+              computer science (Python and AI) and mechanical engineering (mechanics, thermodynamics and fluids). Classes run
+              live online for students in India and abroad, or at our centre in Amanora, Pune, and follow your own university
+              syllabus. You start with a free diagnostic. We teach concepts and never complete graded work.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {engineeringCategories.map((category) => (
+        <TrackGrid
+          key={category.id}
+          id={category.id}
+          icon={Cog}
+          eyebrow={category.label}
+          title={category.title}
+          subtitle={category.subtitle}
+          tracks={category.tracks}
+          ctaHref="#eng-enquiry"
+        />
+      ))}
       <OfferBanner
         tag="100% FREE"
         title="Take a free engineering diagnostic"

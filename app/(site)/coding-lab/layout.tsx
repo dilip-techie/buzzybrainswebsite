@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'Code Ninja by BuzzyBrains Academy: coding, AI foundations and computational logic for Grades 6-12. Python, Java, Web Dev and competitive programming.',
   keywords:
     'coding classes, AI classes for kids, logic classes, computational thinking, Python, Java, web development, competitive programming, coding olympiad, grades 6-12, IIT Kanpur mentor',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/coding-lab' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/coding-lab' },
   openGraph: {
     title: 'Code Ninja — Coding, AI & Logic Labs for Grades 6-12',
     description: 'IITian Mentorship. A dedicated coding, AI and logic-building track for Grades 6-12, led by an IIT Kanpur graduate.',
-    url: 'https://buzzybrainsacademy.com/coding-lab',
+    url: 'https://www.buzzybrainsacademy.com/coding-lab',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Code Ninja - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Code Ninja — Coding, AI & Logic Labs for Grades 6-12',
     description: 'IITian Mentorship. A dedicated coding, AI and logic-building track for Grades 6-12, led by an IIT Kanpur graduate.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { ProgramJsonLd } from '@/app/components/JsonLd';
 
-const URL = 'https://buzzybrainsacademy.com/cbse-class-10-maths-science';
+const URL = 'https://www.buzzybrainsacademy.com/cbse-class-10-maths-science';
 
 export const metadata: Metadata = {
   title: 'CBSE Class 10 Maths & Science Coaching in Pune | BuzzyBrains Academy',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'CBSE Class 10 Maths & Science Program - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CBSE Class 10 Maths & Science Program | BuzzyBrains Academy',
     description: 'Top faculty, study material, regular tests and smart classrooms for CBSE Class 10. Book a free demo.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

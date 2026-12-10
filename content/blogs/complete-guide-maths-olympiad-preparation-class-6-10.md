@@ -4,7 +4,7 @@ seo_title: "Maths Olympiad Preparation Guide for Class 6–10 Students | BuzzyBr
 meta_title: "Maths Olympiad Preparation for Class 6–10: Complete Guide (2026)"
 meta_description: "A grade-by-grade guide to Maths Olympiad preparation for Class 6–10 — what to study, when to start, and how IOQM, NMTC and SOF exams connect, from IIT Kanpur-mentored faculty at BuzzyBrains Academy, Pune."
 slug: "complete-guide-maths-olympiad-preparation-class-6-10"
-canonical_url: "https://buzzybrainsacademy.com/blog/complete-guide-maths-olympiad-preparation-class-6-10"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/complete-guide-maths-olympiad-preparation-class-6-10"
 og_title: "The Complete Maths Olympiad Preparation Guide for Class 6–10"
 og_description: "Everything a Class 6–10 student and parent needs to know about starting and structuring Maths Olympiad preparation — grade by grade, exam by exam."
 twitter_description: "A grade-by-grade Maths Olympiad prep guide for Class 6–10 — what to study, when to start, which exam to target first. From IIT Kanpur-mentored faculty."
@@ -154,7 +154,7 @@ Maths Olympiad preparation isn't a single, fixed programme — it's a staged pro
 
 ## CTA
 
-Ready to see where your child's Olympiad readiness actually stands? [Book a free diagnostic demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy's IIT Kanpur-mentored faculty in Amanora, Hadapsar, Pune — offline or online.
+Ready to see where your child's Olympiad readiness actually stands? [Book a free diagnostic demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy's IIT Kanpur-mentored faculty in Amanora, Hadapsar, Pune — offline or online.
 
 ---
 
@@ -167,9 +167,9 @@ Ready to see where your child's Olympiad readiness actually stands? [Book a free
   "headline": "Complete Guide to Maths Olympiad Preparation for Class 6–10",
   "description": "A grade-by-grade guide to Maths Olympiad preparation for Class 6–10 — what to study, when to start, and how IOQM, NMTC and SOF exams connect.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder & Mathematics Mentor, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/complete-guide-maths-olympiad-preparation-class-6-10" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/complete-guide-maths-olympiad-preparation-class-6-10" }
 }
 ```
 
@@ -190,9 +190,9 @@ Ready to see where your child's Olympiad readiness actually stands? [Book a free
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Complete Guide to Maths Olympiad Preparation for Class 6–10", "item": "https://buzzybrainsacademy.com/blog/complete-guide-maths-olympiad-preparation-class-6-10" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Complete Guide to Maths Olympiad Preparation for Class 6–10", "item": "https://www.buzzybrainsacademy.com/blog/complete-guide-maths-olympiad-preparation-class-6-10" }
   ]
 }
 ```

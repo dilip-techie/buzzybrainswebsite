@@ -4,7 +4,7 @@ seo_title: "How to Prepare for IOQM from Grade 8: Month-by-Month Plan | BuzzyBra
 meta_title: "IOQM Preparation from Grade 8: Complete Month-by-Month Plan (2026)"
 meta_description: "A tactical, month-by-month IOQM preparation plan for Grade 8 students — syllabus breakdown, weekly structure, and realistic timelines from IIT Kanpur-mentored faculty at BuzzyBrains Academy, Pune."
 slug: "how-to-prepare-for-ioqm-from-grade-8"
-canonical_url: "https://buzzybrainsacademy.com/blog/how-to-prepare-for-ioqm-from-grade-8"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/how-to-prepare-for-ioqm-from-grade-8"
 og_title: "How to Prepare for IOQM from Grade 8: A Month-by-Month Plan"
 og_description: "A tactical, step-by-step plan for a Grade 8 student starting IOQM preparation — what to study each month and how to structure practice."
 twitter_description: "Starting IOQM prep in Grade 8? Here's a realistic, month-by-month plan — syllabus, weekly structure, and what actually matters."
@@ -147,7 +147,7 @@ Grade 8 is one of the best times to start IOQM preparation, precisely because it
 
 ## CTA
 
-Want a personalized IOQM roadmap for your Grade 8 child? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy's IIT Kanpur-mentored Olympiad faculty in Amanora, Hadapsar, Pune.
+Want a personalized IOQM roadmap for your Grade 8 child? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy's IIT Kanpur-mentored Olympiad faculty in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -160,9 +160,9 @@ Want a personalized IOQM roadmap for your Grade 8 child? [Book a free demo class
   "headline": "How to Prepare for IOQM from Grade 8",
   "description": "A tactical, month-by-month IOQM preparation plan for Grade 8 students.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder & Mathematics Mentor, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/how-to-prepare-for-ioqm-from-grade-8" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/how-to-prepare-for-ioqm-from-grade-8" }
 }
 ```
 
@@ -182,9 +182,9 @@ Want a personalized IOQM roadmap for your Grade 8 child? [Book a free demo class
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "How to Prepare for IOQM from Grade 8", "item": "https://buzzybrainsacademy.com/blog/how-to-prepare-for-ioqm-from-grade-8" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "How to Prepare for IOQM from Grade 8", "item": "https://www.buzzybrainsacademy.com/blog/how-to-prepare-for-ioqm-from-grade-8" }
   ]
 }
 ```

@@ -3,7 +3,7 @@ import JsonLd, { BreadcrumbJsonLd, FaqJsonLd, PersonJsonLd } from '@/app/compone
 import { buildLanguageAlternates } from '@/lib/seo/hreflang';
 import { DATA } from './_data';
 
-const SITE_URL = 'https://buzzybrainsacademy.com';
+const SITE_URL = 'https://www.buzzybrainsacademy.com';
 const PATH = '/online-coaching-for-nri-students';
 
 export const metadata: Metadata = {

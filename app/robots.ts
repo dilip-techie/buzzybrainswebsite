@@ -30,6 +30,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: DISALLOW,
       },
     ],
-    sitemap: 'https://buzzybrainsacademy.com/sitemap.xml',
+    sitemap: 'https://www.buzzybrainsacademy.com/sitemap.xml',
   };
 }

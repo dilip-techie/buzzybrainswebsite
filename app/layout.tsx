@@ -18,7 +18,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://buzzybrainsacademy.com'),
+  metadataBase: new URL('https://www.buzzybrainsacademy.com'),
   title: 'BuzzyBrains Academy | IIT JEE, NEET & Olympiad Coaching in Pune',
   description:
     'IITian Mentorship. Gateway to Top IITs and AIIMS. Premium IIT-JEE, NEET, Olympiad & Foundation coaching in Pune — batches capped at 12. Book a free demo.',
@@ -33,21 +33,21 @@ export const metadata: Metadata = {
     'Science Coaching Pune',
   ],
   alternates: {
-    canonical: 'https://buzzybrainsacademy.com',
-    languages: buildLanguageAlternates('https://buzzybrainsacademy.com'),
+    canonical: 'https://www.buzzybrainsacademy.com',
+    languages: buildLanguageAlternates('https://www.buzzybrainsacademy.com'),
   },
   openGraph: {
     title: 'BuzzyBrains Academy — Learn Smarter. Dream Bigger. Achieve More.',
     description:
       'IITian Mentorship. Elite coaching for IIT-JEE, NEET, Olympiads & Foundation (Grades 6–10) in Pune. IITian faculty, max 12 students per batch, AI-powered learning.',
-    url: 'https://buzzybrainsacademy.com',
+    url: 'https://www.buzzybrainsacademy.com',
     type: 'website',
     locale: 'en_IN',
     alternateLocale: ['en_US', 'en_CA', 'en_SG', 'en_AU'],
     siteName: 'BuzzyBrains Academy',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'BuzzyBrains Academy - Premium coaching for JEE, NEET and Olympiads',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'BuzzyBrains Academy — Premium Coaching in Pune',
     description: 'IITian Mentorship. IIT-JEE • NEET • Olympiads • Foundation. Where curiosity meets technology and academic excellence.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
   robots: {
     index: true,

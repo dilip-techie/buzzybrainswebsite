@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'What CA Foundation covers, when to register, and how BuzzyBrains Academy structures CA Foundation coaching alongside board preparation in Pune.',
   keywords: 'CA Foundation coaching Pune, CA Foundation classes Pune, CA Foundation for Class 12 students, CA Foundation Accounting coaching Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ca-foundation-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ca-foundation-coaching-pune' },
   openGraph: {
     title: 'CA Foundation Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. What CA Foundation covers, when to register, and how BuzzyBrains Academy structures CA Foundation coaching alongside board preparation.',
-    url: 'https://buzzybrainsacademy.com/ca-foundation-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/ca-foundation-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'CA Foundation Coaching Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. What CA Foundation covers, when to register, and how BuzzyBrains Academy structures CA Foundation coaching alongside board preparation.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

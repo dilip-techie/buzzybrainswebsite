@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'GRE preparation for MS and graduate study abroad: Quantitative Reasoning, Verbal Reasoning and Analytical Writing, in small batches of up to 12 students.',
   keywords:
     'GRE coaching, GRE coaching Pune, GRE classes, GRE preparation, GRE quant, GRE verbal, MS abroad, graduate admissions test',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/gre-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/gre-exam' },
   openGraph: {
     title: 'GRE Coaching — BuzzyBrains Academy',
     description: 'GRE preparation in Quantitative, Verbal and Analytical Writing, in small batches.',
-    url: 'https://buzzybrainsacademy.com/gre-exam',
+    url: 'https://www.buzzybrainsacademy.com/gre-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'GRE Coaching — BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'GRE Coaching — BuzzyBrains Academy',
     description: 'GRE preparation in Quantitative, Verbal and Analytical Writing, in small batches.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

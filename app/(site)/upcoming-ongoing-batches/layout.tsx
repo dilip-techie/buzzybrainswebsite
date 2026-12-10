@@ -3,7 +3,7 @@ import { BreadcrumbJsonLd, FaqJsonLd } from '../../components/JsonLd';
 import JsonLd, { PersonJsonLd } from '../../components/JsonLd';
 import { BATCHES, BATCH_FAQS, INSTRUCTOR } from './_data';
 
-const SITE = 'https://buzzybrainsacademy.com';
+const SITE = 'https://www.buzzybrainsacademy.com';
 const URL = `${SITE}/upcoming-ongoing-batches`;
 
 const instructorLd = {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: 'Online A Level, Further Maths, SAT, F=ma, IOQM 2027, AMC 8 and AMC 10 batches, plus offline Foundation for Grades 7–9 in Pune.',
     url: URL,
     siteName: 'BuzzyBrains Academy',
-    images: [{ url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg', width: 1200, height: 630 }],
     locale: 'en_US',
     type: 'website',
   },
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Upcoming & Ongoing Batches | BuzzyBrains Academy',
     description: 'Online A Level, Further Maths, SAT, F=ma, IOQM 2027, AMC 8 and AMC 10 batches, plus offline Foundation for Grades 7–9 in Pune.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

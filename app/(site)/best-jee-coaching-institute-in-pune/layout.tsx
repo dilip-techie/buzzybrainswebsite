@@ -8,20 +8,20 @@ export const metadata: Metadata = {
     'Looking for the best JEE coaching institute in Pune? BuzzyBrains Academy is founded by an IIT Kanpur alumnus (JEE AIR 401), with subject-specific IIT faculty and batches capped at 12.',
   keywords:
     'best JEE coaching institute in Pune, IIT JEE coaching Pune, JEE Main coaching Pune, JEE Advanced coaching Pune, JEE coaching Hadapsar, JEE coaching Amanora',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/best-jee-coaching-institute-in-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/best-jee-coaching-institute-in-pune' },
   openGraph: {
     title: 'Best IIT-JEE Coaching Institute in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Founded by an IIT Kanpur alumnus, JEE AIR 401, with subject-specific IIT faculty for Physics, Chemistry and Maths. Batches capped at 12.',
-    url: 'https://buzzybrainsacademy.com/best-jee-coaching-institute-in-pune',
+    url: 'https://www.buzzybrainsacademy.com/best-jee-coaching-institute-in-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
-    images: [{ url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg', width: 1200, height: 630, alt: 'Best IIT-JEE Coaching Institute in Pune - BuzzyBrains Academy' }],
+    images: [{ url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg', width: 1200, height: 630, alt: 'Best IIT-JEE Coaching Institute in Pune - BuzzyBrains Academy' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Best IIT-JEE Coaching Institute in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Founded by an IIT Kanpur alumnus, JEE AIR 401, with subject-specific IIT faculty for Physics, Chemistry and Maths. Batches capped at 12.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

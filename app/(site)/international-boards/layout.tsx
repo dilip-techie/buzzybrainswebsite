@@ -6,17 +6,17 @@ export const metadata: Metadata = {
   title: "IGCSE, IB & AP Exam Coaching | BuzzyBrains Academy",
   description: "Premier coaching for IGCSE, IB and AP exams with expert guidance from an IITian mentor — personalized mentorship and proven results.",
   alternates: {
-    canonical: "https://buzzybrainsacademy.com/international-boards",
-    languages: buildLanguageAlternates("https://buzzybrainsacademy.com/international-boards"),
+    canonical: "https://www.buzzybrainsacademy.com/international-boards",
+    languages: buildLanguageAlternates("https://www.buzzybrainsacademy.com/international-boards"),
   },
   openGraph: {
     title: "IGCSE, IB & AP Exam Coaching | A*/7/5 Results",
     description: "IITian Mentorship. Premier coaching for IGCSE, IB, and AP exams — personalized mentorship and proven international board expertise.",
-    url: "https://buzzybrainsacademy.com/international-boards",
+    url: "https://www.buzzybrainsacademy.com/international-boards",
     siteName: "BuzzyBrains Academy",
     images: [
       {
-        url: "https://buzzybrainsacademy.com/images/buzzybrains_social.jpg",
+        url: "https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg",
         width: 1200,
         height: 630,
         alt: "IGCSE, IB & AP Exam Coaching - BuzzyBrains Academy",
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "IGCSE, IB & AP Exam Coaching | A*/7/5 Results",
     description: "IITian Mentorship. Premier coaching for IGCSE, IB, and AP exams — personalized mentorship and proven international board expertise.",
-    images: ["https://buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
+    images: ["https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg"],
   },
 };
 

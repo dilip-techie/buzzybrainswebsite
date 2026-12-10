@@ -4,7 +4,7 @@ seo_title: "AMC 8 Preparation Guide for Beginners: Format, Syllabus & Strategy |
 meta_title: "AMC 8 Preparation Guide for Beginners (2026)"
 meta_description: "A beginner's guide to AMC 8 preparation — exam format, syllabus, scoring, and a realistic study plan for middle school students, from BuzzyBrains Academy's IIT Kanpur-mentored faculty in Pune."
 slug: "amc-8-preparation-guide-for-beginners"
-canonical_url: "https://buzzybrainsacademy.com/blog/amc-8-preparation-guide-for-beginners"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/amc-8-preparation-guide-for-beginners"
 og_title: "AMC 8 Preparation Guide for Beginners"
 og_description: "Everything a first-time AMC 8 student needs to know — format, syllabus, scoring, and how to prepare without prior competition-maths experience."
 twitter_description: "New to AMC 8? Here's a complete beginner's guide — format, syllabus, and a realistic prep plan."
@@ -147,7 +147,7 @@ AMC 8 rewards a specific combination of familiar content and flexible, time-pres
 
 ## CTA
 
-Curious whether AMC 8 or IOQM is the right starting point for your child? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune, and get a genuine diagnostic assessment.
+Curious whether AMC 8 or IOQM is the right starting point for your child? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune, and get a genuine diagnostic assessment.
 
 ---
 
@@ -160,9 +160,9 @@ Curious whether AMC 8 or IOQM is the right starting point for your child? [Book 
   "headline": "AMC 8 Preparation Guide for Beginners",
   "description": "A beginner's guide to AMC 8 preparation — exam format, syllabus, scoring, and a realistic study plan.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder & Mathematics Mentor, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/amc-8-preparation-guide-for-beginners" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/amc-8-preparation-guide-for-beginners" }
 }
 ```
 
@@ -182,9 +182,9 @@ Curious whether AMC 8 or IOQM is the right starting point for your child? [Book 
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "AMC 8 Preparation Guide for Beginners", "item": "https://buzzybrainsacademy.com/blog/amc-8-preparation-guide-for-beginners" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "AMC 8 Preparation Guide for Beginners", "item": "https://www.buzzybrainsacademy.com/blog/amc-8-preparation-guide-for-beginners" }
   ]
 }
 ```

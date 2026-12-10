@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'IELTS preparation for study, work and migration abroad: Listening, Reading, Writing and Speaking for Academic and General Training, in small batches of up to 12 students.',
   keywords:
     'IELTS coaching, IELTS coaching Pune, IELTS classes, IELTS preparation, IELTS Academic, IELTS General Training, study abroad English test',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ielts-exam' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ielts-exam' },
   openGraph: {
     title: 'IELTS Coaching — BuzzyBrains Academy',
     description: 'IELTS preparation in Listening, Reading, Writing and Speaking, in small batches.',
-    url: 'https://buzzybrainsacademy.com/ielts-exam',
+    url: 'https://www.buzzybrainsacademy.com/ielts-exam',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'IELTS Coaching - BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'IELTS Coaching — BuzzyBrains Academy',
     description: 'IELTS preparation in small batches of up to 12 students.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -4,7 +4,7 @@ seo_title: "How Parents Can Support Maths Olympiad Preparation at Home | BuzzyBr
 meta_title: "How Parents Can Support Olympiad Preparation (2026)"
 meta_description: "Practical, honest guidance for parents supporting a child's Maths Olympiad preparation — what genuinely helps, what to avoid, and how to stay involved without adding pressure."
 slug: "how-parents-can-support-olympiad-preparation"
-canonical_url: "https://buzzybrainsacademy.com/blog/how-parents-can-support-olympiad-preparation"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/how-parents-can-support-olympiad-preparation"
 og_title: "How Parents Can Support Olympiad Preparation"
 og_description: "What actually helps a child's Olympiad preparation — and what unintentionally gets in the way."
 twitter_description: "A practical guide for parents supporting Maths Olympiad preparation — what helps, what doesn't."
@@ -78,7 +78,7 @@ Treating one specific Olympiad attempt as a make-or-break event adds pressure th
 
 ### Choosing Books or Programmes Based on Reputation Alone
 
-Selecting an advanced book or programme because "the topper's family uses it," without checking it matches a child's actual current level, often creates frustration rather than progress. See our [grade-by-grade guide to the best Olympiad preparation books](https://buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation) for a more calibrated approach.
+Selecting an advanced book or programme because "the topper's family uses it," without checking it matches a child's actual current level, often creates frustration rather than progress. See our [grade-by-grade guide to the best Olympiad preparation books](https://www.buzzybrainsacademy.com/blog/best-books-for-maths-olympiad-preparation) for a more calibrated approach.
 
 ## A Practical Weekly Rhythm for Parents
 
@@ -98,8 +98,8 @@ Founder **Dilip Sah** (IIT Kanpur alumnus, JEE AIR 401, **25+ years of mentoring
 ## Recommended Resources for Parents
 
 - *Mindset* — Carol Dweck (on productive struggle and growth-oriented feedback)
-- Our guide on [common mistakes students make in Olympiad mathematics](https://buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics), useful for parents to recognize these patterns early
-- Our guide on [how early Olympiad preparation should start](https://buzzybrainsacademy.com/blog/how-early-should-olympiad-prep-start), for calibrating realistic expectations by age
+- Our guide on [common mistakes students make in Olympiad mathematics](https://www.buzzybrainsacademy.com/blog/common-mistakes-students-make-in-olympiad-mathematics), useful for parents to recognize these patterns early
+- Our guide on [how early Olympiad preparation should start](https://www.buzzybrainsacademy.com/blog/how-early-should-olympiad-prep-start), for calibrating realistic expectations by age
 
 ## Summary Table
 
@@ -149,7 +149,7 @@ The parents who best support Olympiad preparation aren't the ones who monitor ev
 
 ## CTA
 
-Want guidance on supporting your child's Olympiad journey, alongside expert coaching? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune — we work with parents, not just students.
+Want guidance on supporting your child's Olympiad journey, alongside expert coaching? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune — we work with parents, not just students.
 
 ---
 
@@ -162,9 +162,9 @@ Want guidance on supporting your child's Olympiad journey, alongside expert coac
   "headline": "How Parents Can Support Olympiad Preparation",
   "description": "Practical, honest guidance for parents supporting a child's Maths Olympiad preparation.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/how-parents-can-support-olympiad-preparation" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/how-parents-can-support-olympiad-preparation" }
 }
 ```
 
@@ -184,9 +184,9 @@ Want guidance on supporting your child's Olympiad journey, alongside expert coac
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "How Parents Can Support Olympiad Preparation", "item": "https://buzzybrainsacademy.com/blog/how-parents-can-support-olympiad-preparation" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "How Parents Can Support Olympiad Preparation", "item": "https://www.buzzybrainsacademy.com/blog/how-parents-can-support-olympiad-preparation" }
   ]
 }
 ```

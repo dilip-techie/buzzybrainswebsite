@@ -4,7 +4,7 @@ seo_title: "Top Strategies to Score a 7 in IB Physics | BuzzyBrains Academy"
 meta_title: "How to Score a 7 in IB Physics: Complete Strategy (2026)"
 meta_description: "Practical, honest strategies for scoring a 7 in IB Physics — Paper structure, Internal Assessment, and common pitfalls, from BuzzyBrains Academy's international boards faculty in Pune."
 slug: "top-strategies-score-7-ib-physics"
-canonical_url: "https://buzzybrainsacademy.com/blog/top-strategies-score-7-ib-physics"
+canonical_url: "https://www.buzzybrainsacademy.com/blog/top-strategies-score-7-ib-physics"
 og_title: "Top Strategies to Score a 7 in IB Physics"
 og_description: "What genuinely separates a 7 from a 5 or 6 in IB Physics — practical strategies for Papers 1-3 and the Internal Assessment."
 twitter_description: "Aiming for a 7 in IB Physics? Here's what actually separates top scorers from the rest."
@@ -128,7 +128,7 @@ A 7 in IB Physics comes from genuine conceptual understanding, precise command-t
 
 ## CTA
 
-Want a personalized strategy to reach a 7 in IB Physics? [Book a free demo class](https://buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
+Want a personalized strategy to reach a 7 in IB Physics? [Book a free demo class](https://www.buzzybrainsacademy.com/#contact) with BuzzyBrains Academy in Amanora, Hadapsar, Pune.
 
 ---
 
@@ -141,9 +141,9 @@ Want a personalized strategy to reach a 7 in IB Physics? [Book a free demo class
   "headline": "Top Strategies to Score a 7 in IB Physics",
   "description": "Practical, honest strategies for scoring a 7 in IB Physics.",
   "author": { "@type": "Person", "name": "Dilip Sah", "jobTitle": "Founder, BuzzyBrains Academy" },
-  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://buzzybrainsacademy.com" },
+  "publisher": { "@type": "EducationalOrganization", "name": "BuzzyBrains Academy", "url": "https://www.buzzybrainsacademy.com" },
   "datePublished": "2026-07-14",
-  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://buzzybrainsacademy.com/blog/top-strategies-score-7-ib-physics" }
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://www.buzzybrainsacademy.com/blog/top-strategies-score-7-ib-physics" }
 }
 ```
 
@@ -163,9 +163,9 @@ Want a personalized strategy to reach a 7 in IB Physics? [Book a free demo class
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
-    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buzzybrainsacademy.com" },
-    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://buzzybrainsacademy.com/blog" },
-    { "@type": "ListItem", "position": 3, "name": "Top Strategies to Score a 7 in IB Physics", "item": "https://buzzybrainsacademy.com/blog/top-strategies-score-7-ib-physics" }
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.buzzybrainsacademy.com" },
+    { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.buzzybrainsacademy.com/blog" },
+    { "@type": "ListItem", "position": 3, "name": "Top Strategies to Score a 7 in IB Physics", "item": "https://www.buzzybrainsacademy.com/blog/top-strategies-score-7-ib-physics" }
   ]
 }
 ```

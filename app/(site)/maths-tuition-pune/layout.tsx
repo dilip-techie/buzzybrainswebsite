@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   description:
     'How to choose maths tuition in Pune — 1-on-1 vs small batch, and how BuzzyBrains Academy structures maths tuition for Grades 6-12.',
   keywords: 'maths tuition Pune, maths tutor Pune, maths classes Pune, best maths tuition Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/maths-tuition-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/maths-tuition-pune' },
   openGraph: {
     title: 'Maths Tuition Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. How to choose maths tuition in Pune, and how BuzzyBrains Academy structures its maths tuition options.',
-    url: 'https://buzzybrainsacademy.com/maths-tuition-pune',
+    url: 'https://www.buzzybrainsacademy.com/maths-tuition-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'article',
   },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Maths Tuition Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. How to choose maths tuition in Pune, and how BuzzyBrains Academy structures its maths tuition options.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

@@ -3,7 +3,7 @@ import JsonLd, { BreadcrumbJsonLd, FaqJsonLd, PersonJsonLd } from '@/app/compone
 import { buildLanguageAlternates } from '@/lib/seo/hreflang';
 import type { BestInstituteData } from '@/components/local-seo/BestInstituteTemplate';
 
-const SITE_URL = 'https://buzzybrainsacademy.com';
+const SITE_URL = 'https://www.buzzybrainsacademy.com';
 
 export interface CountryPageConfig {
   path: string;

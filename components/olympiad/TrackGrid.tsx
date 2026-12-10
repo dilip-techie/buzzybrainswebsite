@@ -1,8 +1,8 @@
 import {
   ArrowUpRight, CheckCircle2, type LucideIcon,
   Hash, Calculator, Compass, Grid3x3, Medal, ListChecks, Rabbit,
-  FlaskConical, Leaf, BookOpen, Globe, Briefcase, PiggyBank, TrendingUp, Cog, Cpu,
-  Atom, Award, Star, Microscope, Sparkles, Zap, Landmark, Trophy, Globe2,
+  FlaskConical, Leaf, BookOpen, Globe, Briefcase, PiggyBank, TrendingUp, Cog,
+  Atom, Award, Star, Microscope, Sparkles, Zap, Landmark, Trophy, Globe2, BrainCircuit, Code2, Flame,
 } from 'lucide-react';
 import type { Track } from '@/lib/olympiad/data';
 
@@ -22,7 +22,10 @@ const TRACK_ICONS: Record<string, LucideIcon> = {
   kangaroo: Rabbit,
   'eng-maths': Calculator,
   'eng-mechanics': Cog,
-  'eng-python-ai': Cpu,
+  'eng-python': Code2,
+  'eng-ai': BrainCircuit,
+  'eng-chemistry': FlaskConical,
+  'eng-thermofluids': Flame,
   'eng-physics': Atom,
   wmi: Globe2,
   sasmo: Compass,

@@ -7,16 +7,16 @@ export const metadata: Metadata = {
     'Engineering mathematics tuition for B.Tech and BE students: calculus, linear algebra, differential equations, transforms, probability and numerical methods, in small batches.',
   keywords:
     'engineering maths coaching, engineering mathematics tuition Pune, B.Tech maths classes, linear algebra, differential equations, Laplace transform',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/engineering-maths-coaching' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/engineering-maths-coaching' },
   openGraph: {
     title: 'Engineering Maths Coaching — BuzzyBrains Academy',
     description: 'Engineering mathematics tuition for B.Tech and BE students, in small batches.',
-    url: 'https://buzzybrainsacademy.com/engineering-maths-coaching',
+    url: 'https://www.buzzybrainsacademy.com/engineering-maths-coaching',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Engineering Maths Coaching — BuzzyBrains Academy',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Engineering Maths Coaching — BuzzyBrains Academy',
     description: 'Engineering mathematics tuition for B.Tech and BE students, in small batches.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

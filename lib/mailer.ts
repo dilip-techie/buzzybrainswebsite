@@ -341,7 +341,7 @@ export async function sendStudyPlannerPdf({ to, name, pdfBuffer }: SendStudyPlan
       </p>
     </div>
 
-    ${ctaButton('https://buzzybrainsacademy.com/#contact', '📞  Book a Free Demo Class')}
+    ${ctaButton('https://www.buzzybrainsacademy.com/#contact', '📞  Book a Free Demo Class')}
 
     <p style="text-align:center;color:${BRAND.textMuted};font-size:13px;margin:0;">Wishing you a focused, confident exam season!</p>`;
 

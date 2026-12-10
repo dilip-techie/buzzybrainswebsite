@@ -8,20 +8,20 @@ export const metadata: Metadata = {
     'Looking for the best NEET coaching institute in Pune? BuzzyBrains Academy teaches Biology, Physics and Chemistry with specialist faculty, batches capped at 12.',
   keywords:
     'best NEET coaching institute in Pune, NEET coaching Pune, NEET classes Pune, NEET Biology coaching Pune, NEET coaching Hadapsar, NEET coaching Amanora',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/best-neet-coaching-institute-in-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/best-neet-coaching-institute-in-pune' },
   openGraph: {
     title: 'Best NEET Coaching Institute in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. NEET Biology, Physics and Chemistry taught by specialist faculty, including a practicing General Physician. Batches capped at 12.',
-    url: 'https://buzzybrainsacademy.com/best-neet-coaching-institute-in-pune',
+    url: 'https://www.buzzybrainsacademy.com/best-neet-coaching-institute-in-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
-    images: [{ url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg', width: 1200, height: 630, alt: 'Best NEET Coaching Institute in Pune - BuzzyBrains Academy' }],
+    images: [{ url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg', width: 1200, height: 630, alt: 'Best NEET Coaching Institute in Pune - BuzzyBrains Academy' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Best NEET Coaching Institute in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. NEET Biology, Physics and Chemistry taught by specialist faculty, including a practicing General Physician. Batches capped at 12.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

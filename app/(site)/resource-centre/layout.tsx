@@ -4,7 +4,7 @@ import { BreadcrumbJsonLd } from '../../components/JsonLd';
 const TITLE = 'Free Tools & Calculators for JEE, NEET & Board Exams | Mentored by IITian | BuzzyBrains Academy';
 const DESCRIPTION =
   'Free, honest calculators and planners for JEE and NEET aspirants — rank predictors, score calculators, study timetables and mock-test planners. Mentored by IITian faculty, no signup required.';
-const URL = 'https://buzzybrainsacademy.com/resource-centre';
+const URL = 'https://www.buzzybrainsacademy.com/resource-centre';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Free Tools & Calculators - BuzzyBrains Academy',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: TITLE,
     description: `IITian Mentorship. ${DESCRIPTION}`,
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

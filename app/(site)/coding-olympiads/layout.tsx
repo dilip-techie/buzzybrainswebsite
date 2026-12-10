@@ -7,17 +7,17 @@ export const metadata: Metadata = {
     "A complete guide to Indian and international coding olympiads for school students: ZIO, ZCO, INOI, IOITC, IOI, USACO, APIO, IOAI, Codeforces and more. Eligibility, format, stages and how to prepare.",
   keywords:
     'coding olympiad, informatics olympiad, ZIO, ZCO, INOI, IOITC, IOI, USACO, APIO, IOAI, Codeforces, CodeChef, competitive programming for school students, coding olympiad India',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/coding-olympiads' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/coding-olympiads' },
   openGraph: {
     title: 'Coding Olympiads: The Complete Indian and International Guide',
     description:
       'ZIO, ZCO, INOI, IOI, USACO, APIO, IOAI and more — how each coding olympiad works, who it is for, and how to prepare. From BuzzyBrains Academy, Pune.',
-    url: 'https://buzzybrainsacademy.com/coding-olympiads',
+    url: 'https://www.buzzybrainsacademy.com/coding-olympiads',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'Coding Olympiads Guide - BuzzyBrains Academy',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     title: 'Coding Olympiads: The Complete Indian and International Guide',
     description:
       'ZIO, ZCO, INOI, IOI, USACO, APIO, IOAI and more — how each coding olympiad works and how to prepare.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

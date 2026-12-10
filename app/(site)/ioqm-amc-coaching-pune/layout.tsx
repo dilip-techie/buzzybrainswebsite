@@ -8,16 +8,16 @@ export const metadata: Metadata = {
   description:
     'Elite IOQM, AMC 8 and AMC 10 olympiad coaching in Pune. IIT-alumni mentors, batches capped at 12, weekly timed mocks in the real exam format.',
   keywords: 'IOQM coaching Pune, AMC 8 coaching Pune, AMC 10 coaching Pune, math olympiad classes Pune, IOQM classes, AMC coaching India, olympiad coaching institute Pune',
-  alternates: { canonical: 'https://buzzybrainsacademy.com/ioqm-amc-coaching-pune' },
+  alternates: { canonical: 'https://www.buzzybrainsacademy.com/ioqm-amc-coaching-pune' },
   openGraph: {
     title: 'IOQM, AMC 8 & AMC 10 Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Elite IOQM, AMC 8 and AMC 10 olympiad coaching in Pune. IIT-alumni mentors, batches capped at 12, weekly timed mocks in the real exam format.',
-    url: 'https://buzzybrainsacademy.com/ioqm-amc-coaching-pune',
+    url: 'https://www.buzzybrainsacademy.com/ioqm-amc-coaching-pune',
     siteName: 'BuzzyBrains Academy',
     type: 'website',
     images: [
       {
-        url: 'https://buzzybrainsacademy.com/images/buzzybrains_social.jpg',
+        url: 'https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg',
         width: 1200,
         height: 630,
         alt: 'IOQM, AMC 8 & AMC 10 Coaching in Pune - BuzzyBrains Academy',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'IOQM, AMC 8 & AMC 10 Coaching in Pune | BuzzyBrains Academy',
     description: 'IITian Mentorship. Elite IOQM, AMC 8 and AMC 10 olympiad coaching in Pune. IIT-alumni mentors, batches capped at 12, weekly timed mocks in the real exam format.',
-    images: ['https://buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
+    images: ['https://www.buzzybrainsacademy.com/images/buzzybrains_social.jpg'],
   },
 };
 

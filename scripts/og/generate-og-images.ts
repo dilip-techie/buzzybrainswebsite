@@ -1,6 +1,6 @@
 /**
  * Generates Open Graph share-card PNGs for every BuzzyBrains Academy blog
- * post AND every blog category page.
+ * post, every blog category page and the engineering coaching pages.
  *
  * Usage:
  *   npx tsx scripts/og/generate-og-images.ts            # generate missing only
@@ -9,12 +9,14 @@
  * Output:
  *   public/images/og/{slug}.png                 (1200x630, per post)
  *   public/images/og/category-{category}.png     (1200x630, per category)
+ *   public/images/og/engineering-coaching*.png   (1200x630, hub + per country)
  */
 import fs from 'fs';
 import path from 'path';
 import { chromium } from 'playwright';
 import { BLOG_POSTS, CATEGORY_LABELS, type BlogCategory } from '../../app/(site)/blog/_data/posts';
 import { CATEGORY_CONTENT } from '../../app/(site)/blog/_data/categoryContent';
+import { ENGINEERING_COUNTRIES } from '../../lib/engineering/countries';
 import { renderOgHtml } from './template';
 
 const OUT_DIR = path.join(__dirname, '..', '..', 'public', 'images', 'og');
@@ -84,6 +86,34 @@ async function main() {
     } catch (err) {
       console.error(`Failed to render ${slug}:`, err);
       rows.push({ title: content.h1, slug, category: categoryLabel, path: relPath, dimensions: `${WIDTH}x${HEIGHT}`, status: 'failed' });
+    }
+  }
+
+  const engineeringCards = [
+    { slug: 'engineering-coaching', title: 'Engineering Maths, Mechanics, Python & AI' },
+    ...ENGINEERING_COUNTRIES.map((c) => ({
+      slug: `engineering-coaching-${c.slug}`,
+      title: `Online Engineering Tutoring ${c.inName}`,
+    })),
+  ];
+  for (const card of engineeringCards) {
+    const outPath = path.join(OUT_DIR, `${card.slug}.png`);
+    const row = { title: card.title, slug: card.slug, category: 'Engineering Coaching', path: `/images/og/${card.slug}.png`, dimensions: `${WIDTH}x${HEIGHT}` };
+
+    if (!FORCE && fs.existsSync(outPath)) {
+      rows.push({ ...row, status: 'skipped' });
+      continue;
+    }
+
+    try {
+      const html = renderOgHtml({ title: card.title, category: row.category, width: WIDTH, height: HEIGHT });
+      await page.setContent(html, { waitUntil: 'networkidle' });
+      await page.evaluate(async () => { await document.fonts.ready; });
+      await page.screenshot({ path: outPath, type: 'png' });
+      rows.push({ ...row, status: 'created' });
+    } catch (err) {
+      console.error(`Failed to render ${card.slug}:`, err);
+      rows.push({ ...row, status: 'failed' });
     }
   }
 
