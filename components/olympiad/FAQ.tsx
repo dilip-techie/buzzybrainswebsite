@@ -4,7 +4,13 @@ import { useState } from 'react';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { faqs as defaultFaqs } from '@/lib/olympiad/data';
 
-export default function FAQ({ faqs = defaultFaqs }: { faqs?: { q: string; a: string }[] }) {
+export default function FAQ({
+  faqs = defaultFaqs,
+  title = 'Questions parents ask before enrolling.',
+}: {
+  faqs?: { q: string; a: string }[];
+  title?: string;
+}) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -16,7 +22,7 @@ export default function FAQ({ faqs = defaultFaqs }: { faqs?: { q: string; a: str
               <HelpCircle size={12} /> FAQ
             </span>
             <h2 className="mt-5 text-balance text-[34px] font-extrabold leading-tight text-oly-ink sm:text-[42px]">
-              Questions parents ask before enrolling.
+              {title}
             </h2>
             <p className="mt-4 text-[15.5px] leading-relaxed text-oly-ink/60">
               Can&apos;t find what you&apos;re looking for? Message us on WhatsApp and
