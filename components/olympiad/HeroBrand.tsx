@@ -21,6 +21,7 @@ export default function HeroBrand({
   secondaryLabel,
   proofText,
   visual,
+  elite = true,
 }: {
   badges: string[];
   titleLines: string[];
@@ -32,8 +33,11 @@ export default function HeroBrand({
   ctaLabel?: string;
   secondaryHref: string;
   secondaryLabel: string;
-  proofText: ReactNode;
+  proofText?: ReactNode;
   visual: ReactNode;
+  /** Set false on pages that are not part of the school-age Elite programme: hides the
+   * Elite crest, the 80%-marks admission line and the parent-rating block. */
+  elite?: boolean;
 }) {
   const heroRef = useRef<HTMLElement>(null);
 
@@ -74,7 +78,7 @@ export default function HeroBrand({
 
       <div className="container hero-grid">
         <div className="hero-copy">
-          <span className="elite-crest"><span className="elite-crest-mark" aria-hidden="true">♛</span> BuzzyBrains Elite</span>
+          {elite && <span className="elite-crest"><span className="elite-crest-mark" aria-hidden="true">♛</span> BuzzyBrains Elite</span>}
           <div className="hero-badges">
             {badges.map((b) => (
               <span key={b} className={`eyebrow ${badges.indexOf(b) === 0 ? 'eyebrow-highlight' : 'eyebrow-location'}`}>{b}</span>
@@ -95,10 +99,12 @@ export default function HeroBrand({
             )}
           </h1>
           <p className="lede">{lede}</p>
-          <p className="elite-merit">
-            <strong>Selective admission by merit.</strong> A minimum of{' '}
-            <span className="elite-merit-req">80% marks is required to apply</span>. Only 12 seats per batch, so apply early to secure your place.
-          </p>
+          {elite && (
+            <p className="elite-merit">
+              <strong>Selective admission by merit.</strong> A minimum of{' '}
+              <span className="elite-merit-req">80% marks is required to apply</span>. Only 12 seats per batch, so apply early to secure your place.
+            </p>
+          )}
           <div className="hero-chips">
             {chips.map((c) => (
               <span key={c.label} className="chip">
@@ -113,15 +119,17 @@ export default function HeroBrand({
             </a>
             <Link prefetch={false} href={secondaryHref} className="btn btn-ghost">{secondaryLabel}</Link>
           </div>
-          <div className="hero-proof">
-            <div className="avatars" aria-hidden="true">
-              <span style={{ background: '#2563EB' }}>A</span><span style={{ background: '#7C3AED' }}>S</span><span style={{ background: '#F59E0B' }}>R</span><span style={{ background: '#10B981' }}>K</span>
+          {elite && (
+            <div className="hero-proof">
+              <div className="avatars" aria-hidden="true">
+                <span style={{ background: '#2563EB' }}>A</span><span style={{ background: '#7C3AED' }}>S</span><span style={{ background: '#F59E0B' }}>R</span><span style={{ background: '#10B981' }}>K</span>
+              </div>
+              <div>
+                <span className="stars" aria-label="Rated highly by parents">★★★★★</span><br />
+                {proofText}
+              </div>
             </div>
-            <div>
-              <span className="stars" aria-label="Rated highly by parents">★★★★★</span><br />
-              {proofText}
-            </div>
-          </div>
+          )}
         </div>
 
         <div className="hero-visual">

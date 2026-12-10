@@ -1,7 +1,7 @@
 import {
   ArrowUpRight, CheckCircle2, type LucideIcon,
   Hash, Calculator, Compass, Grid3x3, Medal, ListChecks, Rabbit,
-  FlaskConical, Leaf, BookOpen, Globe, Briefcase, PiggyBank, TrendingUp,
+  FlaskConical, Leaf, BookOpen, Globe, Briefcase, PiggyBank, TrendingUp, Cog, Cpu,
   Atom, Award, Star, Microscope, Sparkles, Zap, Landmark, Trophy, Globe2,
 } from 'lucide-react';
 import type { Track } from '@/lib/olympiad/data';
@@ -20,6 +20,10 @@ const TRACK_ICONS: Record<string, LucideIcon> = {
   nmtc: Award,
   amc: ListChecks,
   kangaroo: Rabbit,
+  'eng-maths': Calculator,
+  'eng-mechanics': Cog,
+  'eng-python-ai': Cpu,
+  'eng-physics': Atom,
   wmi: Globe2,
   sasmo: Compass,
   ukmt: Landmark,
@@ -57,6 +61,7 @@ export default function TrackGrid({
   subtitle,
   tracks,
   ctaHref = '#oly-lead-form',
+  columns = 'sm:grid-cols-2 lg:grid-cols-3',
 }: {
   id: string;
   icon: LucideIcon;
@@ -65,6 +70,8 @@ export default function TrackGrid({
   subtitle: string;
   tracks: Track[];
   ctaHref?: string;
+  /** Tailwind grid-column classes, e.g. for a set of four cards. */
+  columns?: string;
 }) {
   return (
     <section id={id} className="oly-section">
@@ -77,7 +84,7 @@ export default function TrackGrid({
           <p className="mt-4 text-[16px] leading-relaxed text-oly-ink/60">{subtitle}</p>
         </div>
 
-        <div className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+        <div className={`mt-14 grid gap-7 ${columns}`}>
           {tracks.map((t, i) => {
             const c = colorMap[t.color];
             const TrackIcon =

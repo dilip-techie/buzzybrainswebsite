@@ -124,6 +124,7 @@ const PROGRAMS_MEGA_MENU: MegaMenuGroup[] = [
       { href: '/12th-board-pcm', label: 'IIT-JEE (Grades 9–12)' },
       { href: '/12th-board-pcb', label: 'NEET (Grades 9–12)' },
       { href: '/bitsat-exam', label: 'BITSAT (Grades 11–12)' },
+      { href: '/engineering-coaching', label: 'Engineering Coaching (College)' },
       { href: '/gate-exam', label: 'GATE (Engineering Grads)' },
       { href: '/engineering-maths-coaching', label: 'Engineering Maths (B.Tech)' },
     ],
