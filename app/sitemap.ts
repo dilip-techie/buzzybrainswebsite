@@ -44,6 +44,7 @@ const routes: { path: string; changeFrequency: ChangeFreq; priority: number }[] 
   { path: '/12th-board-pcm', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/12th-board-pcb', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/bitsat-exam', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/engineering-coaching', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/gate-exam', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/engineering-maths-coaching', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/mht-cet-crash-course-pune', changeFrequency: 'weekly', priority: 0.85 },

@@ -51,6 +51,7 @@ const SECTIONS: SiteSection[] = [
       { href: '/12th-board-pcm', label: 'IIT-JEE Coaching' },
       { href: '/12th-board-pcb', label: 'NEET Coaching' },
       { href: '/bitsat-exam', label: 'BITSAT Coaching' },
+      { href: '/engineering-coaching', label: 'Engineering Coaching' },
       { href: '/gate-exam', label: 'GATE Coaching' },
       { href: '/engineering-maths-coaching', label: 'Engineering Maths Coaching' },
       { href: '/commerce-tuitions', label: 'BuzzyBrains Commerce Tuitions' },
