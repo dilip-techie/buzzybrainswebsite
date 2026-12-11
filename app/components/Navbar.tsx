@@ -214,6 +214,14 @@ const STRIP_MESSAGES: { text: string; live?: boolean; isNew?: boolean; href: str
   { text: '📍 Available Near Amanora Mall, Pune', href: 'https://maps.app.goo.gl/gANY66SQFDgVajtf8', external: true },
 ];
 
+// Shorter strip used only on the /beta home page preview: the two or three
+// current offers instead of the full list.
+const BETA_STRIP_MESSAGES: typeof STRIP_MESSAGES = [
+  { text: 'Now admitting: Elite Foundation, Grades 6–10 · 12 seats', href: '/foundation', isNew: true },
+  { text: 'IOQM 2027 batch open', href: '/ioqm-coaching-pune' },
+  { text: 'Board exam test series · from ₹19,999', href: '/test-series' },
+];
+
 // Seconds of scroll per message. The track length grows with the number of messages, so tying the
 // duration to the count keeps the ticker at a steady, readable speed (about 57px/s) as messages change.
 const STRIP_SECONDS_PER_MESSAGE = 8;
@@ -226,6 +234,7 @@ export default function Navbar() {
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [stripPaused, setStripPaused] = useState(false);
   const pathname = usePathname();
+  const stripMessages = pathname === '/beta' ? BETA_STRIP_MESSAGES : STRIP_MESSAGES;
 
   // The top strip persists across client-side route changes, so a stationary
   // cursor left over a just-clicked link keeps CSS :hover true on the new
@@ -266,9 +275,9 @@ export default function Navbar() {
       >
         <div
           className={`top-strip-track${stripPaused ? ' is-paused' : ''}`}
-          style={{ animationDuration: `${STRIP_MESSAGES.length * STRIP_SECONDS_PER_MESSAGE}s` }}
+          style={{ animationDuration: `${stripMessages.length * STRIP_SECONDS_PER_MESSAGE}s` }}
         >
-          {STRIP_MESSAGES.map((msg, i) =>
+          {stripMessages.map((msg, i) =>
             msg.external ? (
               <a key={`a-${i}`} href={msg.href} target="_blank" rel="noopener noreferrer" className="top-strip-item">
                 {msg.live && <i className="strip-live-dot" aria-hidden="true" />}
@@ -283,7 +292,7 @@ export default function Navbar() {
               </Link>
             )
           )}
-          {STRIP_MESSAGES.map((msg, i) =>
+          {stripMessages.map((msg, i) =>
             msg.external ? (
               <a key={`b-${i}`} href={msg.href} target="_blank" rel="noopener noreferrer" className="top-strip-item" aria-hidden="true" tabIndex={-1}>
                 {msg.live && <i className="strip-live-dot" aria-hidden="true" />}
