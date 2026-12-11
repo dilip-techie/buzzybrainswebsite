@@ -1,12 +1,12 @@
 /** International (USA, Canada, Singapore, Australia) pricing. One source of
  * truth for the four country pages. All prices are in US dollars.
  *
- * Packages are one-to-one live online classes, 40 to 50 classes each.
+ * Packages are one-to-one live online classes, 40 classes each.
  * The inaugural offer is 20% off every program, available until 31 December 2026. */
 export const CURRENCY = 'USD';
 export const INAUGURAL_DISCOUNT_PCT = 20;
 export const OFFER_END = '31 December 2026';
-export const PACKAGE_CLASSES = '40 to 50 one-to-one classes';
+export const PACKAGE_CLASSES = '40 one-to-one classes';
 
 export interface PriceRow {
   program: string;
