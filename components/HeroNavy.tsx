@@ -19,7 +19,7 @@ const RESULTS = [
   { value: '42/45', label: 'IB Diploma' },
 ];
 
-/** Home-page hero: navy first screen with a rotating offer bar, 2026 results and founder line. */
+/** Home-page hero: first screen, light or navy with the site theme, with a rotating offer bar, 2026 results and founder line. */
 export default function HeroNavy() {
   const [cur, setCur] = useState(0);
 
