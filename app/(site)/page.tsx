@@ -2,9 +2,9 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
+import { useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
 import { FaqJsonLd } from '../components/JsonLd';
-import ElitePromoBanner from '@/components/ElitePromoBanner';
+import HeroNavy from '@/components/HeroNavy';
 import { HOME_RESULTS } from './_home-results';
 
 const HOME_FAQS = [
@@ -333,13 +333,11 @@ const FIELD_ERRORS: Partial<Record<keyof FormState, string>> = {
 };
 
 export default function HomePage() {
-  const heroRef = useRef<HTMLElement>(null);
   const [formData, setFormData] = useState<FormState>(INITIAL_FORM);
   const [invalidFields, setInvalidFields] = useState<Partial<Record<keyof FormState, boolean>>>({});
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
-  const [playVideo, setPlayVideo] = useState(false);
 
   useEffect(() => {
     // Scroll-reveal (.reveal → .in) is handled globally by RevealObserver in
@@ -368,30 +366,6 @@ export default function HomePage() {
     document.querySelectorAll('.count').forEach((el) => counterIo.observe(el));
 
     return () => counterIo.disconnect();
-  }, []);
-
-  useEffect(() => {
-    const hero = heroRef.current;
-    if (!hero) return;
-
-    const handleMove = (e: MouseEvent) => {
-      const rect = hero.getBoundingClientRect();
-      const x = ((e.clientX - rect.left) / rect.width) * 100;
-      const y = ((e.clientY - rect.top) / rect.height) * 100;
-      hero.style.setProperty('--mx', `${x}%`);
-      hero.style.setProperty('--my', `${y}%`);
-    };
-    const handleEnter = () => hero.classList.add('spotlight-on');
-    const handleLeave = () => hero.classList.remove('spotlight-on');
-
-    hero.addEventListener('mousemove', handleMove);
-    hero.addEventListener('mouseenter', handleEnter);
-    hero.addEventListener('mouseleave', handleLeave);
-    return () => {
-      hero.removeEventListener('mousemove', handleMove);
-      hero.removeEventListener('mouseenter', handleEnter);
-      hero.removeEventListener('mouseleave', handleLeave);
-    };
   }, []);
 
   const validateField = (name: keyof FormState, value: string) => {
@@ -464,165 +438,7 @@ export default function HomePage() {
 
   return (
     <main className="bb-landing" id="top">
-      <ElitePromoBanner />
-      {/* ============ HERO ============ */}
-      <section className="hero" ref={heroRef}>
-        <div className="eq-field" aria-hidden="true">
-          <span className="eq" style={{ top: '14%', left: '5%', fontSize: 26, ['--rot' as string]: '-8deg' }}>E = mc²</span>
-          <span className="eq amber" style={{ top: '26%', left: '44%', fontSize: 20, ['--rot' as string]: '6deg', animationDelay: '2s' }}>∫ f(x) dx</span>
-          <span className="eq" style={{ top: '64%', left: '3%', fontSize: 22, ['--rot' as string]: '4deg', animationDelay: '4s' }}>a² + b² = c²</span>
-          <span className="eq green" style={{ top: '8%', left: '70%', fontSize: 24, ['--rot' as string]: '-5deg', animationDelay: '1s' }}>π ≈ 3.14159</span>
-          <span className="eq" style={{ top: '80%', left: '56%', fontSize: 20, ['--rot' as string]: '7deg', animationDelay: '3s' }}>F = ma</span>
-          <span className="eq amber" style={{ top: '48%', left: '90%', fontSize: 22, ['--rot' as string]: '-6deg', animationDelay: '5s' }}>H₂O</span>
-          <span className="eq green" style={{ top: '88%', left: '24%', fontSize: 19, ['--rot' as string]: '5deg', animationDelay: '2.5s' }}>Δx · Δp ≥ ħ/2</span>
-          <span className="eq" style={{ top: '38%', left: '26%', fontSize: 18, ['--rot' as string]: '-4deg', animationDelay: '6s' }}>√(x² + y²)</span>
-        </div>
-
-        <div className="container hero-grid">
-          <div className="hero-copy">
-            <div className="hero-badges">
-              <span className="eyebrow eyebrow-highlight">⭐ Pune&apos;s Premium IIT-Led Coaching Institute</span>
-              <span className="eyebrow eyebrow-location">📍 Near Amanora Mall, Pune</span>
-            </div>
-            <h1>
-              Learn Smarter.<br />Dream Bigger.<br /><span className="grad">Achieve More.</span>
-              <span className="hero-tagline-sub">🎓 <span className="hero-tagline-sub-text">With IITian Mentorship.</span></span>
-            </h1>
-            <p className="lede">Premium coaching where curiosity meets technology and academic excellence — built for young minds who want to go far.</p>
-            <div className="hero-chips">
-              {PROGRAMS.map((program) => (
-                <Link prefetch={false} key={program.id} href={`/#${program.id}`} className="chip chip-link">
-                  <i className="dot" style={{ background: `rgb(${program.glow})` }} /> {program.title}
-                </Link>
-              ))}
-            </div>
-            <div className="hero-ctas">
-              <Link prefetch={false} href="/#contact" className="btn btn-primary">Book Free Demo
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-              </Link>
-              <Link prefetch={false} href="/#programs" className="btn btn-ghost">Explore Programs</Link>
-            </div>
-            <div className="hero-proof">
-              <div className="avatars" aria-hidden="true">
-                <span style={{ background: '#2563EB' }}>A</span><span style={{ background: '#7C3AED' }}>S</span><span style={{ background: '#F59E0B' }}>R</span><span style={{ background: '#10B981' }}>K</span>
-              </div>
-              <div>
-                <span className="stars" aria-label="Rated highly by parents">★★★★★</span><br />
-                Trusted by <strong>150+ families</strong> across Pune
-              </div>
-            </div>
-          </div>
-
-          <div className="hero-visual">
-            <div className="hero-visual-flex">
-              <div className="board" role="img" aria-label="Illustration of a digital classroom with a teacher, smart board, and students learning with tablets, AI, science and coding">
-                <div className="board-top">
-                  <div className="board-dots" aria-hidden="true"><i style={{ background: '#EF4444' }} /><i style={{ background: '#F59E0B' }} /><i style={{ background: '#10B981' }} /></div>
-                  <span className="board-tag">Live · Smart Class</span>
-                </div>
-                <svg className="lesson" viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0" stopColor="#16233F" /><stop offset="1" stopColor="#0F1B33" />
-                    </linearGradient>
-                    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0" stopColor="#1D4ED8" /><stop offset="1" stopColor="#7C3AED" />
-                    </linearGradient>
-                  </defs>
-                  <rect width="520" height="340" rx="16" fill="url(#bgGrad)" />
-                  <rect x="40" y="34" width="290" height="170" rx="14" fill="url(#screenGrad)" opacity="0.92" />
-                  <rect x="40" y="34" width="290" height="170" rx="14" fill="none" stroke="#93C5FD" strokeOpacity="0.35" strokeWidth="1.5" />
-                  <polyline points="66,176 110,132 150,150 196,96 240,116 292,64" fill="none" stroke="#FBBF24" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-                  <circle cx="292" cy="64" r="7" fill="#FBBF24" />
-                  <text x="66" y="70" fontFamily="Manrope,sans-serif" fontWeight="700" fontSize="17" fill="#E0EAFF">y = f(x)</text>
-                  <text x="234" y="188" fontFamily="Manrope,sans-serif" fontWeight="700" fontSize="13" fill="#BBD3FF" opacity="0.85">score →</text>
-                  <circle cx="415" cy="72" r="30" fill="#1E3A8A" />
-                  <ellipse cx="415" cy="72" rx="46" ry="12" fill="none" stroke="#F59E0B" strokeWidth="3" transform="rotate(-18 415 72)" />
-                  <circle cx="404" cy="64" r="5" fill="#93C5FD" opacity="0.8" />
-                  <path d="M468 132 l14 -26 14 26 -8 4 v14 h-12 v-14 z" fill="#F8FAFC" transform="rotate(24 482 122)" />
-                  <path d="M480 152 q4 12 -2 20 q-2 -10 -8 -14 z" fill="#F59E0B" transform="rotate(24 476 158)" />
-                  <g transform="translate(392 178)">
-                    <ellipse rx="34" ry="13" fill="none" stroke="#34D399" strokeWidth="2.5" />
-                    <ellipse rx="34" ry="13" fill="none" stroke="#34D399" strokeWidth="2.5" transform="rotate(60)" />
-                    <ellipse rx="34" ry="13" fill="none" stroke="#34D399" strokeWidth="2.5" transform="rotate(120)" />
-                    <circle r="6" fill="#34D399" />
-                  </g>
-                  <circle cx="72" cy="242" r="17" fill="#FBBF24" />
-                  <path d="M48 302 q0 -38 24 -38 q24 0 24 38 z" fill="#2563EB" />
-                  <rect x="90" y="252" width="5" height="42" rx="2.5" fill="#94A3B8" />
-                  <g>
-                    <circle cx="190" cy="258" r="14" fill="#F8B4B4" />
-                    <path d="M170 306 q0 -30 20 -30 q20 0 20 30 z" fill="#10B981" />
-                    <rect x="176" y="284" width="28" height="18" rx="3" fill="#0EA5E9" stroke="#E0F2FE" strokeWidth="1.5" />
-                  </g>
-                  <g>
-                    <circle cx="268" cy="258" r="14" fill="#FDE68A" />
-                    <path d="M248 306 q0 -30 20 -30 q20 0 20 30 z" fill="#7C3AED" />
-                    <rect x="254" y="284" width="28" height="18" rx="3" fill="#F59E0B" stroke="#FEF3C7" strokeWidth="1.5" />
-                  </g>
-                  <g>
-                    <circle cx="346" cy="258" r="14" fill="#FCA5A5" />
-                    <path d="M326 306 q0 -30 20 -30 q20 0 20 30 z" fill="#2563EB" />
-                    <rect x="332" y="284" width="28" height="18" rx="3" fill="#34D399" stroke="#D1FAE5" strokeWidth="1.5" />
-                  </g>
-                  <rect x="404" y="222" width="94" height="70" rx="10" fill="#0B1120" stroke="#334155" strokeWidth="1.5" />
-                  <rect x="414" y="236" width="52" height="6" rx="3" fill="#60A5FA" />
-                  <rect x="414" y="250" width="70" height="6" rx="3" fill="#F59E0B" />
-                  <rect x="414" y="264" width="40" height="6" rx="3" fill="#34D399" />
-                  <text x="418" y="286" fontFamily="monospace" fontSize="10" fill="#64748B">&lt;/&gt; code</text>
-                </svg>
-              </div>
-
-              <div className="phone-container">
-                {!playVideo ? (
-                  <div className="video-thumbnail-wrapper" onClick={() => setPlayVideo(true)} role="button" aria-label="Play video">
-                    <Image
-                      src="/images/oardefault.avif"
-                      alt="BuzzyBrains Academy video introduction thumbnail"
-                      fill
-                      sizes="340px"
-                      className="video-thumbnail"
-                    />
-                    <div className="custom-play-btn" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M8 5v14l11-7z" />
-                      </svg>
-                    </div>
-                  </div>
-                ) : (
-                  <iframe
-                    src="https://www.youtube.com/embed/oDdeTp54_7M?autoplay=1&rel=0&modestbranding=1"
-                    title="BuzzyBrains Academy Video Introduction"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowFullScreen
-                  ></iframe>
-                )}
-              </div>
-            </div>
-
-            <div className="float-card float-card-highlight fc-1">
-              <span className="fc-icon" style={{ background: 'rgba(96,165,250,.28)' }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3a6 6 0 0 1 6 6c0 2-1 3.6-2.4 4.8L15 15h-6l-.6-1.2A6 6 0 0 1 12 3z" /><path d="M9 18h6M10 21h4" /></svg>
-              </span>
-              <div>
-                <b>Personalized Attention for Every Student</b>
-              </div>
-            </div>
-            <div className="float-card fc-2">
-              <span className="fc-icon" style={{ background: 'linear-gradient(135deg,#10B981,#059669)' }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 17l6-6 4 4 8-8" /><path d="M14 7h7v7" /></svg>
-              </span>
-              <div><b>Steady Score Growth</b><small>Tracked every month</small></div>
-            </div>
-            <div className="float-card fc-3">
-              <span className="fc-icon" style={{ background: 'linear-gradient(135deg,#F59E0B,#D97706)' }}>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="5" /><path d="M9 13l-1.5 8L12 18l4.5 3L15 13" /></svg>
-              </span>
-              <div><b>Max 12 / Batch</b><small>Truly personal mentoring</small></div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <HeroNavy />
 
       {/* ============ TRUSTED OUTCOMES ============ */}
       <section className="bb-section" style={{ paddingTop: 0 }}>
