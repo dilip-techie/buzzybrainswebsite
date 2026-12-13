@@ -223,7 +223,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [openMobileGroupsMenu, setOpenMobileGroupsMenu] = useState<string | null>(null);
   const [openMobileSimpleMenu, setOpenMobileSimpleMenu] = useState<string | null>(null);
-  const [theme, setTheme] = useState<'light' | 'dark'>('light');
+  const [theme, setTheme] = useState<'light' | 'dark'>('dark');
   const [stripPaused, setStripPaused] = useState(false);
   const pathname = usePathname();
   const stripMessages = STRIP_MESSAGES;
@@ -238,7 +238,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const current = document.documentElement.getAttribute('data-theme');
-    setTheme(current === 'dark' ? 'dark' : 'light');
+    setTheme(current === 'light' ? 'light' : 'dark');
 
     const onScroll = () => setScrolled(window.scrollY > 10);
     onScroll();
