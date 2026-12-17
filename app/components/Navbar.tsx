@@ -236,10 +236,23 @@ export default function Navbar() {
     setStripPaused(false);
   }, [pathname]);
 
+  // The home page is dark only. Leaving it restores the visitor's saved theme
+  // (dark by default), which the toggle on other pages still controls.
+  const darkOnly = pathname === '/';
   useEffect(() => {
-    const current = document.documentElement.getAttribute('data-theme');
-    setTheme(current === 'light' ? 'light' : 'dark');
+    let next: 'light' | 'dark' = 'dark';
+    if (!darkOnly) {
+      let stored: string | null = null;
+      try {
+        stored = localStorage.getItem('bb-theme');
+      } catch {}
+      if (stored === 'light') next = 'light';
+    }
+    document.documentElement.setAttribute('data-theme', next);
+    setTheme(next);
+  }, [darkOnly]);
 
+  useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -372,18 +385,20 @@ export default function Navbar() {
             </ul>
           </nav>
           <div className="nav-actions">
-            <button className="theme-toggle" onClick={toggleTheme} aria-label="Toggle dark mode">
-              {theme === 'dark' ? (
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" />
-                </svg>
-              ) : (
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
-                  <circle cx="12" cy="12" r="4" />
-                  <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-                </svg>
-              )}
-            </button>
+            {!darkOnly && (
+              <button className="theme-toggle" onClick={toggleTheme} aria-label="Toggle dark mode">
+                {theme === 'dark' ? (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z" />
+                  </svg>
+                ) : (
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                    <circle cx="12" cy="12" r="4" />
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+                  </svg>
+                )}
+              </button>
+            )}
             <Link prefetch={false} href="/#contact" className="btn btn-primary nav-cta">Book Free Demo</Link>
             <button
               className="hamburger"

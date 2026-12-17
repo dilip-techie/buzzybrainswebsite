@@ -72,7 +72,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${manrope.variable} ${inter.variable}`} suppressHydrationWarning>
       <head>
         <Script
           async
@@ -95,7 +95,7 @@ export default function RootLayout({
           <style>{'.reveal{opacity:1!important;transform:none!important}'}</style>
         </noscript>
       </head>
-      <body className={`${manrope.variable} ${inter.variable} antialiased`}>
+      <body className="antialiased">
         {children}
         <SpeedInsights />
       </body>

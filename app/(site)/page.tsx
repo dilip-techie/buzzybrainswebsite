@@ -579,9 +579,14 @@ export default function HomePage() {
             {REVIEWS.map((review, i) => (
               <article className="review-card reveal" data-delay={String((i % 3) + 1)} key={review.name}>
                 <div className="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
-                <p>&quot;{review.text}&quot;</p>
-                <strong>{review.name}</strong>
-                <small>Parent Review</small>
+                <blockquote>{review.text}</blockquote>
+                <div className="review-author">
+                  <span className="review-avatar" aria-hidden="true">{review.name.split(' ').map((part) => part[0]).join('')}</span>
+                  <div>
+                    <strong>{review.name}</strong>
+                    <small>Parent Review</small>
+                  </div>
+                </div>
               </article>
             ))}
           </div>

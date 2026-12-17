@@ -10,7 +10,9 @@ const themeInitScript = `
 (function(){
   try {
     var stored = localStorage.getItem('bb-theme');
-    var theme = (stored === 'light' || stored === 'dark')
+    // The home page is dark only; other pages follow the visitor's choice.
+    var theme = location.pathname === '/' ? 'dark'
+      : (stored === 'light' || stored === 'dark')
       ? stored
       : 'dark';
     document.documentElement.setAttribute('data-theme', theme);
