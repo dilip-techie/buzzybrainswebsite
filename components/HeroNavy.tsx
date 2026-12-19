@@ -56,7 +56,7 @@ export default function HeroNavy() {
             NEAR AMANORA MALL, PUNE
           </div>
           <h1 className={`${s.h1} ${playfair.className}`}>
-            Coaching led by an IIT Kanpur and IIM Ahmedabad alumnus, <span className={s.accent}>in batches of just 12.</span>
+            Coaching led by an IIT Kanpur and IIMA alumnus, <span className={s.accent}>in batches of just 12.</span>
           </h1>
           <p className={s.lede}>Maths, Science and exam coaching for Grades 4–12, across CBSE, ICSE, IGCSE, IB, Olympiads, JEE and NEET.</p>
           <div className={s.ctas}>
@@ -87,7 +87,7 @@ export default function HeroNavy() {
             <span className={`${s.avatar} ${playfair.className}`} aria-hidden="true">DS</span>
             <div>
               <span className={s.founderName}>Founded and led by Dilip Sir</span>
-              <span className={s.founderCred}>B.Tech IIT Kanpur (AIR 401) · MBA IIM Ahmedabad · 25+ years teaching Maths and Physics</span>
+              <span className={s.founderCred}>B.Tech IIT Kanpur (AIR 401) · MBA IIMA · 25+ years teaching Maths and Physics</span>
             </div>
           </div>
         </div>
