@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { FaqJsonLd } from '@/app/components/JsonLd';
 import CtaModal from '@/components/CtaModal';
+import FeaturedResult from '@/components/results/FeaturedResult';
 
 const FAQS = [
   {
@@ -80,6 +81,13 @@ export default function AchievementsPage() {
 
   return (
     <main className="bb-landing bb-page-shell">
+      {/* ============ LATEST RESULT ============ */}
+      <section className="bb-section" style={{ paddingTop: 140, paddingBottom: 0 }} aria-label="Latest result">
+        <div className="container">
+          <FeaturedResult />
+        </div>
+      </section>
+
       {/* ============ HERO ============ */}
       <section className="hero">
         <div className="container center">

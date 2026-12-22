@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { useEffect, useState, type ChangeEvent, type FormEvent } from 'react';
 import { FaqJsonLd } from '../components/JsonLd';
 import HeroNavy from '@/components/HeroNavy';
+import ResultPopup from '@/components/results/ResultPopup';
 import { HOME_RESULTS } from './_home-results';
 
 const HOME_FAQS = [
@@ -438,6 +439,7 @@ export default function HomePage() {
 
   return (
     <main className="bb-landing" id="top">
+      <ResultPopup />
       <HeroNavy />
 
       {/* ============ TRUSTED OUTCOMES ============ */}
