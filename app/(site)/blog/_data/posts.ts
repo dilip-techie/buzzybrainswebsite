@@ -14,6 +14,7 @@ import { CHRIST_BBA_POSTS } from './posts-christ-bba';
 import { COMPUTING_ADVANTAGE_POSTS } from './posts-computing-advantages';
 import { ENTRANCE_UNIVERSITY_POSTS } from './posts-entrance-universities';
 import { COUNTRY_POSTS } from './posts-by-country';
+import { JUNIOR_OLYMPIAD_PREP_POSTS } from './posts-junior-olympiad-prep';
 
 export type BlogBlock =
   | { kind: 'p'; text: string }
@@ -51653,6 +51654,7 @@ export const BLOG_POSTS: BlogPost[] = [
   ...COMPUTING_ADVANTAGE_POSTS,
   ...ENTRANCE_UNIVERSITY_POSTS,
   ...COUNTRY_POSTS,
+  ...JUNIOR_OLYMPIAD_PREP_POSTS,
   {
     slug: "best-courses-after-12th-commerce-complete-guide",
     title: "Best Courses After 12th Commerce: A Complete Guide for Students and Parents",

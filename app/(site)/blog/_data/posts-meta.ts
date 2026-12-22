@@ -5479,6 +5479,126 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     readingMinutes: 3
   },
   {
+    slug: "how-to-prepare-for-homi-bhabha-exam-std-6-and-9",
+    title: "How to Prepare for the Homi Bhabha Exam (Std 6 and Std 9)",
+    description: "The four stages of the Dr. Homi Bhabha Balvaidnyanik competition, what each one tests and a simple preparation plan for Std 6 and Std 9 students.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "homi-bhabha-written-round-preparation",
+    title: "Homi Bhabha Written Round: How to Prepare for the 100-Question Paper",
+    description: "What to study for the Homi Bhabha written test, how the Std 6 syllabus is weighted, and how to manage 100 questions in 90 minutes.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "homi-bhabha-practical-round-preparation",
+    title: "Homi Bhabha Practical Round: How to Prepare for the Experiments",
+    description: "Cleared the Homi Bhabha written test? How Std 6 and Std 9 students can prepare for the practical round: apparatus, observation, recording and calm habits.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "homi-bhabha-action-research-project-guide",
+    title: "Homi Bhabha Action Research Project: A Step-by-Step Guide",
+    description: "How to choose a topic, plan an investigation, collect honest data and write the report for the Homi Bhabha action research project.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "homi-bhabha-interview-preparation",
+    title: "Homi Bhabha Interview: How to Prepare With Confidence",
+    description: "Common kinds of questions in the Homi Bhabha project and general interviews, how to answer them and how to practise at home.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "how-to-prepare-for-nsejs-month-by-month-plan",
+    title: "How to Prepare for NSEJS: A Month-by-Month Plan",
+    description: "A practical preparation calendar for the National Standard Examination in Junior Science, from the first concepts in January to the late-November paper.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "nsejs-exam-pattern-and-marking-strategy",
+    title: "NSEJS Exam Pattern and Marking: How to Attempt the Paper",
+    description: "NSEJS has 48 single-correct questions with negative marking and 12 multi-correct questions without it. How to divide 120 minutes and decide what to attempt.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "nsejs-physics-chemistry-biology-preparation",
+    title: "NSEJS Physics, Chemistry and Biology: How to Prepare Each Subject",
+    description: "IAPT gives the three sciences equal emphasis in NSEJS. A subject-wise approach with priority topics and study habits for each.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "nsejs-beyond-ncert-how-to-study",
+    title: "Going Beyond NCERT for NSEJS Without Getting Overwhelmed",
+    description: "NCERT is the base for NSEJS but not the finish line. How to deepen each chapter with why-questions, harder numericals and application problems.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "nsejs-previous-papers-and-mock-tests",
+    title: "How to Use NSEJS Previous Year Papers and Mock Tests",
+    description: "When to start past papers, how to review a mock and how to keep an error log that actually raises your NSEJS score.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "how-to-prepare-for-ioqm-2027-study-plan",
+    title: "How to Prepare for IOQM 2027: A Study Plan",
+    description: "A plan for IOQM, the first stage of India’s mathematical olympiad: four topic areas, a calendar up to the September paper and a weekly routine.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "ioqm-preparation-for-beginners-class-8-and-9",
+    title: "IOQM for Beginners: How Class 8 and 9 Students Should Start",
+    description: "New to olympiad maths? The first 12 weeks of IOQM preparation for Class 8 and 9 students, and what to expect in the first year.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "ioqm-exam-day-strategy-three-hour-paper",
+    title: "IOQM Exam Strategy: How to Handle the Three-Hour Paper",
+    description: "How to order questions, budget time, avoid answer-entry mistakes and decide when to move on in IOQM.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "ioqm-previous-year-papers-and-error-log",
+    title: "IOQM Previous Year Papers: Practise Them the Right Way",
+    description: "How to use past IOQM papers topic by topic and then in full, with an error log that shows what to study next.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
+    slug: "balancing-ioqm-with-school-and-jee-foundation",
+    title: "How to Balance IOQM Preparation With School and JEE Foundation",
+    description: "A weekly timetable and exam-season approach for students preparing for IOQM alongside school, boards and JEE foundation classes.",
+    category: "olympiad",
+    datePublished: "2026-12-23",
+    readingMinutes: 3
+  },
+  {
     slug: "best-courses-after-12th-commerce-complete-guide",
     title: "Best Courses After 12th Commerce: A Complete Guide for Students and Parents",
     description: "A clear overview of the main courses after 12th Commerce, from B.Com, BBA and CA to law, economics, design and analytics, with who each suits and what to check before choosing.",
