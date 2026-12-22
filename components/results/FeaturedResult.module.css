@@ -1,0 +1,36 @@
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 24px;
+  border: 2px solid #eca626;
+  background: linear-gradient(135deg, #0b51c1, #07307a);
+  color: #fff;
+  box-shadow: 0 24px 60px rgba(7, 48, 122, 0.35);
+}
+.poster { display: block; width: 100%; height: auto; border-radius: 14px; }
+.tag {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #eca626;
+  color: #14213d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.card h2 { margin: 18px 0 6px; font-size: clamp(30px, 4vw, 42px); line-height: 1.12; color: #fff; }
+.achievement { font-size: 21px; font-weight: 800; color: #ffd978; }
+.card p { margin: 0; }
+.meta { margin-top: 14px !important; font-size: 15px; line-height: 1.6; color: rgba(255, 255, 255, 0.85); }
+.next { margin-top: 18px !important; font-size: 16px; font-weight: 700; color: #fff; }
+
+@media (max-width: 720px) {
+  .card { grid-template-columns: minmax(0, 1fr); gap: 24px; padding: 22px; text-align: center; }
+  .poster { max-width: 280px; margin: 0 auto; order: 2; }
+}
