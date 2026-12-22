@@ -140,7 +140,7 @@ export default function OlympiadsPage() {
           <span className="eyebrow">🏆 Olympiad · Grades 4–12</span>
           <h1>The Elite Olympiad Program, <span className="grad">Every Subject.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 680 }}>
-            One structured program across <strong style={{ color: 'var(--blue)' }}>Mathematics, Physics, Chemistry, Biology, Science and Coding</strong> —
+            One structured program across <strong style={{ color: 'var(--link)' }}>Mathematics, Physics, Chemistry, Biology, Science and Coding</strong> —
             mentored by IIT/IIM alumni faculty for India&apos;s and the world&apos;s most prominent olympiads.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>
@@ -228,7 +228,7 @@ export default function OlympiadsPage() {
                     } as const;
                     const href = (s as { links?: Record<string, string> }).links?.[c];
                     return href ? (
-                      <Link key={c} prefetch={false} href={href} style={{ ...chipStyle, color: 'var(--blue)', borderColor: 'var(--blue)' }}>
+                      <Link key={c} prefetch={false} href={href} style={{ ...chipStyle, color: 'var(--link)', borderColor: 'var(--blue)' }}>
                         {c} →
                       </Link>
                     ) : (

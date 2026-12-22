@@ -144,7 +144,7 @@ export default async function EngineeringCountryPage({ params }: { params: Promi
               <li key={u} className="rounded-full border border-oly-line bg-white px-4 py-2 text-[13.5px] font-semibold text-oly-ink/75">{u}</li>
             ))}
           </ul>
-          <p className="mt-4 text-[12.5px] text-oly-ink/45">
+          <p className="mt-4 text-[12.5px] text-oly-ink/60">
             BuzzyBrains Academy is independent and is not affiliated with or endorsed by any university named here.
           </p>
         </div>
@@ -232,7 +232,7 @@ export default async function EngineeringCountryPage({ params }: { params: Promi
               </Link>
             ))}
           </div>
-          <p className="mt-5 text-[12.5px] text-oly-ink/45">Last updated December 2026.</p>
+          <p className="mt-5 text-[12.5px] text-oly-ink/60">Last updated December 2026.</p>
         </div>
       </section>
     </main>

@@ -34,7 +34,7 @@ export default function ResultsPlaceholder() {
               </span>
               <div>
                 <h3 className="text-[15px] font-bold text-oly-ink">{s.name}</h3>
-                <p className="text-[12.5px] font-semibold uppercase tracking-[0.04em] text-oly-ink/40">{s.school}</p>
+                <p className="text-[12.5px] font-semibold uppercase tracking-[0.04em] text-oly-ink/60">{s.school}</p>
                 <p className="mt-1.5 text-[13.5px] leading-relaxed text-oly-ink/65">{s.achievement}</p>
               </div>
             </div>

@@ -170,7 +170,7 @@ export default function SatExamPage() {
             </span>
           </p>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 680 }}>
-            Structured, data-driven preparation for the <strong style={{ color: 'var(--blue)' }}>adaptive Digital SAT</strong> —
+            Structured, data-driven preparation for the <strong style={{ color: 'var(--link)' }}>adaptive Digital SAT</strong> —
             built around the real Bluebook format, not outdated paper tests.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>

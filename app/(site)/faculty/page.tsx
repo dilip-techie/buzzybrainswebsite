@@ -120,7 +120,7 @@ export default function FacultyPage() {
             {FACULTY_PROFILES.map((f) => (
               <div key={f.name} style={{ marginBottom: 28 }}>
                 <h3>{f.name} — {f.subject}</h3>
-                <p style={{ color: 'var(--blue)', fontWeight: 600, fontSize: 14, marginBottom: 6 }}>
+                <p style={{ color: 'var(--link)', fontWeight: 600, fontSize: 14, marginBottom: 6 }}>
                   {f.qualification}
                 </p>
                 <p>{f.bio}</p>

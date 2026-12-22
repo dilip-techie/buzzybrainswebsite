@@ -137,7 +137,7 @@ export default function LeadForm({
                 <button type="submit" disabled={isSubmitting} className="oly-btn-primary sm:col-span-2 mt-2 w-full">
                   {isSubmitting ? 'Sending...' : 'Book Your FREE Demo Class'} <Send size={16} />
                 </button>
-                <p className="text-center text-[12px] text-oly-ink/40 sm:col-span-2">
+                <p className="text-center text-[12px] text-oly-ink/60 sm:col-span-2">
                   By submitting, you agree to be contacted by BuzzyBrains Academy about this program.
                 </p>
               </form>

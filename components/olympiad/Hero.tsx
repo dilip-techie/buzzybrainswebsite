@@ -79,10 +79,10 @@ export default function Hero() {
         <div className="relative mx-auto w-full max-w-[420px]">
           <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-oly-brand-500/15 via-oly-amber/10 to-oly-sky-light/20 blur-2xl" />
 
-          <div className="rounded-oly-4xl border border-oly-line bg-white p-6 shadow-oly-card-lg sm:p-8">
+          <div className="keep-light rounded-oly-4xl border border-oly-line bg-white p-6 shadow-oly-card-lg sm:p-8">
             <div className="mb-5 flex items-center justify-between">
               <div>
-                <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-oly-ink/40">
+                <p className="text-[12px] font-bold uppercase tracking-[0.14em] text-oly-ink/60">
                   Answer Sheet · Live Mock
                 </p>
                 <p className="font-mono text-sm font-semibold text-oly-ink">AMC 10 · Set B</p>
@@ -97,7 +97,7 @@ export default function Hero() {
                 const y = 18 + ri * 48;
                 return (
                   <g key={row}>
-                    <text x="0" y={y + 15} className="fill-oly-ink/35" fontSize="13" fontFamily="var(--font-mono)" fontWeight={600}>
+                    <text x="0" y={y + 15} className="fill-oly-ink/60" fontSize="13" fontFamily="var(--font-mono)" fontWeight={600}>
                       Q{row}
                     </text>
                     {options.map((opt, oi) => {
@@ -115,7 +115,7 @@ export default function Hero() {
                               style={{ animationDelay: delays[ri], animationFillMode: 'backwards' }}
                             />
                           )}
-                          <text x={cx} y={y + 4} textAnchor="middle" fontSize="11" fontWeight={700} className="fill-oly-ink/50" fontFamily="var(--font-mono)">
+                          <text x={cx} y={y + 4} textAnchor="middle" fontSize="11" fontWeight={700} className="fill-oly-ink/65" fontFamily="var(--font-mono)">
                             {opt}
                           </text>
                         </g>
@@ -128,7 +128,7 @@ export default function Hero() {
 
             <div className="mt-4 flex items-center justify-between border-t border-oly-line pt-4 text-[12.5px] font-medium text-oly-ink/50">
               <span>Auto-scored in real time</span>
-              <span className="flex items-center gap-1.5 font-mono font-semibold text-oly-success">
+              <span className="flex items-center gap-1.5 font-mono font-semibold text-emerald-700">
                 <span className="h-1.5 w-1.5 rounded-full bg-oly-success" /> Rank #4 / 38
               </span>
             </div>

@@ -75,12 +75,15 @@ export default function SiteLayout({
           ],
         }}
       />
+      {/* .bb-site scopes the dark-theme colour remap (app/dark-theme.css) */}
+      <div className="bb-site" style={{ display: 'contents' }}>
       <Navbar />
       {children}
       <Footer />
       <WhatsAppFloat />
       <ContactDock />
       <RevealObserver />
+      </div>
     </>
   );
 }

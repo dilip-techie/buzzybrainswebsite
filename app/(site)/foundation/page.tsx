@@ -164,8 +164,8 @@ export default function FoundationPage() {
             <span className="eyebrow">🌟 Foundation · Grades 6–10</span>
             <h1>The Elite <span className="grad">Foundation Program</span></h1>
             <p className="lede">
-              Creating future <strong style={{ color: 'var(--blue)' }}>IITians &amp; doctors</strong> — start early, start right, with mentorship by{' '}
-              <strong style={{ color: 'var(--blue)' }}>Dilip Sir (B.Tech, IIT Kanpur)</strong>. Because strong fundamentals today decide tomorrow&apos;s success.
+              Creating future <strong style={{ color: 'var(--link)' }}>IITians &amp; doctors</strong> — start early, start right, with mentorship by{' '}
+              <strong style={{ color: 'var(--link)' }}>Dilip Sir (B.Tech, IIT Kanpur)</strong>. Because strong fundamentals today decide tomorrow&apos;s success.
             </p>
             <p className="elite-merit">
               <strong>Selective admission by merit.</strong> A minimum of 

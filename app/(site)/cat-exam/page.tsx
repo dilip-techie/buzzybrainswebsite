@@ -124,7 +124,7 @@ export default function CatExamPage() {
           <span className="eyebrow">📊 CAT Coaching · India&apos;s Top MBA Entrance Exam</span>
           <h1>Crack the <span className="grad">CAT.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 700 }}>
-            Structured, sectional-time-native preparation for the <strong style={{ color: 'var(--blue)' }}>Common Admission Test</strong> —
+            Structured, sectional-time-native preparation for the <strong style={{ color: 'var(--link)' }}>Common Admission Test</strong> —
             the entrance to 2-year MBA/PGP programmes at the IIMs and other top B-schools.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>

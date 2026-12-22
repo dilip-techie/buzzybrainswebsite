@@ -39,7 +39,7 @@ export default function ExamTracks() {
                 </div>
 
                 <h3 className="mt-5 text-[18px] font-bold leading-snug text-oly-ink">{t.name}</h3>
-                <p className="mt-1.5 text-[13.5px] font-semibold text-oly-ink/45">{t.grades}</p>
+                <p className="mt-1.5 text-[13.5px] font-semibold text-oly-ink/60">{t.grades}</p>
                 <p className="mt-4 text-[14.5px] leading-relaxed text-oly-ink/65">{t.blurb}</p>
 
                 <dl className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 border-t border-oly-line pt-5">
@@ -50,7 +50,7 @@ export default function ExamTracks() {
                     ['Scoring', t.scoring],
                   ].map(([k, v]) => (
                     <div key={k}>
-                      <dt className="text-[12px] font-bold uppercase tracking-[0.1em] text-oly-ink/35">{k}</dt>
+                      <dt className="text-[12px] font-bold uppercase tracking-[0.1em] text-oly-ink/60">{k}</dt>
                       <dd className="mt-0.5 font-mono text-[12.5px] font-semibold leading-snug text-oly-ink/75">{v}</dd>
                     </div>
                   ))}

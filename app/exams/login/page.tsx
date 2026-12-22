@@ -97,7 +97,7 @@ export default function LoginPage() {
         </div>
 
         {/* Bottom */}
-        <p className="text-[11px] text-slate-600">
+        <p className="text-[11px] text-slate-400">
           © {new Date().getFullYear()} BuzzyBrains Edtech. All rights reserved.
         </p>
       </div>
@@ -140,7 +140,7 @@ export default function LoginPage() {
             <div className="space-y-1.5">
               <label className="block text-xs font-medium text-slate-400">Email Address</label>
               <div className="relative">
-                <Mail className="w-4 h-4 text-slate-600 absolute left-3.5 top-3" />
+                <Mail className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
                 <input
                   type="email"
                   placeholder="you@example.com"
@@ -156,7 +156,7 @@ export default function LoginPage() {
             <div className="space-y-1.5">
               <label className="block text-xs font-medium text-slate-400">Password</label>
               <div className="relative">
-                <Key className="w-4 h-4 text-slate-600 absolute left-3.5 top-3" />
+                <Key className="w-4 h-4 text-slate-400 absolute left-3.5 top-3" />
                 <input
                   type="password"
                   placeholder="••••••••"
@@ -199,7 +199,7 @@ export default function LoginPage() {
           </div>
 
           {/* Footer */}
-          <p className="text-center text-[11px] text-slate-700">
+          <p className="text-center text-[11px] text-slate-500">
             Powered by <span className="text-slate-500">BuzzyBrains</span> Edtech Platform
           </p>
         </div>

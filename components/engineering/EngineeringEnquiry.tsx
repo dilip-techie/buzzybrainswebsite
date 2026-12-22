@@ -136,7 +136,7 @@ export default function EngineeringEnquiry({ defaultCountry = '' }: { defaultCou
                 <button type="submit" disabled={isSubmitting} className="oly-btn-primary mt-2 w-full sm:col-span-2">
                   Book Your Free Diagnostic <Send size={16} />
                 </button>
-                <p className="text-center text-[12px] text-oly-ink/40 sm:col-span-2">
+                <p className="text-center text-[12px] text-oly-ink/60 sm:col-span-2">
                   By submitting, you agree to be contacted by BuzzyBrains Academy about this program.
                 </p>
               </form>

@@ -4,6 +4,7 @@ import { SpeedInsights } from '@vercel/speed-insights/next';
 import { Manrope, Inter } from 'next/font/google';
 import { buildLanguageAlternates } from '@/lib/seo/hreflang';
 import './globals.css';
+import './dark-theme.css';
 
 const manrope = Manrope({
   variable: '--font-manrope',

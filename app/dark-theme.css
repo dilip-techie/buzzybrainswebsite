@@ -1,0 +1,66 @@
+/* Dark theme for the pages built with light Tailwind utility classes.
+ *
+ * Those pages were written for a white background, so in dark mode their
+ * headings vanished into the dark body and their sections stayed white.
+ * Unlayered rules beat Tailwind's layered utilities, so this remaps the
+ * light colours in one place. Scoped to .bb-site (the public site layout).
+ *
+ * "Light islands" keep their own colours: white buttons on coloured banners,
+ * solid yellow/amber blocks, the test-series paper design (.ts-page) and
+ * anything marked .keep-light (mock answer sheets). */
+
+[data-theme="dark"] .bb-site{color-scheme:dark}
+
+/* ---- surfaces ---- */
+[data-theme="dark"] .bb-site .bg-white:not(a,button,.ts-page *,.keep-light){background-color:var(--card)}
+[data-theme="dark"] .bb-site section.bg-white:not(.ts-page *){background-color:var(--bg)}
+[data-theme="dark"] .bb-site :is(.bg-white\/95,.bg-white\/80){background-color:rgba(21,31,53,.92)}
+[data-theme="dark"] .bb-site :is(.bg-gray-50,.bg-oly-paper){background-color:var(--bg-alt)}
+[data-theme="dark"] .bb-site :is(.bg-blue-50,.bg-blue-100,.bg-blue-200,.bg-oly-brand-50,.bg-oly-brand-50\/40){background-color:rgba(59,130,246,.16)}
+[data-theme="dark"] .bb-site .bg-indigo-100{background-color:rgba(99,102,241,.18)}
+[data-theme="dark"] .bb-site .bg-purple-50{background-color:rgba(168,85,247,.14)}
+[data-theme="dark"] .bb-site :is(.bg-pink-50,.bg-pink-100,.bg-rose-100){background-color:rgba(236,72,153,.14)}
+[data-theme="dark"] .bb-site :is(.bg-green-100,.bg-emerald-50,.bg-teal-100){background-color:rgba(16,185,129,.16)}
+[data-theme="dark"] .bb-site :is(.bg-yellow-50,.bg-yellow-100,.bg-amber-100){background-color:rgba(245,158,11,.14)}
+[data-theme="dark"] .bb-site :is(.from-blue-50,.from-indigo-50,.from-pink-50,.from-green-50,.from-cyan-50){--tw-gradient-from:var(--bg-alt)}
+[data-theme="dark"] .bb-site :is(.to-purple-50,.to-pink-50,.to-red-50,.to-emerald-50,.to-blue-50){--tw-gradient-to:var(--card)}
+[data-theme="dark"] .bb-site :is(.hover\:bg-gray-50,.hover\:bg-gray-100,.hover\:bg-blue-50,.hover\:bg-indigo-50,.hover\:bg-oly-paper,.hover\:bg-white):not(.bg-white):hover{background-color:rgba(148,163,184,.14)}
+
+/* ---- borders ---- */
+[data-theme="dark"] .bb-site :is(.border-gray-200,.border-gray-300,.border-slate-200,.border-slate-300,.border-oly-line,.border-oly-line\/70,.border-blue-100,.border-blue-200,.border-indigo-200,.border-purple-200,.border-pink-200,.border-green-200,.border-emerald-300){border-color:var(--line)}
+[data-theme="dark"] .bb-site :is(.divide-oly-line,.divide-slate-200,.divide-blue-100)>:not(:last-child){border-color:var(--line)}
+
+/* ---- text ---- */
+[data-theme="dark"] .bb-site :is(.text-black,.text-gray-900,.text-gray-800,.text-slate-800,.text-oly-ink,.text-oly-ink\/85,.text-oly-ink\/80):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *,.bg-yellow-300 *,.bg-yellow-400,.bg-yellow-400 *,.bg-amber-400,.bg-amber-400 *,.bg-oly-amber,.bg-oly-amber *){color:var(--text)}
+[data-theme="dark"] .bb-site :is(.text-gray-700,.text-gray-600,.md\:text-gray-700,.text-slate-700,.text-oly-ink\/75,.text-oly-ink\/70,.text-oly-ink\/65,.text-oly-ink\/60):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:var(--text-2)}
+[data-theme="dark"] .bb-site :is(.text-gray-500,.text-slate-500,.text-oly-ink\/55,.text-oly-ink\/50,.text-oly-ink\/45,.text-oly-ink\/40,.text-oly-ink\/35,.text-oly-ink\/30):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:var(--text-3)}
+[data-theme="dark"] .bb-site :is(.text-blue-600,.text-blue-700,.text-blue-800,.text-oly-brand-500,.text-oly-brand-600,.text-oly-brand-700):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:#8AB4FF}
+[data-theme="dark"] .bb-site :is(.text-indigo-600,.text-indigo-800):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:#A5B4FC}
+[data-theme="dark"] .bb-site :is(.text-purple-500,.text-purple-600):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:#C4A1FF}
+[data-theme="dark"] .bb-site :is(.text-pink-600,.text-pink-800,.text-rose-800,.text-red-500):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:#F9A8D4}
+[data-theme="dark"] .bb-site :is(.text-green-600,.text-green-700,.text-green-800,.text-emerald-600,.text-emerald-700):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:#6EE7B7}
+[data-theme="dark"] .bb-site :is(.text-teal-800,.text-cyan-600,.text-cyan-700):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *){color:#67E8F9}
+[data-theme="dark"] .bb-site :is(.text-amber-600,.text-amber-800,.text-yellow-600,.text-yellow-800):not(.keep-light *,:is(a,button).bg-white,:is(a,button).bg-white *,.bg-yellow-400,.bg-yellow-400 *){color:#FCD34D}
+
+/* ---- olympiad design system ---- */
+[data-theme="dark"] .bb-site .oly-page{background:var(--bg);color:var(--text)}
+[data-theme="dark"] .bb-site :is(.oly-card,.oly-track-card){background-color:var(--card)}
+[data-theme="dark"] .bb-site .oly-glow-card{background:linear-gradient(165deg,rgba(var(--glow),.26) 0%,rgba(var(--glow),.08) 45%,var(--card) 78%)}
+[data-theme="dark"] .bb-site .oly-track-tag{background:transparent;border-color:var(--line);color:var(--text-2)}
+[data-theme="dark"] .bb-site .oly-btn-secondary{background:var(--card);border-color:var(--line);color:var(--text)}
+[data-theme="dark"] .bb-site .oly-field-input{background:var(--bg-alt);border-color:var(--line);color:var(--text)}
+[data-theme="dark"] .bb-site .oly-eyebrow:not(.oly-eyebrow-inverse){background:rgba(59,130,246,.16);border-color:var(--line);color:#8AB4FF}
+
+/* variant and !important forms of the classes above */
+[data-theme="dark"] .bb-site :is(.bg-blue-50\/50,.bg-indigo-50\/30,.bg-indigo-50\/40,.bg-indigo-50\/50,.bg-indigo-50\/80){background-color:rgba(99,102,241,.14)}
+[data-theme="dark"] .bb-site .even\:bg-oly-paper\/60:nth-child(even){background-color:rgba(148,163,184,.08)}
+@media(min-width:768px){
+  [data-theme="dark"] .bb-site .md\:from-blue-50{--tw-gradient-from:var(--bg-alt)}
+  [data-theme="dark"] .bb-site .md\:to-purple-50{--tw-gradient-to:var(--card)}
+}
+/* !important classes can only be beaten from an earlier cascade layer */
+@layer base{
+  [data-theme="dark"] .bb-site .text-gray-900\!{color:var(--text)!important}
+  [data-theme="dark"] .bb-site .text-slate-700\!{color:var(--text-2)!important}
+  [data-theme="dark"] .bb-site :is(.text-blue-600\!,.text-blue-700\!):not(a.bg-white){color:#8AB4FF!important}
+}
