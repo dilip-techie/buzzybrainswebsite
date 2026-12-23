@@ -126,7 +126,7 @@ export default function ClatExamPage() {
           <span className="eyebrow">⚖️ CLAT Coaching · National Law Entrance Exam · Grades 11–12</span>
           <h1>Crack the <span className="grad">CLAT.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 700 }}>
-            Structured, passage-first preparation for the <strong style={{ color: 'var(--blue)' }}>Common Law Admission Test</strong> —
+            Structured, passage-first preparation for the <strong style={{ color: 'var(--link)' }}>Common Law Admission Test</strong> —
             built around the exact current CLAT format, for admission to India&apos;s National Law Universities.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>

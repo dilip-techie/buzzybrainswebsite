@@ -124,8 +124,8 @@ export default function CodingLabPage() {
           <span className="eyebrow">💻 Code Ninja · Coding, AI &amp; Logic Labs · Grades 6–12</span>
           <h1>Code. Create. <span className="grad">Compute.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 680 }}>
-            A dedicated coding track from <strong style={{ color: 'var(--blue)' }}>Grade 6 to Grade 12</strong> — programming,
-            AI foundations and computational logic, mentored by an <strong style={{ color: 'var(--blue)' }}>IIT Kanpur graduate</strong>.
+            A dedicated coding track from <strong style={{ color: 'var(--link)' }}>Grade 6 to Grade 12</strong> — programming,
+            AI foundations and computational logic, mentored by an <strong style={{ color: 'var(--link)' }}>IIT Kanpur graduate</strong>.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>
             Not just syntax — real projects, real logic, and a real path into AI and competitive programming.

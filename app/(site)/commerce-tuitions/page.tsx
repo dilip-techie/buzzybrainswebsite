@@ -83,8 +83,8 @@ export default function CommerceTuitionsPage() {
           <span className="eyebrow">📊 BuzzyBrains Commerce Tuitions · Grades 11–12</span>
           <h1>Commerce, Taught to Be <span className="grad">Understood.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 680 }}>
-            Accountancy, Economics, Business Studies and more for Class 11–12 CBSE, ICSE, State Board, <strong style={{ color: 'var(--blue)' }}>IGCSE and IB Diploma</strong> Commerce students —
-            plus structured support for <strong style={{ color: 'var(--blue)' }}>CUET, CA Foundation, IPMAT, NPAT and SET</strong>.
+            Accountancy, Economics, Business Studies and more for Class 11–12 CBSE, ICSE, State Board, <strong style={{ color: 'var(--link)' }}>IGCSE and IB Diploma</strong> Commerce students —
+            plus structured support for <strong style={{ color: 'var(--link)' }}>CUET, CA Foundation, IPMAT, NPAT and SET</strong>.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>
             Small batches, real business case studies, and AI-powered digital classrooms — led by founder Dilip Sir (IIT Kanpur, IIM Ahmedabad).

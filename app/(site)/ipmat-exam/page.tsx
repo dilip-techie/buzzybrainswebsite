@@ -111,7 +111,7 @@ export default function IpmatExamPage() {
           <span className="eyebrow">🏛️ IPMAT Coaching · 5-Year Integrated Programme in Management · Grade 12</span>
           <h1>Crack <span className="grad">IPMAT.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 700 }}>
-            Structured preparation for the <strong style={{ color: 'var(--blue)' }}>Integrated Program in Management Aptitude Test</strong> —
+            Structured preparation for the <strong style={{ color: 'var(--link)' }}>Integrated Program in Management Aptitude Test</strong> —
             the entrance to 5-year integrated BBA+MBA programmes at IIMs, right after Class 12.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>

@@ -164,7 +164,7 @@ export default function Home() {
         <header className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-6 py-3 flex items-center justify-between shrink-0 shadow-xs">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-indigo-600" />
-            <span className="text-xs font-bold text-slate-700 dark:text-slate-300">
+            <span className="text-xs font-bold text-slate-500 dark:text-slate-300">
               Authenticated Interface Context: <span className="text-indigo-500 font-mono">{session.user.email}</span> ({effectiveRole} Role Access)
             </span>
           </div>

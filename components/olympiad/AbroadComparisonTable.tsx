@@ -47,10 +47,10 @@ export default function AbroadComparisonTable() {
             <Sparkles size={18} />
           </span>
           <div>
-            <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-oly-amber-dark">Bonus · For the truly advanced</p>
+            <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-amber-700">Bonus · For the truly advanced</p>
             <h3 className="mt-1.5 text-[16px] font-bold text-oly-ink">{physicsCupBonus.name}</h3>
             <p className="mt-1 text-[13.5px] leading-relaxed text-oly-ink/60">{physicsCupBonus.blurb}</p>
-            <p className="mt-1.5 text-[12px] font-semibold text-oly-ink/40">Organized by {physicsCupBonus.organizer}</p>
+            <p className="mt-1.5 text-[12px] font-semibold text-oly-ink/60">Organized by {physicsCupBonus.organizer}</p>
           </div>
         </div>
       </div>

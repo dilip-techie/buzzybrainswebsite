@@ -243,7 +243,7 @@ function ContestCard({ c, i, gradient }: { c: Contest; i: number; gradient: stri
       <p style={{ marginTop: 6 }}><strong>Format:</strong> {c.format}</p>
       {c.href && (
         <p style={{ marginTop: 10 }}>
-          <Link prefetch={false} href={c.href} style={{ color: 'var(--blue)', fontWeight: 700 }}>
+          <Link prefetch={false} href={c.href} style={{ color: 'var(--link)', fontWeight: 700 }}>
             Read the guide →
           </Link>
         </p>

@@ -47,7 +47,7 @@ export default function RegisterPage() {
           <ArrowRight className="w-3.5 h-3.5" />
         </a>
 
-        <p className="text-[10px] text-slate-600 pt-2">
+        <p className="text-[10px] text-slate-400 pt-2">
           For admin access, contact the platform owner.
         </p>
       </div>

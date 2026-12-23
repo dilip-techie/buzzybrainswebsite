@@ -108,7 +108,7 @@ export default function IvyLeagueCounsellingPage() {
           <span className="eyebrow">🎓 Ivy League &amp; Top US University Counselling · Grades 9–12</span>
           <h1>Build the <span className="grad">academic profile</span> top universities look for.</h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 720 }}>
-            A multi-year roadmap for <strong style={{ color: 'var(--blue)' }}>course strategy, SAT/AP scores and academic trajectory</strong> —
+            A multi-year roadmap for <strong style={{ color: 'var(--link)' }}>course strategy, SAT/AP scores and academic trajectory</strong> —
             the parts of an Ivy League or top-US-university application that structured mentorship can genuinely move.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>

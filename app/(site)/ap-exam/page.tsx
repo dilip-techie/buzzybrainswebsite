@@ -199,7 +199,7 @@ export default function ApExamPage() {
           </h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 680 }}>
             Calculus, Physics, Chemistry, Statistics and Computer Science A — taught by an{' '}
-            <strong style={{ color: 'var(--blue)' }}>IIT Kanpur graduate</strong> in small batches, with FRQ-first
+            <strong style={{ color: 'var(--link)' }}>IIT Kanpur graduate</strong> in small batches, with FRQ-first
             training and full-length mocks.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 8px' }}>
@@ -223,8 +223,8 @@ export default function ApExamPage() {
           </div>
 
           <div className="hero-chips" style={{ justifyContent: 'center', marginTop: -20 }}>
-            <span className="chip" style={{ borderColor: 'var(--blue)', color: 'var(--blue)', fontWeight: 800 }}>👤 1-on-1 Mentoring</span>
-            <span className="chip" style={{ borderColor: 'var(--blue)', color: 'var(--blue)', fontWeight: 800 }}>👥 Small Batches (Max 12)</span>
+            <span className="chip" style={{ borderColor: 'var(--blue)', color: 'var(--link)', fontWeight: 800 }}>👤 1-on-1 Mentoring</span>
+            <span className="chip" style={{ borderColor: 'var(--blue)', color: 'var(--link)', fontWeight: 800 }}>👥 Small Batches (Max 12)</span>
             <span style={{ fontSize: 13.5, color: 'var(--text-3)', display: 'flex', alignItems: 'center' }}>— both formats available</span>
           </div>
 
@@ -395,7 +395,7 @@ export default function ApExamPage() {
             </div>
             <div style={{ flex: 1, minWidth: 240 }}>
               <h3 style={{ fontSize: 20, marginBottom: 4 }}>Dilip Sah</h3>
-              <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--blue)', marginBottom: 10 }}>
+              <div style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--link)', marginBottom: 10 }}>
                 Founder &amp; Lead Educator · IIT Kanpur · JEE AIR 401
               </div>
               <p style={{ fontSize: 14.5, color: 'var(--text-2)' }}>

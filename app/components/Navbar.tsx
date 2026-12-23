@@ -475,7 +475,7 @@ export default function Navbar() {
           <Link prefetch={false} href="/contact" onClick={() => setMenuOpen(false)}>
             Contact Us
           </Link>
-          <Link prefetch={false} href="/#contact" style={{ color: 'var(--blue)', fontWeight: 700 }} onClick={() => setMenuOpen(false)}>
+          <Link prefetch={false} href="/#contact" style={{ color: 'var(--link)', fontWeight: 700 }} onClick={() => setMenuOpen(false)}>
             Book Free Demo →
           </Link>
         </div>

@@ -37,7 +37,7 @@ export default function PhysicsSyllabusAccordion() {
                   className="flex w-full items-center justify-between gap-4 py-5 text-left"
                 >
                   <span className="text-[15px] font-bold text-oly-ink">{t.topic}</span>
-                  <ChevronDown size={18} className={`shrink-0 text-oly-ink/40 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
+                  <ChevronDown size={18} className={`shrink-0 text-oly-ink/60 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
                 </button>
                 <div
                   id={panelId}

@@ -142,7 +142,7 @@ export default function ActExamPage() {
           <span className="eyebrow">🎯 ACT Exam Prep · US College Admissions · Grades 10–12</span>
           <h1>Crack the <span className="grad">ACT.</span></h1>
           <p className="lede" style={{ margin: '0 auto 8px', maxWidth: 680 }}>
-            Structured, data-driven preparation for the <strong style={{ color: 'var(--blue)' }}>ACT</strong> — English, Math, Reading and the optional Science section.
+            Structured, data-driven preparation for the <strong style={{ color: 'var(--link)' }}>ACT</strong> — English, Math, Reading and the optional Science section.
           </p>
           <p className="section-sub" style={{ margin: '0 auto 28px' }}>
             Timed practice, error analysis and small batches, mentored by IIT/IIM alumni faculty in Pune.
