@@ -17,7 +17,7 @@ export default function RefundPolicyPage() {
             Refund Policy
           </h1>
           <p className="lede" style={{ margin: '0 auto', maxWidth: 680 }}>
-            Last updated: August 2026
+            Last updated: December 2026
           </p>
         </div>
       </section>
@@ -65,7 +65,14 @@ export default function RefundPolicyPage() {
               offered a full refund or a transfer to an equivalent batch, at the student&apos;s choice.
             </p>
 
-            <h2 id="how-to-request">6. How to Request a Refund</h2>
+            <h2 id="test-series">6. Test Series</h2>
+            <p>
+              For the Test Series product, refunds are not available under normal circumstances. If the institute is not
+              able to arrange the test series, a refund may be granted at the sole discretion of the BuzzyBrains
+              management team. This section applies to Test Series in place of sections 2 to 5.
+            </p>
+
+            <h2 id="how-to-request">7. How to Request a Refund</h2>
             <p>
               Refund requests must be submitted in writing to{' '}
               <a href="mailto:hello@buzzybrainsacademy.com">hello@buzzybrainsacademy.com</a>, stating the student
@@ -73,7 +80,7 @@ export default function RefundPolicyPage() {
               payment method within 10–15 working days.
             </p>
 
-            <h2 id="contact">7. Contact</h2>
+            <h2 id="contact">8. Contact</h2>
             <p>
               For questions about this policy, contact{' '}
               <a href="mailto:hello@buzzybrainsacademy.com">hello@buzzybrainsacademy.com</a> or{' '}

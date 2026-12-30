@@ -68,6 +68,10 @@ export default function TermsAndConditionsPage() {
               <li>Students may request a transfer to a different batch or program, subject to availability, instead of a refund.</li>
               <li>If the Academy cancels a batch or program before it starts, the student is offered a full refund or a transfer, at the student&apos;s choice.</li>
               <li>
+                Test Series fees are not refundable under normal circumstances. If the institute is not able to arrange
+                the test series, a refund may be granted at the sole discretion of the BuzzyBrains management team.
+              </li>
+              <li>
                 Refund requests must be sent in writing to{' '}
                 <a href="mailto:hello@buzzybrainsacademy.com">hello@buzzybrainsacademy.com</a>. Approved refunds are
                 processed to the original payment method within 10 to 15 working days.
