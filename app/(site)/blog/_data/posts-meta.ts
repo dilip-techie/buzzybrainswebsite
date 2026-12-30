@@ -2088,11 +2088,12 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   },
   {
     slug: "mht-cet-2027-moving-to-december-what-it-means",
-    title: "MHT-CET Is Moving to December: What the New 2-Attempt Cycle Means for Class 11 Students",
-    description: "For the 2027 admission cycle, Maharashtra's CET Cell has proposed shifting MHT-CET's first attempt to December 2026-January 2027, with a second attempt in April 2027 — a major break from the exam's traditional April-May timing. Here's what it means for current Class 11 students.",
+    title: "MHT-CET 2027 Update: The December Attempt Is Off. What the April-May Schedule Means for Class 11 Students",
+    description: "In September 2026 a December 2026-January 2027 first attempt was proposed for MHT-CET 2027. The CET Cell's 16 November 2026 schedule instead puts both attempts in April and May 2027, after the board exams. Here's what that means for current Class 11 students.",
     category: "iit-jee",
     datePublished: "2026-09-02",
-    readingMinutes: 9
+    dateModified: "2026-12-30",
+    readingMinutes: 7
   },
   {
     slug: "mht-cet-cap-round-4-choice-filling-mistakes",
@@ -2188,6 +2189,7 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     description: "With BITSAT, JEE Main, and MHT-CET all having their own syllabus emphasis, timing, and format, a Class 11 student juggling all three often ends up spread too thin. Here's a practical way to prioritize without giving any one exam up entirely.",
     category: "iit-jee",
     datePublished: "2026-08-31",
+    dateModified: "2026-12-30",
     readingMinutes: 9
   },
   {
@@ -2760,35 +2762,39 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   },
   {
     slug: "mht-cet-2027-notification-dec-jan-attempt-window-explained",
-    title: "MHT CET 2027 Notification Alert: What Changed With the New Dec–Jan Attempt Window",
-    description: "MHT CET 2027 Session 1 has been confirmed for December 15, 2026 to January 15, 2027, moving the exam ahead of JEE Main for the first time. Here's what's confirmed, what's still pending official notification, and what it means for your prep schedule.",
+    title: "MHT CET 2027 Schedule Update: Both Attempts Now in April and May, Not December-January",
+    description: "The December 15, 2026-January 15, 2027 window reported in September is not in the CET Cell's 16 November 2026 schedule. Both MHT CET 2027 attempts are now in April and May, after the board exams. Here are the probable dates, what's still pending, and what it means for your prep.",
     category: "iit-jee",
     datePublished: "2026-09-18",
-    readingMinutes: 9
+    dateModified: "2026-12-30",
+    readingMinutes: 7
   },
   {
     slug: "mht-cet-2027-vs-2026-dates-syllabus-pattern-changes-parents-guide",
     title: "MHT CET 2027 vs MHT CET 2026: Key Dates, Syllabus & Pattern Changes Parents Should Know",
-    description: "A side-by-side comparison of MHT CET 2026 and the proposed MHT CET 2027 cycle — timing, number of attempts, syllabus weightage, and scoring — written for parents trying to understand exactly what's different this year.",
+    description: "A side-by-side comparison of MHT CET 2026 and MHT CET 2027, updated for the CET Cell's 16 November 2026 schedule: both 2027 attempts in April and May, the first compulsory, the second optional, and the higher score counted.",
     category: "iit-jee",
     datePublished: "2026-09-18",
-    readingMinutes: 9
+    dateModified: "2026-12-30",
+    readingMinutes: 7
   },
   {
     slug: "mht-cet-session-1-study-calendar-dec-15-jan-15",
-    title: "How to Plan Your Study Calendar for MHT CET Session 1 (Dec 15 – Jan 15)",
-    description: "A practical, month-by-month study calendar for MHT CET 2027 Session 1, counting back from mid-September 2026 to the December 15 exam window — what to prioritize in each phase and why the sequence matters.",
+    title: "How to Plan Your Study Calendar for MHT CET 2027 (April First Attempt, After Boards)",
+    description: "A practical study calendar for MHT CET 2027, updated for the CET Cell's 16 November 2026 schedule: first attempt in April (PCB April 8-13, PCM April 16-26) and an optional second attempt in May, both after the board exams.",
     category: "iit-jee",
     datePublished: "2026-09-18",
-    readingMinutes: 10
+    dateModified: "2026-12-30",
+    readingMinutes: 8
   },
   {
     slug: "mht-cet-or-jee-main-first-sequencing-prep-2027",
-    title: "MHT CET or JEE Main First? Sequencing Your Prep Now That MHT CET Moves Earlier",
-    description: "With MHT CET Session 1 (Dec 15-Jan 15) now landing about a week before JEE Main Session 1 (Jan 22-30), the two exams can no longer be prepared for sequentially. Here's how to sequence combined prep for students attempting both.",
+    title: "MHT CET or JEE Main First? Sequencing Your 2027 Prep Around the April CET Dates",
+    description: "Updated for the CET Cell's 16 November 2026 schedule: JEE Main Session 1 runs in January 2027 and both MHT CET attempts come in April and May, after the board exams. Here's how to sequence combined prep for students attempting both.",
     category: "iit-jee",
     datePublished: "2026-09-18",
-    readingMinutes: 9
+    dateModified: "2026-12-30",
+    readingMinutes: 7
   },
   {
     slug: "mht-cet-2027-application-form-mistakes-maharashtra-students",
@@ -2880,11 +2886,12 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
   },
   {
     slug: "introducing-buzzybrains-mht-cet-crash-course-session-1-sprint",
-    title: "Introducing the BuzzyBrains MHT CET Crash Course: A Focused Final Sprint Before the Dec 15 Window",
-    description: "MHT CET 2027 Session 1 runs December 15, 2026 to January 15, 2027 — the first time the exam has ever landed before boards. BuzzyBrains Academy's new 8-week Crash Course, led personally by Dilip Sir, is built specifically for that shift. Here's what it is and why it exists now.",
+    title: "Introducing the BuzzyBrains MHT CET Crash Course: A Focused Final Sprint Before the April 2027 Attempt",
+    description: "MHT CET 2027's first attempt is now in April 2027 (PCB April 8-13, PCM April 16-26), after the board exams, with an optional second attempt in May. BuzzyBrains Academy's Crash Course, led by Dilip Sir, is a focused sprint into April with support through May. Here's what it is.",
     category: "iit-jee",
     datePublished: "2026-09-18",
-    readingMinutes: 8
+    dateModified: "2026-12-30",
+    readingMinutes: 7
   },
   {
     slug: "who-should-and-shouldnt-join-a-cet-crash-course",
@@ -2892,14 +2899,16 @@ export const BLOG_POSTS_META: BlogPostMeta[] = [
     description: "Crash courses work brilliantly for some students and waste money for others — the difference usually comes down to how much syllabus is actually done. A genuinely honest look at who the BuzzyBrains MHT CET Crash Course is built for, and who it isn't.",
     category: "iit-jee",
     datePublished: "2026-09-18",
+    dateModified: "2026-12-30",
     readingMinutes: 8
   },
   {
     slug: "inside-buzzybrains-mht-cet-crash-course-weekly-schedule",
     title: "Inside the BuzzyBrains MHT CET Crash Course: What a Typical Week Looks Like Under Dilip Sir",
-    description: "A concrete, week-by-week look inside the BuzzyBrains MHT CET Crash Course — from the opening diagnostic mock to the final attempt-strategy session before MHT CET 2027 Session 1 (Dec 15 - Jan 15).",
+    description: "A concrete, week-by-week look inside the BuzzyBrains MHT CET Crash Course — from the opening diagnostic mock to the final attempt-strategy session before the April 2027 MHT CET first attempt.",
     category: "iit-jee",
     datePublished: "2026-09-18",
+    dateModified: "2026-12-30",
     readingMinutes: 9
   },
   {
