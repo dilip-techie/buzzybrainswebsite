@@ -186,6 +186,9 @@ const RESOURCES_MENU: MegaMenuItem[] = [
   { href: '/blog', label: 'Blog & Exam Guides' },
   { href: '/resource-centre', label: 'Free Tools' },
   { href: '/achievements', label: 'Results & Achievements' },
+  // forms on the coaching app
+  { href: 'https://www.iitianacademy.app/buzzybrains/demo', label: 'Demo Request Form' },
+  { href: 'https://www.iitianacademy.app/buzzybrains/student/join', label: 'Student Self Enrollment Form' },
 ];
 
 const NAV_LINKS = [
