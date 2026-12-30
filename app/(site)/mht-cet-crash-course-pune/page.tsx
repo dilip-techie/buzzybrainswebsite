@@ -8,12 +8,12 @@ const FAQS = [
   {
     question: 'Who is this crash course actually for?',
     answer:
-      "Class 12 PCM/PCB students who have covered most of their syllabus and need concentrated, CET-pattern practice before Session 1 — not students with major foundational gaps. If a topic hasn't been taught in school yet, we'll say so upfront and suggest our full-year 12th Board program instead. A crash course tops up a mostly-complete foundation; it doesn't build one from scratch.",
+      "Class 12 PCM/PCB students who have covered most of their syllabus and need concentrated, CET-pattern practice before the April attempt — not students with major foundational gaps. If a topic hasn't been taught in school yet, we'll say so upfront and suggest our full-year 12th Board program instead. A crash course tops up a mostly-complete foundation; it doesn't build one from scratch.",
   },
   {
-    question: 'When does the batch run, and why does the timing matter this year?',
+    question: 'When are the MHT CET 2027 exams, and when does the batch run?',
     answer:
-      "MHT CET 2027 Session 1 is set for December 15, 2026 - January 15, 2027 — the first time CET has ever landed before boards instead of after. This batch is timed to finish before that window opens, so the sprint itself doesn't eat into board-exam study time later.",
+      "Both MHT CET 2027 attempts are now after the Class 12 board exams; the earlier plan for a December 2026 - January 2027 attempt was dropped. The CET Cell's tentative schedule is: first attempt April 8-13 (PCB) and April 16-26 (PCM); optional second attempt May 6-8 (PCB) and May 10-15 (PCM). Confirm the final dates on cetcell.mahacet.org, and ask us for current batch dates.",
   },
   {
     question: 'Is this online, offline, or both?',
@@ -30,9 +30,9 @@ const FAQS = [
       "Tell us during the enrollment call — we'll either recommend waiting for the next batch or pair the crash course with a few extra one-on-one sessions on the specific chapters you're behind on, so the group sessions aren't wasted on material you're not ready for yet.",
   },
   {
-    question: 'Does this cover the MHT CET Session 2 attempt in April as well?',
+    question: 'Does this cover the MHT CET second attempt in May as well?',
     answer:
-      "Yes — enrollment isn't limited to the Session 1 sprint alone. Dilip Sir and the batch stay with you through the Session 2 attempt in April 2027 and through results in May, with refresher sessions and updated mocks ahead of the second attempt, so you don't need to sign up for a separate program to be supported on both attempts.",
+      "Yes — enrollment isn't limited to the first-attempt sprint alone. Dilip Sir and the batch stay with you through the second attempt in May 2027 and through results, with refresher sessions and updated mocks ahead of the second attempt, so you don't need to sign up for a separate program to be supported on both attempts.",
   },
 ];
 
@@ -44,8 +44,8 @@ const WHY_ITEMS = [
   },
   {
     icon: Clock,
-    title: 'Built for the New Dec 15 Window',
-    description: "MHT CET 2027 Session 1 runs Dec 15, 2026 - Jan 15, 2027, before boards for the first time. This batch is sequenced to finish before that window opens.",
+    title: 'Built for the April 2027 Attempt',
+    description: "Both 2027 attempts come after the board exams. The sprint is built around the April first attempt: PCB April 8-13, PCM April 16-26 (tentative).",
   },
   {
     icon: Users,
@@ -60,7 +60,7 @@ const WHY_ITEMS = [
   {
     icon: TrendingUp,
     title: 'Support Through Both Attempts, Till May',
-    description: "Enrollment doesn't end when Session 1 does — you stay with Dilip Sir through the April 2027 Session 2 attempt and through results in May, with best-of-two attempt strategy built in throughout.",
+    description: "Enrollment doesn't end with the April attempt — you stay with Dilip Sir through the May 2027 second attempt and through results, with best-of-two attempt strategy built in throughout.",
   },
   {
     icon: Rocket,
@@ -95,19 +95,19 @@ const PLAN_PHASES = [
   },
   {
     phase: 'Weeks 6-8: Full Mocks & Attempt Strategy',
-    focus: 'Weekly full-length CET-pattern mocks under real time limits, plus a session on how to use a Session 1 score to decide what changes before Session 2.',
+    focus: 'Weekly full-length CET-pattern mocks under real time limits, plus a session on how to use your April attempt to decide what changes before May.',
   },
   {
-    phase: 'Jan – May 2027: Carried Through to Session 2',
-    focus: "After Session 1 results, the batch regroups for a shorter refresher cycle ahead of the April attempt — revisiting exactly what Session 1 exposed — and stays available through results in May.",
+    phase: 'After April: Carried Through to the May Attempt',
+    focus: "After the April attempt, the batch regroups for a shorter refresher cycle ahead of May — revisiting exactly what April exposed — and stays available through results.",
   },
 ];
 
 const SUITABLE = [
   'Class 12 PCM/PCB students who have covered most of their board syllabus already',
   'Students who want CET-specific pattern practice, not a general revision class',
-  'Anyone recalibrating their prep now that Session 1 lands before boards, not after',
-  'Students planning to use Session 1 as a genuine attempt, with Session 2 as backup',
+  'Anyone recalibrating their prep after the December attempt was dropped',
+  'Students planning to treat April as the main attempt, with May as a second chance',
   'Families who want small-batch, faculty-reviewed mocks instead of self-scored practice',
 ];
 
@@ -122,14 +122,14 @@ const CONFIG: CrashCourseConfig = {
     { label: '⏱ MHT CET Crash Course', tone: 'blue' },
     { label: '💻 Online Available', tone: 'green' },
   ],
-  h1: <>A Focused Final Sprint Before <span className="bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent">MHT CET Session 1</span></>,
-  subtitle: 'Dec 15, 2026 – Jan 15, 2027 Window · Grade 12 PCM & PCB',
+  h1: <>A Focused Final Sprint Before <span className="bg-gradient-to-r from-blue-500 to-cyan-500 bg-clip-text text-transparent">the April MHT CET Attempt</span></>,
+  subtitle: 'April & May 2027 Attempts · Grade 12 PCM & PCB',
   ledBy: <>Led personally by <span className="whitespace-nowrap font-bold text-blue-600">Dilip Sir (B.Tech, IIT Kanpur)</span> · Biology by <span className="whitespace-nowrap font-bold text-blue-600">Dr. Todkar</span></>,
-  intro: <>High-weightage chapter triage, weekly CET-pattern mocks and support through <span className="font-semibold text-gray-900">both attempts, all the way to results in May 2027</span> — built for the year MHT CET moved before boards.</>,
+  intro: <>High-weightage chapter triage, weekly CET-pattern mocks and support through <span className="font-semibold text-gray-900">both attempts, all the way to your results</span> — with both 2027 attempts coming after the board exams.</>,
   ctaLabel: 'Check Batch Dates & Seats',
   heroNote: <>Not sure a crash course is right for you yet? Read{' '}<Link prefetch={false} href="/blog/who-should-and-shouldnt-join-a-cet-crash-course" className="text-blue-600! underline!">who this program is (and isn&apos;t) built for</Link>.</>,
   stats: [
-    { value: 'Till May', label: 'Both attempts covered', sub: '8-week sprint into Session 1, then support through Session 2 & results' },
+    { value: 'Till May', label: 'Both attempts covered', sub: '8-week sprint into April, then support through May & results' },
     { value: 'Max 12 Students', label: 'Per Batch', sub: 'Every mock reviewed with Dilip Sir personally', featured: true },
     { value: 'PCM & PCB', label: 'Both groups covered', sub: 'Weekly full-length CET-pattern mocks', tone: 'purple' },
   ],
@@ -140,7 +140,7 @@ const CONFIG: CrashCourseConfig = {
   ],
   why: {
     heading: 'Why This Crash Course, and Why Now',
-    subheading: 'MHT CET 2027 Session 1 is the first attempt ever scheduled before boards. The prep calendar has to change with it.',
+    subheading: 'Both MHT CET 2027 attempts follow the board exams, so the run-up to April is short. The prep calendar has to be planned around it.',
     items: WHY_ITEMS,
   },
   curriculum: {
@@ -150,7 +150,7 @@ const CONFIG: CrashCourseConfig = {
   },
   plan: {
     heading: 'The Sprint, Then Support Through May',
-    subheading: 'An 8-week sprint into Session 1, carried through to Session 2 and results — not a one-shot batch',
+    subheading: 'An 8-week sprint into April, carried through to the May attempt and results — not a one-shot batch',
     phases: PLAN_PHASES,
   },
   suitable: SUITABLE,
@@ -159,11 +159,11 @@ const CONFIG: CrashCourseConfig = {
   faqs: FAQS,
   seats: {
     heading: '⏳ Limited Seats — One Enrollment, Both Attempts',
-    body: <>Every batch is capped at <span className="font-bold text-blue-600">12 students</span> so every mock gets reviewed personally — enrollment closes once the batch is full or the sprint window starts, whichever comes first, and carries you through Session 2 and results in May without re-enrolling.</>,
+    body: <>Every batch is capped at <span className="font-bold text-blue-600">12 students</span> so every mock gets reviewed personally — enrollment closes once the batch is full or the sprint starts, whichever comes first, and carries you through the May attempt and results without re-enrolling.</>,
     button: 'Reserve Your Seat',
   },
   finalCta: {
-    heading: 'Session 1 Starts December 15. Weeks Matter Now.',
+    heading: 'First Attempt in April 2027. Weeks Matter Now.',
     body: 'Talk to Dilip Sir directly about whether the crash course fits where your syllabus stands today.',
     button: 'Talk to Us Today',
   },
