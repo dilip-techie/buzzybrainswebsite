@@ -13,7 +13,7 @@ const FAQS = [
   {
     question: 'When are the MHT CET 2027 exams, and when does the batch run?',
     answer:
-      "Both MHT CET 2027 attempts are now after the Class 12 board exams; the earlier plan for a December 2026 - January 2027 attempt was dropped. The CET Cell's tentative schedule is: first attempt April 8-13 (PCB) and April 16-26 (PCM); optional second attempt May 6-8 (PCB) and May 10-15 (PCM). Confirm the final dates on cetcell.mahacet.org, and ask us for current batch dates.",
+      "Both MHT CET 2027 attempts are now after the Class 12 board exams; the earlier plan for a December 2026 - January 2027 attempt was dropped. The first attempt is in April 2027 and the optional second attempt is in May 2027; check cetcell.mahacet.org for the exact dates. New crash course batches start in January and in March, after the board exams.",
   },
   {
     question: 'Is this online, offline, or both?',
@@ -45,7 +45,7 @@ const WHY_ITEMS = [
   {
     icon: Clock,
     title: 'Built for the April 2027 Attempt',
-    description: "Both 2027 attempts come after the board exams. The sprint is built around the April first attempt: PCB April 8-13, PCM April 16-26 (tentative).",
+    description: "Both 2027 attempts come after the board exams. New batches start in January, and again in March once boards are over, building up to the April first attempt.",
   },
   {
     icon: Users,
@@ -86,15 +86,15 @@ const CURRICULUM_ITEMS = [
 
 const PLAN_PHASES = [
   {
-    phase: 'Weeks 1-2: Diagnostic & Triage',
+    phase: 'Stage 1: Diagnostic & Triage',
     focus: 'A full-syllabus diagnostic mock identifies exactly which chapters are weak, then the schedule is built around CET\'s actual weightage — not an even split across every topic.',
   },
   {
-    phase: 'Weeks 3-5: High-Weightage Drilling',
+    phase: 'Stage 2: High-Weightage Drilling',
     focus: 'Daily/alternate-day sessions target the chapters carrying the most marks, with speed-focused problem sets and quickfire revision for high-recall topics.',
   },
   {
-    phase: 'Weeks 6-8: Full Mocks & Attempt Strategy',
+    phase: 'Stage 3: Full Mocks & Attempt Strategy',
     focus: 'Weekly full-length CET-pattern mocks under real time limits, plus a session on how to use your April attempt to decide what changes before May.',
   },
   {
@@ -129,7 +129,7 @@ const CONFIG: CrashCourseConfig = {
   ctaLabel: 'Check Batch Dates & Seats',
   heroNote: <>Not sure a crash course is right for you yet? Read{' '}<Link prefetch={false} href="/blog/who-should-and-shouldnt-join-a-cet-crash-course" className="text-blue-600! underline!">who this program is (and isn&apos;t) built for</Link>.</>,
   stats: [
-    { value: 'Till May', label: 'Both attempts covered', sub: '8-week sprint into April, then support through May & results' },
+    { value: 'Till May', label: 'Both attempts covered', sub: 'New batches in January and March, then support through May & results' },
     { value: 'Max 12 Students', label: 'Per Batch', sub: 'Every mock reviewed with Dilip Sir personally', featured: true },
     { value: 'PCM & PCB', label: 'Both groups covered', sub: 'Weekly full-length CET-pattern mocks', tone: 'purple' },
   ],
@@ -150,7 +150,7 @@ const CONFIG: CrashCourseConfig = {
   },
   plan: {
     heading: 'The Sprint, Then Support Through May',
-    subheading: 'An 8-week sprint into April, carried through to the May attempt and results — not a one-shot batch',
+    subheading: 'New batches start in January and in March, after the board exams, and carry through to the May attempt and results — not a one-shot batch',
     phases: PLAN_PHASES,
   },
   suitable: SUITABLE,
